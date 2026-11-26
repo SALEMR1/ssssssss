@@ -438,7 +438,7 @@ export default function DevProjectsClient() {
               </h2>
               <p className="text-gray-400 text-lg max-w-xl mx-auto leading-relaxed">{td.ctaSubtitle}</p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center pt-2">
-                <Link href="/#contact"
+                <Link href="/contact"
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-600 to-orange-600 text-white font-semibold text-lg hover:shadow-xl hover:shadow-amber-500/30 transition-all duration-300 hover:-translate-y-1">
                   {td.ctaBtn}
                   <ArrowRight size={20} className={isRTL ? 'rotate-180' : ''} />

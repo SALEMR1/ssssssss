@@ -37,7 +37,7 @@ export default function LoadingScreen() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <p className="text-white font-bold text-base tracking-wide">Salem Rizk</p>
+            <p className="text-white font-bold text-base tracking-wide">سعي للتسويق الرقمي</p>
             {/* Simple CSS progress bar — no framer-motion weight */}
             <div className="w-32 h-px bg-white/10 rounded-full overflow-hidden">
               <div className="h-full bg-gradient-to-r from-saey-blue to-saey-violet rounded-full animate-[loading_0.35s_ease-out_forwards]" />

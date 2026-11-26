@@ -12,9 +12,9 @@ const socials = [
   { icon: Mail, label: 'Email', href: `mailto:${settings.email}` },
 ];
 
-const svcHrefs = ['/#services','/#services','/#services','/#services','/#services'];
+const svcHrefs  = ['/#services','/#services','/#services','/#services','/#services'];
 const projHrefs = ['/projects/esco','/projects/vako','/projects/ttc','/projects/dr-salman','/projects/dice'];
-const quickHrefs = ['/about','/#results','/#skills','/#process','/#faq'];
+const quickHrefs= ['/about', '/pricing', '/#team', '/#results', '/#faq'];
 
 interface FooterCol { title: string; links: readonly string[]; hrefs: string[]; }
 
@@ -39,11 +39,11 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-6">
             <Link href="/" className="flex items-center gap-3">
               <div className="w-12 h-12 rounded-full overflow-hidden ring-2 ring-blue-500/30">
-                <Image src="/logo.png" alt="Salem Rizk" width={48} height={48} className="w-full h-full object-cover rounded-full" />
+                <Image src="/logo.png" alt="وكالة سعي" width={48} height={48} className="w-full h-full object-cover rounded-full" />
               </div>
               <div>
-                <span className="font-bold text-white text-xl leading-none">م. سالم رزق</span>
-                <span className="block text-xs text-blue-300/70 leading-none tracking-wider mt-1">سعي للتسويق الرقمي</span>
+                <span className="font-bold text-white text-xl leading-none">وكالة سعي</span>
+                <span className="block text-xs text-blue-300/70 leading-none tracking-wider mt-1">Saey Digital Marketing</span>
               </div>
             </Link>
             <p className="text-blue-200/60 leading-relaxed text-sm max-w-xs">{t.footer.tagline}</p>
@@ -89,7 +89,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-white/8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-blue-200/40 text-sm">© {new Date().getFullYear()} Salem Rizk. {t.footer.copyright}</p>
+          <p className="text-blue-200/40 text-sm">© {new Date().getFullYear()} Saey Digital Marketing. {t.footer.copyright}</p>
           <p className="text-blue-200/40 text-sm">{t.footer.madeIn}</p>
         </div>
       </div>

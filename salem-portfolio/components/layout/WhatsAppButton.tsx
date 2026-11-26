@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import settings from '@/data/settings.json';
 
-const WA_URL = `https://wa.me/${settings.whatsapp}?text=${encodeURIComponent('مرحباً، وصلت إليك من موقعك وأريد الاستفسار عن خدماتك 👋')}`;
+const WA_URL = `https://wa.me/${settings.whatsapp}?text=${encodeURIComponent('مرحباً، وصلت إلى موقع وكالة سعي للتسويق الرقمي وأريد الاستفسار عن خدماتكم 👋')}`;
 
 export default function WhatsAppButton() {
   const [visible,     setVisible]     = useState(false);
@@ -53,7 +53,7 @@ export default function WhatsAppButton() {
                 className="absolute bottom-1/2 right-full translate-y-1/2 mr-3 bg-[#07152E] text-white text-xs font-semibold px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap pointer-events-none"
                 dir="rtl"
               >
-                تحدث معي الآن 👋
+                تحدث معنا الآن 👋
                 <span className="absolute top-1/2 -right-[5px] -translate-y-1/2 w-2.5 h-2.5 bg-[#07152E] rotate-45" />
               </motion.div>
             )}

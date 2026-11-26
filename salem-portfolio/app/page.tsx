@@ -11,24 +11,28 @@ const SectionSkeletonGray = ({ h = 'py-32' }: { h?: string }) => (
 );
 
 // Lazy-load below-the-fold sections to improve LCP and TTI
-const Services       = dynamic(() => import('@/components/sections/Services'),       { loading: () => <SectionSkeletonGray /> });
-const Projects       = dynamic(() => import('@/components/sections/Projects'),       { loading: () => <SectionSkeleton /> });
-const CampaignResults= dynamic(() => import('@/components/sections/CampaignResults'),{ loading: () => <SectionSkeletonGray /> });
-const WhyWorkWithMe  = dynamic(() => import('@/components/sections/WhyWorkWithMe'),  { loading: () => <SectionSkeleton /> });
-const WorkProcess    = dynamic(() => import('@/components/sections/WorkProcess'),    { loading: () => <SectionSkeletonGray /> });
-const Skills         = dynamic(() => import('@/components/sections/Skills'),         { loading: () => <SectionSkeleton /> });
-const DesignGallery  = dynamic(() => import('@/components/sections/DesignGallery'), { loading: () => <SectionSkeletonGray /> });
-const VideoPortfolio = dynamic(() => import('@/components/sections/VideoPortfolio'),{ loading: () => <SectionSkeleton /> });
-const FAQ            = dynamic(() => import('@/components/sections/FAQ'),            { loading: () => <SectionSkeletonGray /> });
-const Contact        = dynamic(() => import('@/components/sections/Contact'),        { loading: () => <SectionSkeletonGray /> });
+const Services           = dynamic(() => import('@/components/sections/Services'),           { loading: () => <SectionSkeletonGray /> });
+const Clients            = dynamic(() => import('@/components/sections/Clients'),            { loading: () => <SectionSkeleton h="py-20" /> });
+const CampaignResults    = dynamic(() => import('@/components/sections/CampaignResults'),    { loading: () => <SectionSkeletonGray /> });
+const Projects           = dynamic(() => import('@/components/sections/Projects'),           { loading: () => <SectionSkeleton /> });
+const Pricing            = dynamic(() => import('@/components/sections/Pricing'),            { loading: () => <SectionSkeleton /> });
+const IndividualServices = dynamic(() => import('@/components/sections/IndividualServices'), { loading: () => <SectionSkeletonGray /> });
+const Testimonials       = dynamic(() => import('@/components/sections/Testimonials'),       { loading: () => <SectionSkeletonGray /> });
+const Team               = dynamic(() => import('@/components/sections/Team'),               { loading: () => <SectionSkeletonGray /> });
+const WhyWorkWithMe      = dynamic(() => import('@/components/sections/WhyWorkWithMe'),      { loading: () => <SectionSkeleton /> });
+const WorkProcess        = dynamic(() => import('@/components/sections/WorkProcess'),        { loading: () => <SectionSkeletonGray /> });
+const DesignGallery      = dynamic(() => import('@/components/sections/DesignGallery'),      { loading: () => <SectionSkeletonGray /> });
+const VideoPortfolio     = dynamic(() => import('@/components/sections/VideoPortfolio'),     { loading: () => <SectionSkeleton /> });
+const FAQ                = dynamic(() => import('@/components/sections/FAQ'),                { loading: () => <SectionSkeletonGray /> });
+const Contact            = dynamic(() => import('@/components/sections/Contact'),            { loading: () => <SectionSkeletonGray /> });
 
 const SITE_URL = 'https://salemrizk.online';
 const OG_IMAGE = 'https://salemrizk.online/logo.png';
 
 export const metadata: Metadata = {
-  title: 'سعي للتسويق الرقمي | م. سالم رزق — إعلانات ميتا وتطوير مواقع',
+  title: 'وكالة سعي للتسويق الرقمي — إعلانات ميتا، تصميم، تطوير مواقع',
   description:
-    'سعي للتسويق الرقمي — فريق م. سالم رزق. خبرة في إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك ومطور مواقع من إدكو، البحيرة، مصر.',
+    'وكالة سعي للتسويق الرقمي — فريق متخصص في إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك ومطور مواقع في مصر. نتائج حقيقية قابلة للقياس.',
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -41,18 +45,18 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: SITE_URL,
-    title: 'سعي للتسويق الرقمي | م. سالم رزق — إعلانات ميتا وتطوير مواقع',
+    title: 'وكالة سعي للتسويق الرقمي — إعلانات ميتا، تصميم، تطوير مواقع',
     description:
-      'سعي للتسويق الرقمي — فريق م. سالم رزق. إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك ومطور مواقع من مصر.',
-    images: [{ url: OG_IMAGE, width: 1080, height: 1080, alt: 'م. سالم رزق — مؤسس سعي للتسويق الرقمي', type: 'image/png' }],
+      'وكالة سعي للتسويق الرقمي — فريق متخصص في إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك ومطور مواقع من مصر.',
+    images: [{ url: OG_IMAGE, width: 1080, height: 1080, alt: 'وكالة سعي للتسويق الرقمي', type: 'image/png' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@salemrizk',
     creator: '@salemrizk',
-    title: 'سعي للتسويق الرقمي | م. سالم رزق — إعلانات ميتا وتطوير مواقع',
+    title: 'وكالة سعي للتسويق الرقمي — إعلانات ميتا، تصميم، تطوير مواقع',
     description:
-      'سعي للتسويق الرقمي — فريق م. سالم رزق. إعلانات ميتا، تصميم جرافيك، تطوير مواقع من مصر.',
+      'وكالة سعي للتسويق الرقمي — فريق متخصص في إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك وتطوير مواقع من مصر.',
     images: [OG_IMAGE],
   },
 };
@@ -62,13 +66,17 @@ export default function Home() {
     <>
       <Hero />
 
-      {/* Below the fold — lazy loaded */}
+      {/* Below the fold — optimized order for conversion */}
       <Services />
-      <Projects />
-      <CampaignResults />
+      <Clients />          {/* Social proof immediately after hero */}
+      <CampaignResults />  {/* Numbers before pricing */}
+      <Projects />         {/* Case studies */}
+      <Pricing />          {/* Plans after proof */}
+      <IndividualServices />
+      <Testimonials />     {/* Client voices */}
+      <Team />
       <WhyWorkWithMe />
       <WorkProcess />
-      <Skills />
       <DesignGallery />
       <VideoPortfolio />
       <FAQ />

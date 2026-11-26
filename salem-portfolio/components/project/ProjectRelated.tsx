@@ -20,7 +20,7 @@ export default function ProjectRelated({ projects }: Props) {
             <h2 className="text-3xl font-black text-white">{t.project.related.title}</h2>
             <p className="text-gray-400 mt-2">{t.project.related.subtitle}</p>
           </div>
-          <Link href="/#projects" className="hidden sm:flex items-center gap-2 text-sm text-gray-400 hover:text-amber-400 transition-colors duration-200 group">
+          <Link href="/projects" className="hidden sm:flex items-center gap-2 text-sm text-gray-400 hover:text-amber-400 transition-colors duration-200 group">
             {t.project.related.viewAll}
             <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
           </Link>
@@ -61,7 +61,7 @@ export default function ProjectRelated({ projects }: Props) {
           })}
         </div>
         <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="mt-12 text-center">
-          <Link href="/#contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-600 to-orange-600 text-white font-semibold hover:shadow-xl hover:shadow-amber-500/25 transition-all duration-300 hover:-translate-y-1">
+          <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-600 to-orange-600 text-white font-semibold hover:shadow-xl hover:shadow-amber-500/25 transition-all duration-300 hover:-translate-y-1">
             {t.project.related.cta} <ArrowRight size={18} />
           </Link>
         </motion.div>

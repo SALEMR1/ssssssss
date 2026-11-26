@@ -32,26 +32,26 @@ const cairo = Cairo({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'سعي للتسويق الرقمي | م. سالم رزق — إعلانات ميتا، تصميم، تطوير مواقع',
-    template: '%s | سعي — م. سالم رزق',
+    default: 'وكالة سعي للتسويق الرقمي — إعلانات ميتا، تصميم، تطوير مواقع',
+    template: '%s | سعي للتسويق الرقمي',
   },
   description:
-    'سعي للتسويق الرقمي — فريق م. سالم رزق. خبرة في إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك، مونتاج فيديو وتطوير مواقع. نتائج حقيقية قابلة للقياس.',
+    'وكالة سعي للتسويق الرقمي — فريق متخصص في إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك، مونتاج فيديو وتطوير مواقع. نتائج حقيقية قابلة للقياس لأعمال حقيقية.',
   keywords: [
-    'م. سالم رزق', 'سالم رزق', 'سعي', 'سعي للتسويق الرقمي',
-    'مؤسس سعي', 'مدير تسويق رقمي مصر', 'خبير إعلانات ميتا',
-    'إعلانات فيسبوك مصر', 'تسويق إنستجرام مصر',
-    'مصمم جرافيك مصر', 'مونتاج فيديو', 'تطوير مواقع مصر',
-    'فريلانسر مصر', 'إدكو البحيرة', 'salemrizk.online',
-    'Salem Rizk', 'Saey', 'Saey Digital Marketing',
-    'social media manager Egypt', 'Meta Ads specialist Egypt',
-    'Facebook advertising Egypt', 'performance marketer Egypt',
+    'سعي', 'وكالة سعي', 'سعي للتسويق الرقمي', 'وكالة سعي للتسويق الرقمي',
+    'م. سالم رزق', 'سالم رزق', 'مؤسس سعي',
+    'وكالة تسويق رقمي مصر', 'إدارة صفحات سوشيال ميديا', 'خبير إعلانات ميتا',
+    'إعلانات فيسبوك مصر', 'تصميم جرافيك مصر', 'مونتاج فيديو', 'تطوير مواقع مصر',
+    'هوية بصرية مصر', 'فيديو ذكاء اصطناعي', 'وكالة تسويق إدكو', 'وكالة تسويق البحيرة',
+    'Salem Rizk', 'Saey', 'Saey Digital Marketing', 'Saey Agency',
+    'digital marketing agency Egypt', 'Meta Ads specialist Egypt',
+    'social media management Egypt', 'Facebook advertising Egypt',
     'graphic designer Egypt', 'website development Egypt',
-    'freelance marketer Egypt', 'Edko Beheira Egypt',
-    'salemrizk online', 'salem rizk online',
+    'AI video production Egypt', 'brand identity Egypt',
+    'best digital marketing agency Egypt', 'salemrizk.online',
   ],
-  authors: [{ name: 'م. سالم رزق — سعي', url: SITE_URL }],
-  creator: 'م. سالم رزق',
+  authors: [{ name: 'وكالة سعي للتسويق الرقمي', url: SITE_URL }],
+  creator: 'وكالة سعي للتسويق الرقمي',
   publisher: 'سعي للتسويق الرقمي',
   // No layout-level canonical or hreflang — each page sets its own via alternates
   openGraph: {
@@ -59,18 +59,18 @@ export const metadata: Metadata = {
     locale: 'ar_EG',
     alternateLocale: 'en_US',
     url: SITE_URL,
-    siteName: 'سعي — م. سالم رزق',
-    title: 'سعي للتسويق الرقمي | م. سالم رزق — إعلانات ميتا، تصميم، تطوير مواقع',
+    siteName: 'سعي للتسويق الرقمي',
+    title: 'وكالة سعي للتسويق الرقمي — إعلانات ميتا، تصميم، تطوير مواقع',
     description:
-      'سعي للتسويق الرقمي — فريق م. سالم رزق. إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك ومطور مواقع. نتائج حقيقية لعملاء في مصر والخارج.',
-    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'م. سالم رزق — مؤسس سعي', type: 'image/png' }],
+      'وكالة سعي للتسويق الرقمي — فريق متخصص في إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك ومطور مواقع. نتائج حقيقية لعملاء في مصر والخارج.',
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'وكالة سعي للتسويق الرقمي', type: 'image/png' }],
   },
   twitter: {
     card: 'summary_large_image',
-    site: '@salemrizk',
-    creator: '@salemrizk',
-    title: 'م. سالم رزق | سعي للتسويق الرقمي — مؤسس سعي',
-    description: 'سعي للتسويق الرقمي — فريق م. سالم رزق. إعلانات ميتا، تصميم جرافيك، تطوير مواقع من مصر.',
+    site: settings.twitterHandle,
+    creator: settings.twitterHandle,
+    title: 'وكالة سعي للتسويق الرقمي — إعلانات ميتا، تصميم، تطوير مواقع',
+    description: 'وكالة سعي للتسويق الرقمي — فريق متخصص في إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك وتطوير مواقع من مصر.',
     images: [OG_IMAGE],
   },
   robots: {
@@ -84,11 +84,15 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-  category: 'Digital Marketing & Web Development',
-  applicationName: 'Salem Rizk Portfolio',
+  category: 'Digital Marketing Agency',
+  applicationName: 'Saey Digital Marketing',
   manifest: '/manifest.webmanifest',
   formatDetection: { email: false, address: false, telephone: false },
   icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any', type: 'image/x-icon' },
+      { url: '/logo.png',    sizes: '32x32', type: 'image/png' },
+    ],
     apple: [{ url: '/logo.png', sizes: '180x180', type: 'image/png' }],
   },
 };
@@ -112,7 +116,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     email: settings.email,
     telephone: `+2${settings.whatsapp}`,
     address: { '@type': 'PostalAddress', addressLocality: 'Edko', addressRegion: 'Beheira', addressCountry: 'EG' },
-    sameAs: [settings.facebook, settings.instagram, settings.threads, `https://wa.me/${settings.whatsapp}`].filter(Boolean).filter(l => l !== '#'),
+    sameAs: [settings.facebook, settings.youtube, settings.instagram, settings.threads, `https://wa.me/${settings.whatsapp}`].filter(Boolean).filter(l => l !== '#'),
     knowsAbout: [
       'Social Media Management', 'Meta Ads', 'Facebook Advertising',
       'Instagram Marketing', 'Graphic Design', 'Video Editing',
@@ -181,8 +185,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     '@type': 'WebSite',
     '@id': `${SITE_URL}/#website`,
     url: SITE_URL,
-    name: 'سعي — م. سالم رزق',
-    alternateName: 'Saey — Salem Rizk',
+    name: 'سعي للتسويق الرقمي',
+    alternateName: 'Saey Digital Marketing',
     description: settings.siteDescription,
     inLanguage: ['ar', 'en'],
     author: { '@id': `${SITE_URL}/#person` },
@@ -208,6 +212,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     image: { '@id': `${SITE_URL}/#logo` },
     sameAs: [
       settings.facebook,
+      settings.youtube,
       settings.instagram,
       settings.threads,
       `https://wa.me/${settings.whatsapp}`,
@@ -218,21 +223,79 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     '@id': `${SITE_URL}/#service`,
-    name: 'Salem Rizk — Digital Marketing Services',
-    provider: { '@id': `${SITE_URL}/#person` },
+    name: 'Saey Digital Marketing Agency',
+    alternateName: 'سعي للتسويق الرقمي',
+    description: 'وكالة تسويق رقمي متكاملة في مصر — إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك، فيديو AI، تطوير مواقع، هوية بصرية.',
+    provider: { '@id': `${SITE_URL}/#organization` },
     url: SITE_URL,
-    areaServed: { '@type': 'Country', name: 'Egypt' },
+    areaServed: [
+      { '@type': 'Country', name: 'Egypt' },
+      { '@type': 'Country', name: 'مصر' },
+    ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Digital Marketing Services',
+      name: 'Digital Marketing Services — Saey Agency',
       itemListElement: [
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Social Media Management' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Meta Ads & Facebook Advertising' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Graphic Design' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Video Editing & Reels' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Website Development' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Social Media Management', description: 'إدارة صفحات فيسبوك وإنستجرام وجميع المنصات' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Meta Ads & Facebook Advertising', description: 'إعلانات ميتا مموّلة وحملات موجّهة' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Graphic Design', description: 'تصميم جرافيك احترافي للسوشيال ميديا والهوية البصرية' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'AI Video Production', description: 'إنتاج فيديوهات بالذكاء الاصطناعي' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Video Editing & Reels', description: 'مونتاج فيديو وريلز احترافية' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Website Development', description: 'تصميم وبرمجة مواقع إلكترونية احترافية' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Visual Identity Design', description: 'تصميم لوجو وهوية بصرية متكاملة' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Followers Growth', description: 'تزويد متابعين حقيقيين على جميع المنصات' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Google Business Profile', description: 'إنشاء وتحسين ملف نشاط تجاري على Google Maps' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Advertising Copywriting', description: 'كتابة محتوى إعلاني وتسويقي مقنع' } },
       ],
     },
+  };
+
+  // FAQPage schema — GEO: يساعد AI engines على فهم الوكالة والإجابة على أسئلة المستخدمين
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'ما هي وكالة سعي للتسويق الرقمي؟',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'وكالة سعي للتسويق الرقمي هي وكالة مصرية متخصصة في التسويق الرقمي المتكامل، تأسست على يد م. سالم رزق في إدكو، محافظة البحيرة، مصر. تقدم خدمات إدارة وسائل التواصل الاجتماعي، إعلانات ميتا، تصميم جرافيك، إنتاج فيديو، تطوير مواقع، وهوية بصرية.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'ما الفرق بين وكالة سعي والفريلانسر؟',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'وكالة سعي فريق متخصص وليس شخصاً واحداً — تضم مؤسساً ومدير تسويق وفريق تصميم وفريق فيديو. كل مشروع يُدار بمعايير وكالة احترافية مع تقارير دورية وشفافية كاملة.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'هل سعي تعمل مع عملاء خارج مصر؟',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'نعم، تعمل وكالة سعي مع عملاء في مصر والخارج. سبق التعاون مع عملاء من دول مختلفة عبر الإنترنت.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'كيف يمكن التواصل مع وكالة سعي؟',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'يمكن التواصل مع وكالة سعي عبر واتساب على الرقم 201227853267+ أو عبر نموذج التواصل على الموقع salemrizk.online/contact',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'ما هي باقات وكالة سعي؟',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'تقدم وكالة سعي 4 باقات: Launch (للأعمال التي تبدأ رقمياً)، Restart (لإعادة تفعيل الحضور الرقمي)، Growth (للنمو الشهري المستمر)، Partnership (للشركات التي تبحث عن شريك تسويقي طويل الأمد). جميع الأسعار تتحدد حسب متطلبات كل مشروع.',
+        },
+      },
+    ],
   };
 
   return (
@@ -269,6 +332,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(logoSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       </head>
       <body className="min-h-full flex flex-col bg-background text-foreground overflow-x-hidden">
         {/* ── Google Analytics — loaded after page is interactive ── */}

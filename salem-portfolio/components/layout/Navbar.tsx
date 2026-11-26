@@ -27,17 +27,17 @@ export default function Navbar() {
     { label: t.nav.home,        href: '/' },
     { label: t.nav.about,       href: '/about' },
     { label: t.nav.services,    href: '/#services' },
-    { label: t.nav.projects,    href: '/#projects' },
-    { label: t.nav.devProjects, href: '/dev', highlight: true },
-    { label: t.nav.results,     href: '/#results' },
-    { label: t.nav.skills,      href: '/#skills' },
-    { label: t.nav.contact,     href: '/#contact' },
+    { label: lang === 'ar' ? 'خدمات فردية' : 'Individual', href: '/#individual-services' },
+    { label: t.nav.projects,    href: '/projects' },
+    { label: lang === 'ar' ? 'الباقات' : 'Plans',  href: '/pricing' },
+    { label: lang === 'ar' ? 'فريقنا' : 'Team',    href: '/#team' },
+    { label: t.nav.contact,     href: '/contact' },
   ];
 
   const bottomNav = [
     { label: t.nav.home,        href: '/',          icon: Home },
     { label: t.nav.services,    href: '/#services',  icon: Star },
-    { label: t.nav.cta,         href: '/#contact',   icon: Phone, isPrimary: true },
+    { label: t.nav.cta,         href: '/contact',    icon: Phone, isPrimary: true },
     { label: t.nav.projects,    href: '/#projects',  icon: Briefcase },
     { label: t.nav.devProjects, href: '/dev',         icon: Code },
   ];
@@ -70,11 +70,11 @@ export default function Navbar() {
             {/* Logo */}
             <Link href="/" className="group flex items-center gap-3">
               <div className="w-10 h-10 rounded-full overflow-hidden ring-2 ring-blue-200 group-hover:ring-saey-blue transition-all duration-300">
-                <Image src="/logo.png" alt="Salem Rizk" width={40} height={40} priority className="w-full h-full object-cover rounded-full" />
+                <Image src="/logo.png" alt="وكالة سعي" width={40} height={40} priority className="w-full h-full object-cover rounded-full" />
               </div>
               <div>
-                <span className="font-bold text-saey-navy text-lg leading-none">م. سالم رزق</span>
-                <span className="block text-[10px] text-saey-muted leading-none tracking-wider mt-0.5">سعي للتسويق الرقمي</span>
+                <span className="font-bold text-saey-navy text-lg leading-none">وكالة سعي</span>
+                <span className="block text-[10px] text-saey-muted leading-none tracking-wider mt-0.5">Saey Digital Marketing</span>
               </div>
             </Link>
 
@@ -89,8 +89,6 @@ export default function Navbar() {
                     className={`relative px-4 py-2 text-sm font-medium transition-colors duration-200 rounded-lg ${
                       active
                         ? 'text-saey-blue bg-blue-50 font-semibold'
-                        : link.highlight
-                        ? 'text-saey-blue hover:bg-blue-50'
                         : 'text-saey-muted hover:text-saey-navy hover:bg-saey-gray'
                     }`}
                     aria-current={active ? 'page' : undefined}
@@ -119,7 +117,7 @@ export default function Navbar() {
               </button>
 
               <Link
-                href="/#contact"
+                href="/contact"
                 className="px-5 py-2.5 rounded-xl bg-saey-blue text-white text-sm font-semibold hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-0.5"
               >
                 {t.nav.cta}
@@ -177,8 +175,6 @@ export default function Navbar() {
                       className={`block px-4 py-3 rounded-xl transition-colors duration-200 font-medium text-sm ${
                         active
                           ? 'text-saey-blue bg-blue-50 font-semibold'
-                          : link.highlight
-                          ? 'text-saey-blue hover:bg-blue-50'
                           : 'text-saey-muted hover:text-saey-navy hover:bg-saey-gray'
                       }`}
                     >

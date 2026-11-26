@@ -51,8 +51,8 @@ export default function WhyWorkWithMe() {
             </h3>
             <p className="text-saey-muted text-lg mb-8 max-w-xl mx-auto">{t.why.cta_sub}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/#contact" className="px-8 py-4 rounded-2xl bg-saey-blue text-white font-semibold hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-1">{t.why.cta_work}</Link>
-              <Link href="/#projects" className="px-8 py-4 rounded-2xl bg-white border-2 border-blue-200 text-saey-navy font-semibold hover:border-saey-blue transition-all duration-300">{t.why.cta_portfolio}</Link>
+              <Link href="/contact" className="px-8 py-4 rounded-2xl bg-saey-blue text-white font-semibold hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-1">{t.why.cta_work}</Link>
+              <Link href="/projects" className="px-8 py-4 rounded-2xl bg-white border-2 border-blue-200 text-saey-navy font-semibold hover:border-saey-blue transition-all duration-300">{t.why.cta_portfolio}</Link>
             </div>
           </div>
         </motion.div>

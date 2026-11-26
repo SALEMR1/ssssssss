@@ -14,6 +14,8 @@ const projectMeta = [
   { accent: 'text-blue-600',    metricBg: 'bg-blue-50',   metricBorder: 'border-blue-100',   number: '03', dot: 'bg-blue-600' },
   { accent: 'text-indigo-600',  metricBg: 'bg-indigo-50', metricBorder: 'border-indigo-100', number: '04', dot: 'bg-indigo-600' },
   { accent: 'text-amber-600',   metricBg: 'bg-amber-50',  metricBorder: 'border-amber-100',  number: '05', dot: 'bg-amber-500' },
+  { accent: 'text-yellow-600',  metricBg: 'bg-yellow-50', metricBorder: 'border-yellow-100', number: '06', dot: 'bg-yellow-500' },
+  { accent: 'text-orange-600',  metricBg: 'bg-orange-50', metricBorder: 'border-orange-100', number: '07', dot: 'bg-orange-500' },
 ];
 
 export default function Projects() {
@@ -51,8 +53,12 @@ export default function Projects() {
                             <Image src="https://ik.imagekit.io/salem/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D8%B3%D9%84%D9%85%D8%A7%D9%86%20/dr.jpg" alt="Dr. Salman Logo" fill sizes="64px" className="object-cover" />
                           ) : project.id === 'dice' ? (
                             <Image src="https://ik.imagekit.io/salem/%D8%AF%D8%A7%D9%8A%D8%B3%20%D8%AF%D9%85%D9%86%D9%87%D9%88%D8%B1%20%D8%A7%D9%84%D8%A7%D8%B5%D9%84%D9%8A/%D9%84%D9%88%D8%AC%D9%88%20%D8%AF%D8%A7%D9%8A%D8%B3.jpg?updatedAt=1785232667246" alt="Dice Logo" fill sizes="64px" className="object-cover" />
+                          ) : project.id === 'waseem' ? (
+                            <Image src="https://ik.imagekit.io/salem/%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D9%85%20/logo%20.jpg" alt="محل الوسيم Logo" fill sizes="64px" className="object-cover" />
+                          ) : project.id === 'abbad-alrahman' ? (
+                            <Image src="https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/logo.png?updatedAt=1795631470114" alt="مخبوزات عباد الرحمن Logo" fill sizes="64px" className="object-cover" />
                           ) : (
-                            <Image src="/logo.png" alt="Salem Rizk" fill sizes="64px" className="object-cover" />
+                            <Image src="/logo.png" alt="وكالة سعي" fill sizes="64px" className="object-cover" />
                           )}
                         </div>
                         <div className="flex-1">
@@ -100,7 +106,7 @@ export default function Projects() {
 
         <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="text-center mt-16">
           <p className="text-saey-muted mb-6">{t.projects.cta_more}</p>
-          <Link href="/#contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border-2 border-saey-blue text-saey-blue font-semibold transition-all duration-300 hover:bg-saey-blue hover:text-white hover:shadow-xl hover:shadow-blue-200">
+          <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border-2 border-saey-blue text-saey-blue font-semibold transition-all duration-300 hover:bg-saey-blue hover:text-white hover:shadow-xl hover:shadow-blue-200">
             {t.projects.cta_discuss} <ArrowRight size={20} />
           </Link>
         </motion.div>

@@ -80,14 +80,16 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Link href="/#projects" id="hero-view-portfolio"
+          {/* Primary CTA — اطلب عرض سعر */}
+          <Link href="/contact" id="hero-cta-quote"
             className="flex items-center gap-2 px-8 py-4 rounded-xl bg-saey-blue text-white font-bold text-lg hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-1">
-            {t.hero.cta_primary}
+            {t.hero.cta_secondary}
             <ArrowRight size={20} className={isRTL ? 'rotate-180' : ''} />
           </Link>
-          <Link href="/#contact" id="hero-contact"
+          {/* Secondary CTA — استعرض أعمالنا */}
+          <Link href="/projects" id="hero-view-portfolio"
             className="flex items-center gap-2 px-8 py-4 rounded-2xl bg-white border-2 border-blue-200 text-saey-navy font-semibold text-lg transition-all duration-300 hover:border-saey-blue hover:shadow-lg hover:shadow-blue-100">
-            {t.hero.cta_secondary}
+            {t.hero.cta_primary}
           </Link>
         </div>
       </div>

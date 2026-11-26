@@ -1,43 +1,56 @@
 import type { Metadata } from 'next';
 import AboutClient from './AboutClient';
 
+const SITE_URL = 'https://salemrizk.online';
 const OG_IMAGE = 'https://ik.imagekit.io/effect/sa.jpg';
 
 export const metadata: Metadata = {
-  title: 'من أنا | م. سالم رزق — مؤسس سعي للتسويق الرقمي',
+  title: 'من نحن | وكالة سعي للتسويق الرقمي',
   description:
-    'م. سالم رزق، مؤسس سعي للتسويق الرقمي — رحلة من صناعة المحتوى إلى بناء منظومة تسويقية متكاملة لعملاء في مصر والخارج. خبير إعلانات ميتا، مدير تسويق رقمي ومطور مواقع.',
+    'تعرّف على وكالة سعي للتسويق الرقمي — رؤيتنا وقيمنا وقصة تأسيسنا. فريق متخصص يبني نتائج رقمية حقيقية لأعمال حقيقية في مصر.',
   alternates: {
-    canonical: 'https://salemrizk.online/about',
+    canonical: `${SITE_URL}/about`,
     languages: {
-      'ar': 'https://salemrizk.online/about',
-      'ar-EG': 'https://salemrizk.online/about',
-      'en': 'https://salemrizk.online/about',
-      'x-default': 'https://salemrizk.online/about',
+      'ar':      `${SITE_URL}/about`,
+      'ar-EG':   `${SITE_URL}/about`,
+      'en':      `${SITE_URL}/about`,
+      'x-default': `${SITE_URL}/about`,
     },
   },
   openGraph: {
-    title: 'من أنا | م. سالم رزق — مؤسس سعي للتسويق الرقمي',
+    title: 'من نحن | وكالة سعي للتسويق الرقمي',
     description:
-      'تعرّف على م. سالم رزق، مؤسس سعي — رحلة احترافية من صناعة المحتوى إلى إدارة منظومة عملاء متكاملة في قطاعات مختلفة.',
-    url: 'https://salemrizk.online/about',
-    images: [
-      {
-        url: OG_IMAGE,
-        width: 1200,
-        height: 630,
-        alt: 'م. سالم رزق — مؤسس سعي للتسويق الرقمي',
-      },
-    ],
+      'تعرّف على وكالة سعي — قصة تأسيس وكالة تسويق رقمي متكاملة تبني نتائج حقيقية لعملائها في مصر والخارج.',
+    url: `${SITE_URL}/about`,
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: 'وكالة سعي للتسويق الرقمي' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'من أنا | م. سالم رزق — مؤسس سعي',
-    description: 'م. سالم رزق، مؤسس سعي للتسويق الرقمي — خبير إعلانات ميتا ومطور مواقع من مصر.',
+    site: '@salemrizk',
+    creator: '@salemrizk',
+    title: 'من نحن | وكالة سعي للتسويق الرقمي',
+    description: 'وكالة سعي للتسويق الرقمي — فريق متخصص يبني نتائج رقمية حقيقية لأعمال حقيقية في مصر.',
     images: [OG_IMAGE],
   },
 };
 
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: SITE_URL },
+    { '@type': 'ListItem', position: 2, name: 'من نحن', item: `${SITE_URL}/about` },
+  ],
+};
+
 export default function AboutPage() {
-  return <AboutClient />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <AboutClient />
+    </>
+  );
 }

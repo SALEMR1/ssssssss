@@ -1,58 +1,72 @@
 [
   {
     "id": 1,
-    "question": "What services do you offer?",
-    "question_ar": "ما الخدمات التي تقدمها؟",
-    "answer": "I offer a comprehensive range of digital marketing services including Social Media Management, Meta Ads (Facebook & Instagram), Graphic Design, Video Editing & Reels, Content Strategy, Performance Marketing, and Website Development.",
-    "answer_ar": "أقدم مجموعة شاملة من خدمات التسويق الرقمي تشمل إدارة وسائل التواصل الاجتماعي، إعلانات ميتا (فيسبوك وإنستجرام)، تصميم جرافيك، مونتاج فيديو وريلز، استراتيجية المحتوى، التسويق بالأداء، وتطوير المواقع."
+    "question": "What services does Saey Agency offer?",
+    "question_ar": "ما الخدمات التي تقدمها وكالة سعي؟",
+    "answer": "Saey offers a comprehensive range of digital marketing services including Social Media Management, Meta Ads (Facebook & Instagram), Graphic Design, Video Editing & Reels, Content Strategy, Visual Identity Design, and Website Development — all under one expert team.",
+    "answer_ar": "تقدم وكالة سعي مجموعة شاملة من خدمات التسويق الرقمي تشمل إدارة وسائل التواصل، إعلانات ميتا، تصميم جرافيك، مونتاج فيديو وريلز، استراتيجية المحتوى، تصميم الهوية البصرية، وتطوير المواقع — كل ذلك تحت فريق متخصص واحد."
   },
   {
     "id": 2,
-    "question": "How long does it take to see results from Meta Ads?",
-    "question_ar": "كم يستغرق الأمر لرؤية نتائج من إعلانات ميتا؟",
-    "answer": "Most clients start seeing meaningful results within the first 2-4 weeks of campaigns launching. However, optimal performance typically happens after 4-6 weeks of data collection and optimization.",
-    "answer_ar": "يبدأ معظم العملاء برؤية نتائج ملموسة خلال الأسبوعين إلى الأربعة الأولى من إطلاق الحملات. غير أن الأداء الأمثل يتحقق عادةً بعد 4 إلى 6 أسابيع من جمع البيانات والتحسين."
+    "question": "How is Saey different from a freelancer?",
+    "question_ar": "ما الفرق بين وكالة سعي والفريلانسر؟",
+    "answer": "Saey is a full agency with a dedicated team — a founder, design team, and video team — meaning your project is handled by specialists in each area, not one person doing everything. We follow agency-level standards: clear strategy, structured timelines, and detailed monthly reports.",
+    "answer_ar": "سعي وكالة متكاملة بفريق مخصص — مؤسس وفريق تصميم وفريق فيديو — يعني مشروعك بيتعامله متخصصون في كل مجال، مش شخص واحد يعمل كل حاجة. نتبع معايير الوكالات الاحترافية: استراتيجية واضحة، جداول زمنية منظمة، وتقارير شهرية تفصيلية."
   },
   {
     "id": 3,
-    "question": "What is your minimum advertising budget?",
-    "question_ar": "ما هو الحد الأدنى لميزانية الإعلانات؟",
-    "answer": "For Meta Ads campaigns, I recommend a minimum monthly ad spend of $200-300 USD to gather enough data for meaningful optimization. The management fee is separate from the ad spend.",
-    "answer_ar": "لحملات إعلانات ميتا، أوصي بحد أدنى لإنفاق إعلاني شهري يتراوح بين 200 و300 دولار لجمع بيانات كافية للتحسين الفعّال. رسوم الإدارة منفصلة عن ميزانية الإعلانات."
+    "question": "How long does it take to see results from Meta Ads?",
+    "question_ar": "كم يستغرق الأمر لرؤية نتائج من إعلانات ميتا؟",
+    "answer": "Most clients start seeing meaningful results within the first 2-4 weeks of campaigns launching. Optimal performance typically happens after 4-6 weeks of data collection and optimization. We share transparent weekly reports so you're always in the loop.",
+    "answer_ar": "يبدأ معظم العملاء برؤية نتائج ملموسة خلال الأسبوعين إلى الأربعة الأولى من إطلاق الحملات. الأداء الأمثل يتحقق عادةً بعد 4-6 أسابيع. نشارك تقارير أسبوعية شفافة حتى تكون دايمًا على اطلاع."
   },
   {
     "id": 4,
-    "question": "Do you work with businesses outside of Egypt?",
-    "question_ar": "هل تعمل مع شركات خارج مصر؟",
-    "answer": "Absolutely. While I'm based in Edko, Beheira Governorate, Egypt, I work with clients across the MENA region and internationally. Digital marketing knows no borders.",
-    "answer_ar": "بالتأكيد. رغم تواجدي في إدكو، محافظة البحيرة، مصر، أعمل مع عملاء في منطقة الشرق الأوسط وشمال أفريقيا وعلى المستوى الدولي. التسويق الرقمي لا حدود له."
+    "question": "Are there long-term contracts?",
+    "question_ar": "هل هناك عقود طويلة الأمد؟",
+    "answer": "No forced long-term contracts. We work on a monthly basis with a commitment to results. Our goal is for you to stay because you see value — not because you're locked in.",
+    "answer_ar": "لا عقود إجبارية طويلة الأمد. نعمل على أساس شهري مع التزام حقيقي بالنتائج. هدفنا أنك تفضل معنا لأنك تشوف القيمة — مش لأنك مقيّد بعقد."
   },
   {
     "id": 5,
-    "question": "How do you measure success?",
-    "question_ar": "كيف تقيس النجاح؟",
-    "answer": "Success is measured through clear, data-driven KPIs that we define together before starting. These typically include reach, engagement rate, follower growth, click-through rate, cost per result, ROAS, and ultimately — real business outcomes.",
-    "answer_ar": "يُقاس النجاح من خلال مؤشرات أداء رئيسية واضحة ومدفوعة بالبيانات نحددها معًا قبل البدء. تشمل عادةً الوصول ومعدل التفاعل ونمو المتابعين ونسبة النقر وتكلفة النتيجة وعائد الإنفاق الإعلاني، وفي نهاية المطاف — نتائج الأعمال الحقيقية."
+    "question": "What is the minimum advertising budget for Meta Ads?",
+    "question_ar": "ما هو الحد الأدنى لميزانية إعلانات ميتا؟",
+    "answer": "We recommend a minimum monthly ad spend of $200-300 USD to gather enough data for meaningful optimization. The management fee is separate from the ad spend and varies by plan.",
+    "answer_ar": "نوصي بحد أدنى لإنفاق إعلاني شهري يتراوح بين 200-300 دولار لجمع بيانات كافية للتحسين الفعّال. رسوم الإدارة منفصلة عن ميزانية الإعلانات وتختلف حسب الباقة."
   },
   {
     "id": 6,
-    "question": "What do you need from me to get started?",
-    "question_ar": "ماذا تحتاج مني للبدء؟",
-    "answer": "To get started, I need access to your Facebook Page and Business Manager, your brand guidelines if you have them, a description of your products/services and target audience, and your budget and goals.",
-    "answer_ar": "للبدء، أحتاج إلى وصول لصفحتك على فيسبوك ومدير الأعمال، إرشادات علامتك التجارية إن وجدت، وصفًا لمنتجاتك وخدماتك وجمهورك المستهدف، وميزانيتك وأهدافك."
+    "question": "How do we communicate and what's the response time?",
+    "question_ar": "كيف يتم التواصل وما هو وقت الاستجابة؟",
+    "answer": "We communicate primarily via WhatsApp for quick updates and email for detailed reports. Our team responds within 24 hours on working days — usually much faster.",
+    "answer_ar": "التواصل بيكون بشكل رئيسي عبر واتساب للتحديثات السريعة والإيميل للتقارير التفصيلية. فريقنا بيرد خلال 24 ساعة في أيام العمل — وعادةً أسرع من كده."
   },
   {
     "id": 7,
-    "question": "Do you offer one-time projects or ongoing contracts?",
-    "question_ar": "هل تقدم مشاريع لمرة واحدة أم عقودًا مستمرة؟",
-    "answer": "I offer both! For design work and websites, I can work on a one-time project basis. For social media management and advertising, I recommend an ongoing monthly engagement.",
-    "answer_ar": "أقدم كليهما! لأعمال التصميم والمواقع، يمكنني العمل على أساس مشروع لمرة واحدة. لإدارة وسائل التواصل والإعلانات، أوصي بتعاون شهري مستمر."
+    "question": "What do you need from us to get started?",
+    "question_ar": "ماذا تحتاجون منا للبدء؟",
+    "answer": "To get started, we need: access to your Facebook Page and Business Manager, your brand guidelines if you have them, a description of your products/services and target audience, and your goals and budget.",
+    "answer_ar": "للبدء نحتاج: صلاحية الوصول لصفحتك على فيسبوك ومدير الأعمال، إرشادات علامتك التجارية إن وجدت، وصف لمنتجاتك وخدماتك وجمهورك المستهدف، وأهدافك وميزانيتك."
   },
   {
     "id": 8,
-    "question": "Can I see examples of your previous work?",
-    "question_ar": "هل يمكنني رؤية أمثلة على أعمالك السابقة؟",
-    "answer": "Yes! You can explore my featured projects on this website — ESCO Motor Oils, VAKO Fashion, and TTC Educational Center. Each case study includes detailed strategy breakdowns, creative samples, and measurable results.",
-    "answer_ar": "نعم! يمكنك استعراض مشاريعي المميزة على هذا الموقع — ESCO لزيوت المحركات، فاكو للأزياء، ومركز TTC التعليمي. كل دراسة حالة تتضمن تفصيلًا للاستراتيجية ونماذج إبداعية ونتائج قابلة للقياس."
+    "question": "Can we see real examples of Saey's previous work?",
+    "question_ar": "هل يمكننا رؤية أمثلة حقيقية على أعمال سعي؟",
+    "answer": "Yes! Explore our featured case studies on this website — ESCO Motor Oils, VAKO Fashion, TTC Educational Center, and more. Each case study includes strategy breakdowns, creative samples, and measurable results with verified numbers.",
+    "answer_ar": "نعم! استعرض دراسات الحالة المميزة على موقعنا — ESCO لزيوت المحركات، فاكو للأزياء، مركز TTC التعليمي، وغيرها. كل دراسة حالة تتضمن تفصيلًا للاستراتيجية ونماذج إبداعية وأرقامًا موثقة وقابلة للقياس."
+  },
+  {
+    "id": 9,
+    "question": "Do you work with businesses outside of Egypt?",
+    "question_ar": "هل تعملون مع أعمال خارج مصر؟",
+    "answer": "Absolutely. While we're based in Edko, Beheira, Egypt, we work with clients across the MENA region and internationally. We've already partnered with an Egyptian doctor based in Germany. Digital marketing knows no borders.",
+    "answer_ar": "بالتأكيد. رغم تواجدنا في إدكو، البحيرة، مصر، نعمل مع عملاء في منطقة الشرق الأوسط وشمال أفريقيا وعلى المستوى الدولي. سبق تعاملنا مع طبيب مصري مقيم في ألمانيا. التسويق الرقمي لا حدود له."
+  },
+  {
+    "id": 10,
+    "question": "What's the difference between the plans?",
+    "question_ar": "ما الفرق بين الباقات؟",
+    "answer": "The Starter plan covers one platform with basic content. The Growth plan adds Meta Ads, more content, and a visual identity. The Elite plan is a fully integrated package with unlimited designs, website development, and a dedicated account manager. All plans are customizable — contact us for a tailored quote.",
+    "answer_ar": "الباقة الأساسية بتغطي منصة واحدة مع محتوى أساسي. باقة النمو بتضيف إعلانات ميتا ومحتوى أكثر وهوية بصرية. الباقة المتكاملة حزمة شاملة بتصميم غير محدود وتطوير موقع ومدير حساب مخصص. كل الباقات قابلة للتخصيص — تواصل معنا لعرض مخصص."
   }
 ]

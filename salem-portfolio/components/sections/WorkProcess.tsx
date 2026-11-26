@@ -6,8 +6,8 @@ import SectionHeader from '@/components/ui/SectionHeader';
 import { Search, Map, PenTool, Palette, Send, Megaphone, TrendingUp, BarChart3 } from 'lucide-react';
 import { useI18n } from '@/lib/i18n/context';
 
-const stepIcons = [Search, Map, PenTool, Palette, Send, Megaphone, TrendingUp, BarChart3];
-const stepColors = ['blue','violet','blue','violet','blue','violet','blue','violet'];
+const stepIcons = [Search, Map, PenTool, Palette];
+const stepColors = ['blue','violet','blue','violet'];
 const colorMap: Record<string, { iconBg: string; bg: string; border: string; text: string; connector: string }> = {
   blue:   { iconBg: 'bg-saey-blue',   bg: 'from-saey-blue/15 to-transparent',   border: 'border-saey-blue/20',   text: 'text-saey-blue',   connector: 'bg-saey-blue/30' },
   violet: { iconBg: 'bg-saey-violet', bg: 'from-saey-violet/15 to-transparent', border: 'border-saey-violet/20', text: 'text-saey-violet', connector: 'bg-saey-violet/30' },

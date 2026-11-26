@@ -27,7 +27,7 @@ export default function ProjectHero({ project }: Props) {
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <motion.div initial={{ opacity: 0, x: isRTL ? 20 : -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }} className="mb-12">
-          <Link href="/#projects" className="inline-flex items-center gap-2 text-gray-400 hover:text-amber-400 transition-colors duration-200 text-sm font-medium group">
+          <Link href="/projects" className="inline-flex items-center gap-2 text-gray-400 hover:text-amber-400 transition-colors duration-200 text-sm font-medium group">
             {isRTL
               ? <><ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />{t.project.backToProjects}</>
               : <><ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />{t.project.backToProjects}</>

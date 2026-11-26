@@ -1,18 +1,18 @@
 {
   "meta": {
-    "title": "Salem Rizk | Social Media Manager & Performance Marketer",
-    "description": "Premium social media management, Meta Ads, graphic design, video editing, and website development. Based in Edko, Beheira, Egypt."
+    "title": "Saey Digital Marketing Agency",
+    "description": "Saey Digital Marketing Agency — Social media management, Meta Ads, graphic design, video editing, and website development. Real results for real businesses."
   },
   "nav": {
     "home": "Home",
-    "about": "About",
+    "about": "About Us",
     "services": "Services",
-    "projects": "Projects",
+    "projects": "Our Work",
     "devProjects": "Dev Work",
     "results": "Results",
-    "skills": "Skills",
-    "contact": "Contact",
-    "cta": "Let's Work Together"
+    "skills": "Expertise",
+    "contact": "Contact Us",
+    "cta": "Get a Quote"
   },
   "hero": {
     "line1": "We Don't Just",
@@ -24,7 +24,7 @@
       "Growth.",
       "Impact."
     ],
-    "sub": "Saey Digital Marketing — social media management, creative content, high-performance Meta Ads, and web development. All under one expert team.",
+    "sub": "Saey Digital Marketing Agency — a specialized team that builds you a real digital presence that converts followers into customers. Everything under one professional management.",
     "stats": [
       {
         "value": "3.2M+",
@@ -35,33 +35,33 @@
         "label": "Ad Campaigns"
       },
       {
-        "value": "5+",
-        "label": "Active Clients"
+        "value": "20+",
+        "label": "Happy Clients"
       }
     ],
-    "cta_primary": "View Portfolio",
-    "cta_secondary": "Let's Work Together",
+    "cta_primary": "View Our Work",
+    "cta_secondary": "Get a Quote",
     "scroll": "SCROLL"
   },
   "about": {
-    "badge": "About Me",
-    "title": "Turning Digital Presence Into",
-    "highlight": "Business Growth",
-    "role": "Developer & Creative Designer",
+    "badge": "About Us",
+    "title": "Saey",
+    "highlight": "Digital Marketing Agency",
+    "role": "Full-Service Digital Marketing Agency",
     "location": "Beheira Governorate, Edko City",
-    "p1": "I'm Salem Rizk — a performance-focused Social Media Manager, Meta Ads specialist, and Creative Designer based in Edko, Beheira, Egypt. I don't just manage pages; I architect complete digital marketing systems that deliver measurable business results.",
-    "p2": "With 3+ years of hands-on experience across diverse industries — from automotive lubricants to fashion retail and education — I've developed a deep understanding of what moves people to act. Every campaign I run is designed with one goal in mind:",
-    "p2_highlight": "your return on investment",
-    "p3": "Currently working as a freelancer managing multiple projects simultaneously — page management, content design, ad campaigns, and web development. I believe real work in this field is measured by results, not just aesthetics.",
-    "p4": "My goal is to keep growing in digital marketing and development to deliver stronger and more professional services in the future.",
+    "p1": "Saey is a full-service digital marketing agency founded by Eng. Salem Rizk in Edko, Beheira. We don't just manage pages — we architect complete digital marketing systems that deliver measurable business results.",
+    "p2": "Our team combines technical and creative expertise in digital marketing, social media management, paid advertising, design, video production, and web development. Every decision is data-driven, every project is managed to agency standards.",
+    "p2_highlight": "Real work is measured by results",
+    "p3": "We manage multiple projects simultaneously with a clear and structured methodology — from page management and content design, to ad campaign execution and web development. We believe real marketing is measured by results, not aesthetics.",
+    "p4": "Our goal is to keep growing and expanding to deliver stronger, more professional services to our clients in Egypt and beyond.",
     "badges": [
-      "Meta Ads Certified",
-      "Creative Designer",
-      "Video Editor"
+      "Meta Ads Experts",
+      "Creative Design Team",
+      "Web Development"
     ],
     "expertise": [
       "Social Media Management",
-      "Meta Ads & PPC",
+      "Meta Ads",
       "Graphic Design",
       "Video Editing",
       "Content Strategy",
@@ -83,25 +83,25 @@
         "label": "Campaigns Launched"
       }
     ],
-    "cta_work": "Work With Me",
-    "cta_portfolio": "See My Work"
+    "cta_work": "Get a Quote",
+    "cta_portfolio": "View Our Work"
   },
   "services": {
-    "badge": "What I Offer",
+    "badge": "What We Offer",
     "title": "Services That ",
     "highlight": "Deliver Results",
     "subtitle": "A comprehensive suite of digital marketing services designed to grow your brand, engage your audience, and maximize your return on investment.",
-    "cta": "Start a Project",
+    "cta": "Get a Quote",
     "learnMore": "Learn More"
   },
   "projects": {
     "badge": "Case Studies",
-    "title": "Featured ",
-    "highlight": "Projects",
+    "title": "Our ",
+    "highlight": "Featured Work",
     "subtitle": "Real campaigns. Real results. Each project is a deep-dive into strategy, creative, and measurable business impact.",
     "cta_label": "View Project",
-    "cta_more": "Want to see more work? Contact me to view the full portfolio",
-    "cta_discuss": "Click here to view more",
+    "cta_more": "Want to see more of our work? Contact us to view the full portfolio",
+    "cta_discuss": "View more work",
     "labels": {
       "reach": "Total Reach",
       "roas": "ROAS",
@@ -228,6 +228,26 @@
           "value": "3-5/day",
           "label": "Daily Orders"
         }
+      },
+      {
+        "id": "waseem",
+        "title": "Al-Waseem Store",
+        "subtitle": "From Zero to 1,680 Followers in 15 Days — Ongoing Partnership",
+        "industry": "Fashion & Clothing",
+        "tags": ["Social Media Management","Video Production","Meta Ads","Brand Identity"],
+        "metric1": {"value": "1,680","label": "Followers in 15 Days"},
+        "metric2": {"value": "+80","label": "Customers Acquired"},
+        "metric3": {"value": "🔄","label": "Ongoing Partner"}
+      },
+      {
+        "id": "abbad-alrahman",
+        "title": "Abbad Al-Rahman Italian Bakery",
+        "subtitle": "From Zero to 613 Followers in 24 Hours",
+        "industry": "Food & Bakery",
+        "tags": ["Social Media Management","Brand Identity","Graphic Design","Page Building"],
+        "metric1": {"value": "613","label": "Followers in 24h"},
+        "metric2": {"value": "130K","label": "Total Views"},
+        "metric3": {"value": "+100 🔄","label": "Customers — In Progress"}
       }
     ]
   },
@@ -235,9 +255,9 @@
     "badge": "Proven Results",
     "title": "Campaign ",
     "highlight": "Achievements",
-    "subtitle": "Numbers don't lie. Here's what I've delivered across all client campaigns combined.",
+    "subtitle": "Numbers don't lie. Here's what we've delivered across all client campaigns combined.",
     "context": "These results were achieved across",
-    "clients": "4 major clients",
+    "clients": "6 active clients",
     "context2": "in the automotive, fashion, education, and healthcare industries — proving that the right strategy works across any sector.",
     "stats": [
       {
@@ -261,88 +281,72 @@
     ]
   },
   "why": {
-    "badge": "Why Choose Me",
+    "badge": "Why Choose Saey",
     "title": "Why Work ",
-    "highlight": "With Me?",
-    "subtitle": "The qualities that make every client engagement a success and every campaign a step closer to your goals.",
-    "cta_work": "Let's Work Together",
-    "cta_portfolio": "View Portfolio",
+    "highlight": "With Saey?",
+    "subtitle": "What makes every client partnership successful and every campaign a step closer to your goals.",
+    "cta_work": "Get a Quote",
+    "cta_portfolio": "View Our Work",
     "cta_title": "Ready to",
     "cta_highlight": "Grow Your Business?",
     "cta_sub": "Let's build something remarkable together. Your brand deserves a digital presence that converts.",
     "reasons": [
       {
-        "title": "Creative Thinking",
-        "description": "I approach every brand challenge with fresh, innovative ideas that stand out in crowded feeds and capture genuine attention."
+        "title": "Strategic Thinking",
+        "description": "We approach every brand challenge with fresh, innovative ideas built on deep market and audience understanding — no cookie-cutter solutions."
       },
       {
-        "title": "Performance Driven",
-        "description": "Every decision is backed by data. I optimize relentlessly until your campaigns deliver the best possible ROI."
+        "title": "Measurable Results",
+        "description": "Every decision is backed by data. We optimize relentlessly until your campaigns deliver the best possible ROI."
       },
       {
-        "title": "Fast Delivery",
-        "description": "I respect your time and deadlines. Projects are delivered on time, every time — without compromising quality."
+        "title": "On-Time Delivery",
+        "description": "We respect your time and deadlines. Projects are delivered on time, every time — without compromising quality."
       },
       {
         "title": "Attention to Detail",
-        "description": "From typography kerning to ad copy optimization — every pixel and every word is carefully crafted for maximum impact."
+        "description": "From design to ad copy — every element is carefully crafted for maximum impact and best performance."
       },
       {
         "title": "Data Analysis",
-        "description": "I turn complex analytics into clear, actionable insights that guide strategy and continuously improve performance."
+        "description": "We turn complex analytics into clear, actionable insights that guide strategy and continuously improve performance."
       },
       {
-        "title": "Marketing Experience",
-        "description": "3+ years managing real client accounts across automotive, fashion, and education — I know what actually works."
+        "title": "Real Experience",
+        "description": "3+ years managing real client accounts across diverse industries — we know what actually works."
       }
     ]
   },
   "process": {
-    "badge": "How I Work",
-    "title": "My Work ",
-    "highlight": "Process",
+    "badge": "Our Methodology",
+    "title": "How We ",
+    "highlight": "Work",
     "subtitle": "A proven, structured approach that transforms your goals into measurable results — every single time.",
     "steps": [
       {
-        "title": "Research",
-        "desc": "Deep-dive into your brand, audience, competitors, and market landscape to uncover opportunities."
+        "title": "Understand & Plan",
+        "desc": "We deep-dive into your project, analyze the market and competitors, define the audience, and build a data-driven content and campaign strategy."
       },
       {
-        "title": "Planning",
-        "desc": "Define goals, KPIs, content pillars, and a detailed campaign roadmap aligned with your budget."
+        "title": "Create & Design",
+        "desc": "We produce fresh, creative content — professional designs, Reels, videos, and ad copy that stops the scroll and moves the customer."
       },
       {
-        "title": "Content Creation",
-        "desc": "Write compelling copy, craft engaging scripts, and plan creative direction for all content."
+        "title": "Publish & Advertise",
+        "desc": "We publish at peak times and launch precision-targeted Meta campaigns — with continuous ad testing and daily performance optimization."
       },
       {
-        "title": "Design & Editing",
-        "desc": "Create premium visuals, Reels, and ad creatives that stop the scroll and drive action."
-      },
-      {
-        "title": "Publishing",
-        "desc": "Schedule and publish content at optimal times for maximum reach and engagement."
-      },
-      {
-        "title": "Advertising",
-        "desc": "Launch targeted Meta campaigns with strategic audience segmentation and creative testing."
-      },
-      {
-        "title": "Optimization",
-        "desc": "Analyze performance data daily, scale winning campaigns, and eliminate underperformers."
-      },
-      {
-        "title": "Reports",
-        "desc": "Deliver comprehensive monthly reports with insights, learnings, and next-month recommendations."
+        "title": "Measure & Improve",
+        "desc": "Transparent periodic reports with real numbers, lessons learned, and a plan for next month — continuous growth, not just delivery."
       }
     ]
   },
   "skills": {
-    "badge": "Expertise",
+    "badge": "Our Expertise",
     "title": "Tools & ",
     "highlight": "Skills",
     "subtitle": "A curated toolkit built over years of real client work across marketing, design, video, and web development.",
-    "toolsLabel": "Tools I Use Daily",
+    "toolsLabel": "Tools We Use Daily",
     "categories": [
       {
         "category": "Marketing & Advertising"
@@ -387,42 +391,42 @@
   },
   "testimonials": {
     "badge": "Client Stories",
-    "title": "What Clients ",
+    "title": "What Our Clients ",
     "highlight": "Say",
-    "subtitle": "Real feedback from real businesses who trusted me with their digital growth.",
+    "subtitle": "Real feedback from real businesses who trusted Saey with their digital growth.",
     "projectLabel": "Project"
   },
   "faq": {
     "badge": "FAQ",
     "title": "Frequently Asked ",
     "highlight": "Questions",
-    "subtitle": "Everything you need to know before we start working together.",
+    "subtitle": "Everything you need to know before working with Saey.",
     "stillQuestion": "Still have questions?",
-    "stillSub": "I'm happy to answer anything. Let's have a conversation.",
-    "contactBtn": "Contact Me"
+    "stillSub": "We're happy to answer anything. Let's have a conversation.",
+    "contactBtn": "Contact Us"
   },
   "contact": {
     "badge": "Get in Touch",
     "title": "Let's Build Something ",
     "highlight": "Remarkable",
-    "subtitle": "Ready to elevate your brand? Let's discuss your project and create a strategy that delivers real results.",
+    "subtitle": "Ready to elevate your brand? Send us your project details and our team will reach out on WhatsApp within 24 hours.",
     "readyTitle": "Ready to start?",
-    "readySub": "Whether you need a complete digital marketing strategy or a specific service, I'm here to help. Let's talk about your goals.",
+    "readySub": "Whether you need a complete digital marketing strategy or a specific service, the Saey team is here to help. Send your details and we'll get in touch.",
     "links": [
       {
         "label": "WhatsApp",
-        "value": "Chat on WhatsApp"
+        "value": "Chat with us on WhatsApp"
       },
       {
         "label": "Facebook",
-        "value": "Saey — Salem Rizk"
+        "value": "Saey Digital Marketing"
       },
       {
         "label": "Location",
         "value": "Beheira Governorate, Edko City"
       }
     ],
-    "formTitle": "Send a Message",
+    "formTitle": "Request a Quote",
     "nameLabel": "Full Name",
     "namePlaceholder": "Your name",
     "emailLabel": "Email Address",
@@ -431,12 +435,12 @@
     "emailPlaceholder": "your@email.com",
     "serviceLabel": "Service Needed",
     "servicePlaceholder": "Select a service...",
-    "messageLabel": "Your Message",
-    "messagePlaceholder": "Tell me about your project, goals, and any details that will help me understand your needs...",
-    "submitBtn": "Send Message",
-    "successTitle": "Message Sent!",
-    "successSub": "I'll get back to you within 24 hours.",
-    "privacy": "I respond within 24 hours · No spam, ever",
+    "messageLabel": "Project Details",
+    "messagePlaceholder": "Tell us about your project, goals, and any details that will help us prepare the best quote for you...",
+    "submitBtn": "Send Request",
+    "successTitle": "Request Received!",
+    "successSub": "The Saey team will contact you on WhatsApp within 24 hours.",
+    "privacy": "We respond within 24 hours · No spam, ever",
     "services": [
       "Social Media Management",
       "Meta Ads & Advertising",
@@ -444,11 +448,12 @@
       "Video Editing & Reels",
       "Content Strategy",
       "Website Development",
+      "Full Package",
       "Other"
     ]
   },
   "footer": {
-    "tagline": "Social Media Manager, Performance Marketer & Creative Designer based in Beheira Governorate, Edko City. Building brands that convert.",
+    "tagline": "Saey Digital Marketing Agency — a specialized team building powerful digital brands and delivering measurable results.",
     "location": "Beheira Governorate, Edko City",
     "copyright": "All rights reserved.",
     "madeIn": "Designed & Built with precision in Egypt 🇪🇬",
@@ -473,10 +478,10 @@
         "Dice Damanhour"
       ],
       "quick": [
-        "About Me",
+        "About Us",
+        "Plans & Pricing",
+        "Our Team",
         "Campaign Results",
-        "Skills",
-        "Work Process",
         "FAQ"
       ]
     }
@@ -500,8 +505,8 @@
     "statusLive": "Live",
     "statusProgress": "In Progress",
     "ctaTitle": "Need a Custom Web Solution?",
-    "ctaSubtitle": "From landing pages to full-stack platforms — I build fast, modern, and scalable web applications.",
-    "ctaBtn": "Start a Project"
+    "ctaSubtitle": "From landing pages to full-stack platforms — we build fast, modern, and scalable web applications.",
+    "ctaBtn": "Get a Quote"
   },
   "project": {
     "backToProjects": "Back to Projects",
@@ -535,7 +540,7 @@
       "badge": "Campaign Results",
       "title": "Numbers That",
       "highlight": "Speak",
-      "subtitle": "Concrete, measurable results achieved for"
+      "subtitle": "Concrete, measurable results we achieved for"
     },
     "beforeAfter": {
       "badge": "Transformation",
@@ -553,7 +558,7 @@
       "badge": "Creative Work",
       "title": "Design",
       "highlight": "Gallery",
-      "subtitle": "A selection of the creative assets produced for"
+      "subtitle": "A selection of the creative assets we produced for"
     },
     "timeline": {
       "badge": "How We Got There",
@@ -568,17 +573,17 @@
       "subtitle": "Explore other projects and results",
       "viewAll": "View All Projects",
       "viewCase": "View Case Study",
-      "cta": "Start Your Project"
+      "cta": "Get a Quote"
     }
   },
   "aboutPage": {
-    "title": "About Salem Rizk",
-    "heading": "From Content Creation to Founding Saey Digital Marketing.",
-    "bio1": "My journey began in digital content creation — specifically in movie summaries and entertainment content, producing over 600 videos in a short period. It started as a passion for storytelling and creativity, not knowing it would become the foundation for everything that followed.",
-    "bio2": "While studying, I didn't wait for graduation to gain real experience. I was designing visual identities and building full websites for actual clients — earning hands-on skills that went far beyond any classroom. Every project sharpened both my technical and creative edge simultaneously.",
-    "bio3": "I took on the role of Administrative Director and Media Manager at Al-Hilal Alexandrian Club. I was responsible for the club's digital presence, administrative operations coordination, marketing, and social media management. A real-world school in managing an institution from the inside.",
-    "bio4": "I led digital marketing for TTC Educational Center in Alexandria, driving measurable growth in enrollment and reach. Then came ESCO Motor Oils — a brand that went from zero digital presence to a recognized name in its industry within months. Both cases became proof that the right strategy delivers results.",
-    "bio5": "The portfolio expanded to include Vaco clothing store — full digital marketing and creative content from scratch to building a solid presence. Then came Dice Damanhour branch, where I handled all marketing and creative design. On another front, I joined Nojom Al-Mustaqbal Academy as Technical and Administrative Director. In parallel came the first real international partnership — an Egyptian doctor based in Germany reached out to collaborate on promoting a platform publishing AI-generated images and videos. The partnership was formed, and over 10 YouTube channels joined in support of the concept. A moment that proved great work crosses borders.",
-    "bio6": "As the client roster grew and projects diversified, the next step became clear: founding Saey Digital Marketing — a professional, agency-structured operation built on real systems and clear methodology. Saey is not just a name; it's an approach. Every client gets a tailored strategy, every project is managed from brief to result with agency-level standards. Today the active portfolio includes five clients — ESCO, TTC, Dice Damanhour, Vaco, and Dr. Mohamed Abdulaziz Salman's clinic — alongside the Technical Director role at Bara'em Nojom Al-Mustaqbal Academy. One team, one system, real results."
+    "title": "About Saey Agency",
+    "heading": "From Content Creation to Founding Saey Digital Marketing Agency.",
+    "bio1": "Saey's story began with a genuine passion for digital content creation — specifically in movie summaries and entertainment content, producing over 600 videos in a short period. It started as a love for creativity and storytelling, without knowing it would become the foundation for the agency that followed.",
+    "bio2": "While studying, Saey's founder Eng. Salem Rizk didn't settle for academic seats alone. He was designing visual identities and building full websites for actual clients — earning hands-on skills that went far beyond any classroom. Every project sharpened both technical and creative expertise simultaneously.",
+    "bio3": "Salem took on the role of Administrative Director and Media Manager at Al-Hilal Alexandrian Club — responsible for the club's digital presence, administrative operations, marketing, and social media management. A real-world school in managing an institution from the inside.",
+    "bio4": "TTC Educational Center in Alexandria became the first real test of a complete digital strategy — measurable leaps in enrollment and reach. Then came ESCO Motor Oils — from zero digital presence to a recognized brand in its industry within months. Both cases became living proof that the right strategy delivers results.",
+    "bio5": "The portfolio expanded to include Vaco clothing store and Dice Damanhour branch — full digital marketing and creative design for each. On another front, the first real international partnership emerged — an Egyptian doctor based in Germany reached out to collaborate on a platform publishing AI-generated content. Over 10 YouTube channels joined in support — a moment that proved great work crosses borders.",
+    "bio6": "As the client roster grew and projects diversified, the natural step was clear: founding Saey Digital Marketing Agency — a professional, agency-structured operation built on real systems and clear methodology. Saey is not just a name; it's an approach. Every client gets a tailored strategy, every project is managed from brief to result with agency-level standards. Today the active portfolio includes six clients — ESCO, TTC, Dice Damanhour, Vaco, Dr. Mohamed Abdulaziz Salman, and Al-Waseem Store — all under one team, one system, real results."
   }
 }

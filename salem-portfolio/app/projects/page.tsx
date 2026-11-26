@@ -9,9 +9,9 @@ const SITE_URL = 'https://salemrizk.online';
 const OG_IMAGE = `${SITE_URL}/logo.png`;
 
 export const metadata: Metadata = {
-  title: 'دراسات الحالة والمشاريع | سعي — م. سالم رزق',
+  title: 'أعمالنا ودراسات الحالة | وكالة سعي للتسويق الرقمي',
   description:
-    'استعرض دراسات الحالة الحقيقية لـ م. سالم رزق — نتائج قابلة للقياس في إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك وتطوير مواقع لعملاء في مصر.',
+    'استعرض دراسات الحالة الحقيقية لوكالة سعي — نتائج قابلة للقياس في إعلانات ميتا، إدارة وسائل التواصل، تصميم جرافيك وتطوير مواقع لعملاء في مصر.',
   alternates: {
     canonical: `${SITE_URL}/projects`,
     languages: {
@@ -24,16 +24,16 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     url: `${SITE_URL}/projects`,
-    title: 'دراسات الحالة والمشاريع | سعي — م. سالم رزق',
+    title: 'أعمالنا ودراسات الحالة | وكالة سعي للتسويق الرقمي',
     description:
-      'نتائج حقيقية وقابلة للقياس — إعلانات ميتا، إدارة السوشيال، تصميم وتطوير مواقع من م. سالم رزق.',
-    images: [{ url: OG_IMAGE, width: 1080, height: 1080, alt: 'مشاريع سعي — م. سالم رزق', type: 'image/png' }],
+      'نتائج حقيقية وقابلة للقياس — إعلانات ميتا، إدارة السوشيال، تصميم وتطوير مواقع من وكالة سعي.',
+    images: [{ url: OG_IMAGE, width: 1080, height: 1080, alt: 'أعمال وكالة سعي للتسويق الرقمي', type: 'image/png' }],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@salemrizk',
     creator: '@salemrizk',
-    title: 'دراسات الحالة | سعي — م. سالم رزق',
+    title: 'أعمالنا ودراسات الحالة | وكالة سعي',
     description: 'نتائج حقيقية — إعلانات ميتا، سوشيال ميديا، تصميم وتطوير مواقع.',
     images: [OG_IMAGE],
   },
@@ -54,7 +54,7 @@ export default function ProjectsPage() {
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'دراسات الحالة — سعي · م. سالم رزق',
+    name: 'أعمال ودراسات الحالة — وكالة سعي للتسويق الرقمي',
     url: `${SITE_URL}/projects`,
     numberOfItems: projects.length,
     itemListElement: projects.map((p, i) => ({
@@ -80,7 +80,7 @@ export default function ProjectsPage() {
 
         <div className="relative max-w-5xl mx-auto px-6 lg:px-8 text-center text-white">
           <Link
-            href="/#projects"
+            href="/"
             className="inline-flex items-center gap-2 text-white/50 hover:text-white/80 text-sm mb-8 transition-colors"
           >
             <ArrowLeft size={14} />
@@ -199,7 +199,7 @@ export default function ProjectsPage() {
         <div className="text-center mt-16 pt-12 border-t border-blue-100">
           <p className="text-gray-400 text-sm mb-4">عايز تشتغل معنا؟</p>
           <Link
-            href="/#contact"
+            href="/contact"
             className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full border-2 border-[#146CFF] text-[#146CFF] font-semibold hover:bg-[#146CFF] hover:text-white transition-all duration-200"
           >
             تواصل معنا

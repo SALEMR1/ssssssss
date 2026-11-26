@@ -33,7 +33,7 @@ export default function OfflinePage() {
       <div className="mb-8 opacity-90">
         <Image
           src="/logo.png"
-          alt="سعي — م. سالم رزق"
+          alt="وكالة سعي للتسويق الرقمي"
           width={80}
           height={80}
           className="rounded-xl"
@@ -72,9 +72,8 @@ export default function OfflinePage() {
         {isRetrying ? 'جاري المحاولة...' : 'حاول مجدداً'}
       </button>
 
-      {/* Footer credit */}
       <p className="mt-16 text-white/25 text-xs">
-        سعي للتسويق الرقمي — م. سالم رزق
+        وكالة سعي للتسويق الرقمي
       </p>
     </div>
   );

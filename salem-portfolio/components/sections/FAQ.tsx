@@ -65,7 +65,7 @@ export default function FAQ() {
           <HelpCircle size={32} className="text-saey-blue mx-auto mb-3" />
           <h3 className="text-saey-navy font-bold text-xl mb-2">{t.faq.stillQuestion}</h3>
           <p className="text-saey-muted mb-6">{t.faq.stillSub}</p>
-          <Link href="/#contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-saey-blue text-white font-semibold hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-200 transition-all duration-300">
+          <Link href="/contact" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-saey-blue text-white font-semibold hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-200 transition-all duration-300">
             {t.faq.contactBtn}
           </Link>
         </motion.div>

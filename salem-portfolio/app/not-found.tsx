@@ -3,7 +3,7 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'الصفحة غير موجودة — 404 | سعي · م. سالم رزق',
+  title: 'الصفحة غير موجودة — 404 | وكالة سعي للتسويق الرقمي',
   robots: { index: false, follow: false },
 };
 
@@ -17,7 +17,7 @@ export default function NotFound() {
       <div className="mb-8 opacity-90">
         <Image
           src="/logo.png"
-          alt="سعي — م. سالم رزق"
+          alt="وكالة سعي للتسويق الرقمي"
           width={72}
           height={72}
           className="rounded-xl"
@@ -48,9 +48,8 @@ export default function NotFound() {
         العودة للرئيسية
       </Link>
 
-      {/* Footer credit */}
       <p className="mt-16 text-white/25 text-xs">
-        سعي للتسويق الرقمي — م. سالم رزق
+        وكالة سعي للتسويق الرقمي
       </p>
     </div>
   );

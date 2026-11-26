@@ -66,7 +66,7 @@ export default function StickyCTA() {
               {/* CTA + Dismiss */}
               <div className="flex items-center gap-2 flex-shrink-0">
                 <Link
-                  href="/#contact"
+                  href="/contact"
                   className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-saey-blue hover:bg-blue-700 text-white text-xs font-bold transition-colors duration-200 whitespace-nowrap"
                 >
                   {t.nav.cta}

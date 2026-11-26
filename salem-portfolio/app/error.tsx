@@ -25,7 +25,7 @@ export default function GlobalError({
       <div className="mb-8 opacity-90">
         <Image
           src="/logo.png"
-          alt="سعي — م. سالم رزق"
+          alt="وكالة سعي للتسويق الرقمي"
           width={72}
           height={72}
           className="rounded-xl"
@@ -61,7 +61,7 @@ export default function GlobalError({
       </div>
 
       <p className="mt-16 text-white/25 text-xs">
-        سعي للتسويق الرقمي — م. سالم رزق
+        وكالة سعي للتسويق الرقمي
       </p>
     </div>
   );

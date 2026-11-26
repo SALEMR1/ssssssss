@@ -84,7 +84,7 @@ export default function Services() {
         </motion.div>
 
         <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="text-center mt-16">
-          <Link href="/#contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-saey-blue text-white font-semibold text-lg hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-0.5">
+          <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-saey-blue text-white font-semibold text-lg hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-0.5">
             {t.services.cta} <ArrowRight size={20} />
           </Link>
         </motion.div>

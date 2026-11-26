@@ -11,7 +11,7 @@ import galleryData from '@/data/gallery.json';
 import { useI18n } from '@/lib/i18n/context';
 
 export default function DesignGallery() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const enCategories = ['All', 'Posts', 'Carousels', 'Ads', 'Stories', 'Branding'];
 
   // Only show categories that have at least one design item
@@ -116,7 +116,9 @@ export default function DesignGallery() {
                 </div>
                 <div className="absolute bottom-3 left-3 z-10">
                   <span className="px-2 py-1 rounded-lg text-xs font-semibold bg-white/90 text-saey-navy backdrop-blur-sm border border-blue-100">
-                    {item.category}
+                    {lang === 'ar'
+                      ? ({ Posts: 'منشورات', Carousels: 'كاروسيل', Ads: 'إعلانات', Stories: 'ستوري', Branding: 'هوية بصرية' } as Record<string,string>)[item.category] || item.category
+                      : item.category}
                   </span>
                 </div>
               </motion.div>

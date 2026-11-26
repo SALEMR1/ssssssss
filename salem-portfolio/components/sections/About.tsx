@@ -41,10 +41,10 @@ export default function About() {
             <div className="relative rounded-3xl overflow-hidden bg-white border border-blue-100 p-1 shadow-lg shadow-blue-100/50">
               <div className="rounded-2xl bg-white p-8 space-y-6">
                 <div className="w-32 h-32 rounded-full overflow-hidden shadow-lg shadow-saey-blue/20 mx-auto">
-                  <Image src="/logo.png" alt="Salem Rizk" width={128} height={128} className="w-full h-full object-cover rounded-full" />
+                  <Image src="/logo.png" alt="وكالة سعي" width={128} height={128} className="w-full h-full object-cover rounded-full" />
                 </div>
                 <div className="text-center">
-                  <h3 className="text-2xl font-black text-saey-navy">Salem Rizk</h3>
+                  <h3 className="text-2xl font-black text-saey-navy">سعي للتسويق الرقمي</h3>
                   <p className="text-saey-blue text-sm font-medium mt-1">{t.about.role}</p>
                   <p className="text-saey-muted text-sm mt-1">{t.about.location} 🇪🇬</p>
                 </div>
@@ -129,10 +129,10 @@ export default function About() {
             </motion.div>
 
             <motion.div variants={fadeIn('up', 0.4)} className="flex gap-4 pt-2">
-              <Link href="/#contact" className="px-6 py-3 rounded-xl bg-gradient-to-r from-saey-blue to-saey-violet text-white font-semibold transition-all duration-300">
+              <Link href="/contact" className="px-6 py-3 rounded-xl bg-gradient-to-r from-saey-blue to-saey-violet text-white font-semibold transition-all duration-300">
                 {t.about.cta_work}
               </Link>
-              <Link href="/#projects" className="px-6 py-3 rounded-xl bg-white border border-saey-blue/20 text-saey-navy font-semibold transition-colors duration-300 hover:border-saey-blue/40">
+              <Link href="/projects" className="px-6 py-3 rounded-xl bg-white border border-saey-blue/20 text-saey-navy font-semibold transition-colors duration-300 hover:border-saey-blue/40">
                 {t.about.cta_portfolio}
               </Link>
             </motion.div>

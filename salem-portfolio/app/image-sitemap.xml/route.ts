@@ -20,12 +20,16 @@ export async function GET() {
       return `
   <url>
     <loc>${SITE_URL}/projects/${p.slug}</loc>
-    ${images.map((img: string) => `
+    ${images.map((img: string) => {
+      // Decode first to avoid double-encoding already-encoded URLs
+      const safeUrl = encodeURI(decodeURI(img));
+      return `
     <image:image>
-      <image:loc>${encodeURI(img)}</image:loc>
+      <image:loc>${safeUrl}</image:loc>
       <image:title>${p.title_ar || p.title} — سعي · م. سالم رزق</image:title>
       <image:caption>${p.overview_ar ? p.overview_ar.slice(0, 100) : p.overview.slice(0, 100)}</image:caption>
-    </image:image>`).join('')}
+    </image:image>`;
+    }).join('')}
   </url>`;
     }).join('');
 

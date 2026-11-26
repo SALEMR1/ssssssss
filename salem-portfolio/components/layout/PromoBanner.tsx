@@ -10,7 +10,7 @@ type Variant = 'facebook' | 'youtube';
 
 const SESSION_KEY = 'saey_promo_v3';
 const VISIT_KEY   = 'saey_visits_v3';
-const SHOW_AFTER  = 0;    // TEST: show immediately
+const SHOW_AFTER  = 4000;   // ms before banner appears
 const AUTO_CLOSE  = 14000;
 
 const CONFIG: Record<Variant, {

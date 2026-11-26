@@ -66,47 +66,75 @@ export default function VideoPortfolio() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <SectionHeader badge={t.videos.badge} title={t.videos.title} highlight={t.videos.highlight} subtitle={t.videos.subtitle} light />
 
-        {/* Filter — only show buttons for categories with real videos */}
+        {/* Filter — fixed: compare activeCategory with display labels directly */}
         <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }}
           className="flex flex-wrap justify-center gap-3 mb-12">
           {t.videos.categories.filter((cat, i) => {
-            if (i === 0) return true; // Always show "All"
+            if (i === 0) return true;
             const enKey = labelToEnKey[cat] ?? cat;
             return realVideos.some((v) => v.category === enKey);
-          }).map((cat) => (
-            <button key={cat} onClick={() => setActiveCategory(cat)}
-              className={`px-4 py-2 rounded-lg text-xs font-semibold transition-all duration-300 ${activeEnCat === cat ? 'bg-saey-blue text-white shadow-md shadow-blue-200' : 'bg-white border border-blue-100 text-saey-muted hover:border-blue-300'}`}>{cat}</button>
-          ))}
+          }).map((cat) => {
+            const isActive = activeCategory === cat;
+            return (
+              <button key={cat} onClick={() => setActiveCategory(cat)}
+                className={`px-4 py-2 rounded-lg text-xs font-semibold transition-all duration-300 ${
+                  isActive
+                    ? 'bg-saey-blue text-white shadow-md shadow-blue-200'
+                    : 'bg-white border border-blue-100 text-saey-muted hover:border-blue-300 hover:text-saey-navy'
+                }`}
+              >
+                {cat}
+              </button>
+            );
+          })}
         </motion.div>
 
         {/* Grid */}
         <motion.div variants={staggerContainer(0.1, 0)} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-50px' }}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filtered.map((video) => {
+          {filtered.map((video, index) => {
             const gradient = categoryColors[video.category] ?? 'from-saey-blue to-saey-violet';
             const displayTitle = lang === 'ar' ? video.title_ar || video.title : video.title;
             const displayCat = lang === 'ar' ? video.category_ar || video.category : video.category;
             const displayDesc = lang === 'ar' ? video.description_ar || video.description : video.description;
             return (
-              <motion.div key={video.id} variants={fadeIn('up', 0)} whileHover={{ y: -6 }}
+              <motion.div key={video.id} variants={fadeIn('up', index * 0.06)} whileHover={{ y: -6 }}
                 className="group relative rounded-3xl overflow-hidden border border-blue-100 bg-white hover:border-blue-300 cursor-pointer transition-all duration-500 hover:shadow-xl hover:shadow-blue-100/60"
                 onClick={() => setSelectedVideo({ title: displayTitle, embedCode: video.embedCode })}>
-                <div className="relative aspect-video bg-gradient-to-br from-gray-100 to-gray-200 overflow-hidden">
-                  <div className={`absolute inset-0 bg-gradient-to-br ${gradient} opacity-20`} />
+
+                {/* Thumbnail with strong gradient identity */}
+                <div className="relative aspect-video overflow-hidden">
+                  <div className={`absolute inset-0 bg-gradient-to-br ${gradient}`} />
+                  {/* Pattern overlay */}
+                  <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle,_white_1px,_transparent_1px)] bg-[size:20px_20px]" />
+                  {/* Video number */}
+                  <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-white text-xs font-black">
+                    {String(index + 1).padStart(2, '0')}
+                  </div>
+                  {/* Category pill */}
+                  <div className="absolute top-4 left-4 px-2.5 py-1 rounded-full bg-white/20 backdrop-blur-sm text-white text-[10px] font-bold">
+                    {displayCat}
+                  </div>
+                  {/* Play button */}
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <motion.div whileHover={{ scale: 1.1 }} className={`w-16 h-16 rounded-full bg-gradient-to-br ${gradient} flex items-center justify-center shadow-xl opacity-90 group-hover:opacity-100 transition-opacity duration-300`}>
+                    <motion.div
+                      whileHover={{ scale: 1.15 }}
+                      className="w-16 h-16 rounded-full bg-white/25 backdrop-blur-sm border-2 border-white/40 flex items-center justify-center shadow-xl group-hover:bg-white/35 transition-all duration-300"
+                    >
                       <Play size={24} className="text-white ml-1" />
                     </motion.div>
                   </div>
-                  <div className="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-black/70 text-white text-xs font-medium backdrop-blur-sm">{video.duration}</div>
-                </div>
-                <div className="p-5 space-y-2">
-                  <h3 className="text-saey-navy font-bold group-hover:text-saey-blue transition-colors">{displayTitle}</h3>
-                  <p className="text-saey-muted text-sm leading-relaxed">{displayDesc}</p>
-                  <div className="flex items-center gap-2 pt-1">
-                    <Tag size={12} className="text-saey-blue" />
-                    <span className={`text-xs font-semibold bg-gradient-to-r ${gradient} bg-clip-text text-transparent`}>{displayCat}</span>
+                  {/* Duration */}
+                  <div className="absolute bottom-3 right-3 px-2 py-1 rounded-lg bg-black/50 text-white text-xs font-medium backdrop-blur-sm">
+                    {video.duration}
                   </div>
+                </div>
+
+                <div className="p-5 space-y-1.5">
+                  <h3 className="text-saey-navy font-bold text-sm leading-tight group-hover:text-saey-blue transition-colors line-clamp-1">
+                    {displayTitle}
+                  </h3>
+                  <p className="text-saey-muted text-xs leading-relaxed line-clamp-2">{displayDesc}</p>
                 </div>
               </motion.div>
             );

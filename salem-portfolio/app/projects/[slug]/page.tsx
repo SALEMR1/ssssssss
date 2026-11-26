@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const project = (projectsData as Project[]).find((p) => p.slug === slug);
   if (!project) return {};
 
-  const title = `${project.title_ar || project.title} — دراسة حالة | سعي · م. سالم رزق`;
+  const title = `${project.title_ar || project.title} — دراسة حالة | وكالة سعي للتسويق الرقمي`;
   const description = project.overview_ar
     ? project.overview_ar.slice(0, 160)
     : project.overview.slice(0, 160);
@@ -45,10 +45,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     keywords: [
       project.title, project.title_ar,
       project.industry, project.industry_ar,
-      'سعي للتسويق الرقمي', 'م. سالم رزق', 'Salem Rizk', 'Saey',
-      'دراسة حالة تسويق رقمي', 'إعلانات ميتا مصر', 'digital marketing Egypt',
+      'سعي للتسويق الرقمي', 'وكالة سعي', 'Salem Rizk', 'Saey',
+      'دراسة حالة تسويق رقمي', 'إعلانات ميتا مصر', 'digital marketing agency Egypt',
     ].filter((k): k is string => Boolean(k)),
-    authors: [{ name: 'م. سالم رزق — سعي', url: SITE_URL }],
+    authors: [{ name: 'وكالة سعي للتسويق الرقمي', url: SITE_URL }],
     alternates: {
       canonical: url,
       languages: {
@@ -64,7 +64,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url,
       type: 'article',
       locale: 'ar_EG',
-      siteName: 'سعي — م. سالم رزق',
+      siteName: 'وكالة سعي للتسويق الرقمي',
       images: [{ url: image, width: 1200, height: 630, alt: `${project.title_ar || project.title} — سعي` }],
     },
     twitter: {
@@ -114,7 +114,7 @@ export default async function ProjectPage({ params }: PageProps) {
       logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo.png` },
     },
     datePublished: `${project.year}-01-01`,
-    dateModified: new Date().toISOString().split('T')[0],
+    dateModified: `${project.year}-12-31`,
     inLanguage: ['ar', 'en'],
     keywords: [project.title, project.industry, 'تسويق رقمي', 'digital marketing Egypt'].join(', '),
   };
@@ -124,7 +124,8 @@ export default async function ProjectPage({ params }: PageProps) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: SITE_URL },
-      { '@type': 'ListItem', position: 2, name: project.title_ar || project.title, item: `${SITE_URL}/projects/${slug}` },
+      { '@type': 'ListItem', position: 2, name: 'المشاريع', item: `${SITE_URL}/projects` },
+      { '@type': 'ListItem', position: 3, name: project.title_ar || project.title, item: `${SITE_URL}/projects/${slug}` },
     ],
   };
 
@@ -144,6 +145,36 @@ export default async function ProjectPage({ params }: PageProps) {
       <ProjectTimeline project={project} />
       <ProjectTools project={project} />
       <ProjectRelated projects={relatedProjects as RelatedProject[]} />
+
+      {/* ── Agency CTA — convert case study readers into leads ── */}
+      <section className="py-20 bg-[#07152E]">
+        <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
+          <p className="text-white/50 text-xs font-semibold tracking-widest uppercase mb-4">
+            وكالة سعي للتسويق الرقمي
+          </p>
+          <h2 className="text-3xl sm:text-4xl font-black text-white mb-4">
+            عايز نفس النتائج لعملك؟
+          </h2>
+          <p className="text-white/60 text-lg mb-8 max-w-xl mx-auto leading-relaxed">
+            استراتيجية مخصصة، فريق متخصص، ونتائج قابلة للقياس — اطلب عرض سعر مجاني الآن.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
+              style={{ background: 'linear-gradient(135deg, #146CFF, #6A3DFF)', boxShadow: '0 4px 20px rgba(20,108,255,0.35)' }}
+            >
+              اطلب عرض سعر مجاني
+            </a>
+            <a
+              href="/projects"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl border-2 border-white/20 text-white/80 font-semibold hover:border-white/40 hover:text-white transition-all duration-200"
+            >
+              استعرض باقي الأعمال
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
