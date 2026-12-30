@@ -1,10 +1,12 @@
-const CACHE_NAME = 'salemrizk-v1';
+const CACHE_NAME = 'salemrizk-v3';
 
 // Pages and assets to pre-cache on install
 const PRECACHE_URLS = [
   '/',
   '/offline',
   '/logo.png',
+  '/favicon.ico',
+  '/icon-192.png',
 ];
 
 // ── Install: pre-cache critical assets ──────────────────────────────────────
@@ -38,21 +40,25 @@ self.addEventListener('fetch', (event) => {
   // Only handle same-origin requests
   if (url.origin !== self.location.origin) return;
 
-  // Navigation requests (HTML pages) — network first, fall back to /offline
+  // Never intercept Next.js internals, HMR, or the worker itself
+  if (
+    url.pathname.startsWith('/_next/') ||
+    url.pathname.startsWith('/__next') ||
+    url.pathname === '/sw.js'
+  ) {
+    return;
+  }
+
+  // Navigation requests (HTML pages) — network first, fall back to cache/offline.
+  // Do not cache HTML documents: replaying them makes the browser report
+  // transferSize 0, which breaks Next.js and can force a reload loop.
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request)
-        .then((response) => {
-          // Cache a fresh copy on success
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
-          return response;
-        })
-        .catch(() =>
-          caches.match(request).then(
-            (cached) => cached || caches.match('/offline')
-          )
+      fetch(request).catch(() =>
+        caches.match(request).then(
+          (cached) => cached || caches.match('/offline')
         )
+      )
     );
     return;
   }

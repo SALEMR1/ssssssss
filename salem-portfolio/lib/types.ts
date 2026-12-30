@@ -121,7 +121,15 @@ export interface Project {
   beforeAfter?: BeforeAfterItem[];
   achievements?: Achievement[];
   gallery?: GalleryImage[];
+  videos?: ProjectVideo[];
   testimonial?: ProjectTestimonial;
   timeline?: TimelinePhase[];
   tools?: string[];
+}
+
+export interface ProjectVideo {
+  title: string;
+  title_ar?: string;
+  embedUrl: string;
+  href?: string;
 }

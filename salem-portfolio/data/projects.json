@@ -1612,12 +1612,12 @@
     "slug": "waseem",
     "title": "Al-Waseem Fashion Store",
     "title_ar": "محل الوسيم",
-    "subtitle": "From Zero to 1,680 Followers in 15 Days — Ongoing Partnership",
-    "subtitle_ar": "من الصفر إلى 1,680 متابع في 15 يوم — شراكة مستمرة",
+    "subtitle": "Social Media Management & Brand Identity — In Progress",
+    "subtitle_ar": "إدارة وسائل التواصل والهوية البصرية — قيد التنفيذ",
     "industry": "Fashion Retail",
     "industry_ar": "أزياء وملابس",
     "duration": "2026 — Present",
-    "duration_ar": "منذ 2026 — مستمر",
+    "duration_ar": "منذ 2026 حتى الآن",
     "year": "2026",
     "coverImage": "https://ik.imagekit.io/salem/%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D9%85%20/paner.jpg",
     "heroImage": "https://ik.imagekit.io/salem/%D9%85%D8%AD%D9%84%20%D8%A7%D9%84%D9%88%D8%B3%D9%8A%D9%85%20/paner.jpg",
@@ -1625,196 +1625,186 @@
     "color": "#C9A96E",
     "tags": [
       "Social Media Management",
-      "Video Production",
-      "Meta Ads",
+      "Graphic Design",
       "Brand Identity",
-      "Ongoing Partnership"
+      "Meta Ads",
+      "Content Creation"
     ],
     "tags_ar": [
       "إدارة وسائل التواصل",
-      "تصوير وإنتاج فيديو",
-      "إعلانات ميتا",
+      "تصميم جرافيك",
       "هوية بصرية",
-      "شراكة مستمرة"
+      "إعلانات ميتا",
+      "صناعة المحتوى"
     ],
-    "overview": "Al-Waseem is a fashion retail store in Damanhour, next to the tunnel at Borg El-Banna. We started from absolute zero — no page, no identity, no content. We rebuilt and optimized the page, started filming videos, and within 15 days achieved 1,680 followers and over 80 customers. A Meta ad campaign generated strong sales. This is not a one-time service — Al-Waseem is an ongoing monthly partner with Saey.",
-    "overview_ar": "محل الوسيم متجر أزياء في دمنهور بجوار النفق برج البنا. بدأنا من الصفر المطلق — لا صفحة ولا هوية ولا محتوى. أعدنا تظبيط الصفحة، بدأنا تصوير فيديوهات، وخلال 15 يوم حققنا 1,680 متابع وأكثر من 80 عميل. حملة إعلانية حققت مبيعات قوية. الوسيم مش مجرد خدمة انتهت — هو شريك شهري مستمر مع سعي.",
-    "challenge": "The store had a Facebook page but was completely inactive — zero content, zero engagement, no identity, no strategy. It needed a full restart from scratch.",
-    "challenge_ar": "كان للمحل صفحة فيسبوك لكنها خاملة تماماً — لا محتوى ولا تفاعل ولا هوية ولا استراتيجية. كان يحتاج إعادة انطلاق كاملة من الصفر.",
+    "overview": "Al-Waseem is a fashion retail store located in Damanhour, next to the tunnel at Borg El-Banna. We are currently building the full digital presence for the store from scratch — including brand identity, social media management, and paid advertising.",
+    "overview_ar": "محل الوسيم متجر أزياء يقع في دمنهور بجوار النفق برج البنا. نعمل حالياً على بناء الحضور الرقمي المتكامل للمحل من الصفر — هوية بصرية، إدارة وسائل التواصل، وإعلانات مموّلة.",
+    "challenge": "The store had no digital presence and needed a complete brand identity built from scratch before any marketing activity could begin.",
+    "challenge_ar": "لم يكن للمحل أي حضور رقمي، وكان يحتاج إلى بناء هوية بصرية متكاملة من الصفر قبل البدء في أي نشاط تسويقي.",
     "challengePoints": [
-      "Inactive Facebook page with no content",
+      "No social media presence",
       "No brand identity or visual guidelines",
-      "No video content or filming strategy",
-      "Zero engagement and no customer flow",
-      "No paid advertising experience"
+      "No digital marketing strategy",
+      "Starting from zero audience"
     ],
     "challengePoints_ar": [
-      "صفحة فيسبوك خاملة بدون أي محتوى",
+      "غياب تام عن منصات التواصل الاجتماعي",
       "لا هوية بصرية ولا إرشادات للعلامة التجارية",
-      "لا محتوى فيديو ولا استراتيجية تصوير",
-      "صفر تفاعل ولا تدفق عملاء",
-      "لا خبرة في الإعلانات المدفوعة"
+      "لا استراتيجية تسويق رقمي",
+      "البداية من صفر جمهور"
     ],
     "objectives": [
-      "Rebuild and optimize the Facebook page",
-      "Start filming professional videos for the store",
-      "Achieve rapid follower growth organically",
-      "Run Meta ad campaigns for sales",
-      "Build a continuous monthly partnership"
+      "Build a complete brand identity",
+      "Launch and manage social media channels",
+      "Run targeted Meta ad campaigns",
+      "Drive daily customer inquiries"
     ],
     "objectives_ar": [
-      "إعادة تظبيط وتحسين صفحة فيسبوك",
-      "البدء في تصوير فيديوهات احترافية للمحل",
-      "تحقيق نمو سريع في المتابعين بشكل عضوي",
-      "تشغيل حملات إعلانات ميتا لتحقيق مبيعات",
-      "بناء شراكة شهرية مستمرة"
+      "بناء هوية بصرية متكاملة",
+      "إطلاق وإدارة حسابات السوشيال ميديا",
+      "تشغيل حملات إعلانات ميتا مستهدفة",
+      "تحقيق استفسارات يومية من العملاء"
     ],
-    "strategy": "We started by rebuilding the page identity and cover, then moved to filming real videos from inside the store showing the products. We combined organic content with a targeted Meta ads campaign. The result was explosive growth in 15 days and steady customer flow — and the relationship continues monthly.",
-    "strategy_ar": "بدأنا بإعادة بناء هوية الصفحة والغلاف، ثم انتقلنا لتصوير فيديوهات حقيقية من داخل المحل تعرض المنتجات. جمعنا المحتوى العضوي مع حملة إعلانات ميتا مستهدفة. النتيجة كانت نمواً انفجارياً خلال 15 يوم وتدفقاً مستمراً للعملاء — والعلاقة مستمرة شهرياً.",
+    "strategy": "We started by designing a complete brand identity that reflects the store's personality, then launched social media channels with a consistent content strategy.",
+    "strategy_ar": "بدأنا بتصميم هوية بصرية متكاملة تعبّر عن شخصية المحل، ثم أطلقنا حسابات السوشيال ميديا بخطة محتوى منتظمة.",
     "strategyPoints": [
-      "Full page rebuild: profile, cover, and identity",
-      "Professional video filming inside the store",
-      "Organic content strategy for rapid growth",
-      "Targeted Meta Ads campaign for sales conversion",
-      "Monthly ongoing management and optimization"
+      "Full brand identity design (logo, colors, fonts)",
+      "Content calendar and publishing strategy",
+      "Social media channels setup and optimization",
+      "Meta Ads campaign planning and execution"
     ],
     "strategyPoints_ar": [
-      "إعادة بناء كاملة للصفحة: بروفايل وغلاف وهوية",
-      "تصوير فيديوهات احترافية من داخل المحل",
-      "استراتيجية محتوى عضوي للنمو السريع",
-      "حملة إعلانات ميتا مستهدفة لتحويل المبيعات",
-      "إدارة وتحسين شهري مستمر"
+      "تصميم هوية بصرية متكاملة (لوجو، ألوان، خطوط)",
+      "تقويم محتوى واستراتيجية نشر",
+      "إعداد وتحسين حسابات السوشيال ميديا",
+      "تخطيط وتنفيذ حملات إعلانات ميتا"
     ],
     "services": [
+      {
+        "icon": "Palette",
+        "title": "Brand Identity Design",
+        "title_ar": "تصميم الهوية البصرية",
+        "desc": "Complete brand identity including logo, color palette, typography, and visual guidelines.",
+        "desc_ar": "هوية بصرية متكاملة تشمل اللوجو، لوحة الألوان، الخطوط، والإرشادات البصرية."
+      },
       {
         "icon": "LayoutGrid",
         "title": "Social Media Management",
         "title_ar": "إدارة وسائل التواصل",
-        "desc": "Full monthly management — content, publishing, community, and strategy.",
-        "desc_ar": "إدارة شهرية كاملة — محتوى، نشر، مجتمع، واستراتيجية."
-      },
-      {
-        "icon": "Film",
-        "title": "Video Production",
-        "title_ar": "تصوير وإنتاج فيديو",
-        "desc": "On-site filming of products and store content to drive organic engagement.",
-        "desc_ar": "تصوير ميداني للمنتجات ومحتوى المحل لتحريك التفاعل العضوي."
+        "desc": "Daily content creation, publishing, and community management.",
+        "desc_ar": "صناعة محتوى يومي، نشر، وإدارة المجتمع."
       },
       {
         "icon": "Target",
-        "title": "Meta Ads Campaigns",
-        "title_ar": "حملات إعلانات ميتا",
-        "desc": "Targeted paid campaigns that drove real sales and customer acquisition.",
-        "desc_ar": "حملات مموّلة مستهدفة حققت مبيعات حقيقية وعملاء جدد."
-      },
-      {
-        "icon": "Palette",
-        "title": "Brand Identity",
-        "title_ar": "الهوية البصرية",
-        "desc": "Logo, banner, and visual identity rebuilt from scratch.",
-        "desc_ar": "لوجو وبانر وهوية بصرية أُعيد بناؤها من الصفر."
+        "title": "Meta Ads",
+        "title_ar": "إعلانات ميتا",
+        "desc": "Targeted paid campaigns to drive reach and customer messages.",
+        "desc_ar": "حملات مموّلة مستهدفة لتحقيق وصول وزيادة رسائل العملاء."
       }
     ],
     "results": {
-      "reach": "1,680",   "reachLabel": "Followers in 15 Days",   "reachLabel_ar": "متابع في 15 يوم",
-      "impressions": "+80","impressionsLabel": "Customers Acquired","impressionsLabel_ar": "عميل مكتسب",
-      "engagement": "✓",  "engagementLabel": "Sales Campaign",    "engagementLabel_ar": "حملة حققت مبيعات",
-      "followers": "0",   "followersLabel": "Starting Followers", "followersLabel_ar": "متابعون عند البداية",
-      "clicks": "15",     "clicksLabel": "Days to 1,680 Followers","clicksLabel_ar": "يوم للوصول لـ 1,680",
-      "ctr": "✓",         "ctrLabel": "Video Content Created",    "ctrLabel_ar": "محتوى فيديو تم تصويره",
-      "roas": "🔄",       "roasLabel": "Ongoing Monthly Partner", "roasLabel_ar": "شريك شهري مستمر",
-      "campaigns": "2026","campaignsLabel": "Partnership Since",  "campaignsLabel_ar": "الشراكة منذ"
+      "reach": "—",
+      "reachLabel": "Monthly Reach",
+      "reachLabel_ar": "الوصول الشهري",
+      "impressions": "—",
+      "impressionsLabel": "Impressions",
+      "impressionsLabel_ar": "مرات الظهور",
+      "engagement": "—",
+      "engagementLabel": "Engagement Rate",
+      "engagementLabel_ar": "معدل التفاعل",
+      "followers": "—",
+      "followersLabel": "Followers",
+      "followersLabel_ar": "المتابعون",
+      "clicks": "—",
+      "clicksLabel": "Messages/Day",
+      "clicksLabel_ar": "رسائل يومياً",
+      "ctr": "—",
+      "ctrLabel": "Avg. CTR",
+      "ctrLabel_ar": "متوسط النقر",
+      "roas": "—",
+      "roasLabel": "ROAS",
+      "roasLabel_ar": "عائد الإنفاق",
+      "campaigns": "2026",
+      "campaignsLabel": "Partnership Since",
+      "campaignsLabel_ar": "الشراكة منذ"
     },
     "beforeAfter": [
       {
-        "metric": "Followers",
-        "metric_ar": "المتابعون",
-        "before": "0",
-        "after": "1,680",
-        "improvement": "+1,680 في 15 يوم"
-      },
-      {
-        "metric": "Customers",
-        "metric_ar": "العملاء المكتسبون",
-        "before": "0",
-        "after": "+80",
-        "improvement": "عملاء حقيقيين"
-      },
-      {
-        "metric": "Page Status",
-        "metric_ar": "حالة الصفحة",
-        "before": "خاملة",
-        "after": "نشطة ومستمرة",
-        "improvement": "شراكة مستمرة"
-      },
-      {
-        "metric": "Sales Campaigns",
-        "metric_ar": "حملات المبيعات",
+        "metric": "Digital Presence",
+        "metric_ar": "الحضور الرقمي",
         "before": "صفر",
-        "after": "✓ مبيعات حقيقية",
-        "improvement": "نتائج موثّقة"
+        "after": "قيد البناء",
+        "improvement": "In Progress"
+      },
+      {
+        "metric": "Brand Identity",
+        "metric_ar": "الهوية البصرية",
+        "before": "—",
+        "after": "✓ منجزة",
+        "improvement": "Done"
+      },
+      {
+        "metric": "Social Media",
+        "metric_ar": "السوشيال ميديا",
+        "before": "—",
+        "after": "قيد الإطلاق",
+        "improvement": "Launching"
+      },
+      {
+        "metric": "Results",
+        "metric_ar": "النتائج",
+        "before": "—",
+        "after": "قيد القياس",
+        "improvement": "Coming Soon"
       }
     ],
     "achievements": [
       {
-        "icon": "TrendingUp",
-        "title": "1,680 Followers in 15 Days",
-        "title_ar": "1,680 متابع في 15 يوم",
-        "desc": "From zero to 1,680 real followers in just 15 days through organic content and video production.",
-        "desc_ar": "من صفر إلى 1,680 متابع حقيقي خلال 15 يوم فقط من خلال المحتوى العضوي وتصوير الفيديو."
-      },
-      {
-        "icon": "Users",
-        "title": "+80 Acquired Customers",
-        "title_ar": "+80 عميل مكتسب",
-        "desc": "More than 80 real customers came through social media — turning followers into buyers.",
-        "desc_ar": "أكثر من 80 عميل حقيقي جاءوا من السوشيال ميديا — تحويل المتابعين إلى مشترين."
+        "icon": "Palette",
+        "title": "Brand Identity — Done",
+        "title_ar": "الهوية البصرية — منجزة",
+        "desc": "A complete brand identity designed and ready for the store launch.",
+        "desc_ar": "هوية بصرية متكاملة مصممة وجاهزة لإطلاق المحل رقمياً."
       },
       {
         "icon": "Target",
-        "title": "Sales Campaign Success",
-        "title_ar": "حملة إعلانية حققت مبيعات",
-        "desc": "Meta Ads campaign ran and delivered strong sales results for the store.",
-        "desc_ar": "حملة إعلانات ميتا أطلقناها وحققت مبيعات قوية للمحل."
+        "title": "Strategy — Ready",
+        "title_ar": "الاستراتيجية — جاهزة",
+        "desc": "Full marketing strategy prepared and ready for execution.",
+        "desc_ar": "استراتيجية تسويق متكاملة جاهزة للتنفيذ."
       },
       {
-        "icon": "Heart",
-        "title": "Ongoing Monthly Partner",
-        "title_ar": "شريك شهري مستمر",
-        "desc": "Al-Waseem is not a one-time client — it's a continuous monthly partnership with Saey.",
-        "desc_ar": "الوسيم مش مجرد عميل لمرة — هو شراكة شهرية مستمرة مع سعي."
+        "icon": "TrendingUp",
+        "title": "Results — Coming Soon",
+        "title_ar": "النتائج — قريباً",
+        "desc": "Campaigns are launching. Results will be updated as they come in.",
+        "desc_ar": "الحملات في مرحلة الإطلاق. النتائج ستُحدَّث فور توفرها."
       }
     ],
     "timeline": [
       {
-        "phase": "Page Rebuild",
-        "phase_ar": "إعادة بناء الصفحة",
-        "desc": "Rebuilt page identity, cover photo, and profile from scratch.",
-        "desc_ar": "إعادة بناء هوية الصفحة والغلاف والبروفايل من الصفر."
+        "phase": "Brand Identity",
+        "phase_ar": "الهوية البصرية",
+        "desc": "Designed complete brand identity including logo, colors, and visual guidelines.",
+        "desc_ar": "تصميم هوية بصرية متكاملة تشمل اللوجو والألوان والإرشادات البصرية."
       },
       {
-        "phase": "Video Filming",
-        "phase_ar": "تصوير الفيديوهات",
-        "desc": "Started filming professional product videos inside the store.",
-        "desc_ar": "بدأنا تصوير فيديوهات احترافية للمنتجات من داخل المحل."
+        "phase": "Social Media Launch",
+        "phase_ar": "إطلاق السوشيال ميديا",
+        "desc": "Setting up and launching social media channels with optimized profiles.",
+        "desc_ar": "إعداد وإطلاق حسابات السوشيال ميديا بملفات تعريفية محسّنة."
       },
       {
-        "phase": "Organic Growth",
-        "phase_ar": "النمو العضوي",
-        "desc": "1,680 followers acquired organically within 15 days of consistent content.",
-        "desc_ar": "1,680 متابع مكتسبون عضوياً خلال 15 يوم من المحتوى المنتظم."
+        "phase": "Content & Ads",
+        "phase_ar": "المحتوى والإعلانات",
+        "desc": "Launching content strategy and paid Meta ad campaigns.",
+        "desc_ar": "إطلاق استراتيجية المحتوى وحملات إعلانات ميتا المموّلة."
       },
       {
-        "phase": "Ads & Sales",
-        "phase_ar": "الإعلانات والمبيعات",
-        "desc": "Meta Ads campaign launched and achieved strong sales results.",
-        "desc_ar": "إطلاق حملة إعلانات ميتا وتحقيق نتائج مبيعات قوية."
-      },
-      {
-        "phase": "Ongoing Partnership",
-        "phase_ar": "الشراكة المستمرة",
-        "desc": "Monthly ongoing management — content, videos, campaigns, and growth.",
-        "desc_ar": "إدارة شهرية مستمرة — محتوى، فيديوهات، حملات، ونمو مستمر."
+        "phase": "Growth & Scale",
+        "phase_ar": "النمو والتوسع",
+        "desc": "Optimizing campaigns and scaling results based on data.",
+        "desc_ar": "تحسين الحملات وتوسيع النتائج بناءً على البيانات."
       }
     ],
     "tools": [
@@ -1822,9 +1812,7 @@
       "Photoshop",
       "Illustrator",
       "Canva",
-      "Meta Business Suite",
-      "Video Camera",
-      "CapCut"
+      "Meta Business Suite"
     ],
     "gallery": [
       {
@@ -1842,15 +1830,15 @@
         "alt": "محل الوسيم — اللوجو"
       }
     ],
-    "relatedProjects": ["vako", "dice", "abbad-alrahman"]
+    "relatedProjects": ["vako", "dice", "esco"]
   },
   {
     "id": "abbad-alrahman",
     "slug": "abbad-alrahman",
     "title": "Abbad Al-Rahman Italian Bakery",
     "title_ar": "مخبوزات عباد الرحمن الإيطالية",
-    "subtitle": "From Zero to 613 Followers in 24 Hours",
-    "subtitle_ar": "من الصفر إلى 613 متابع في 24 ساعة",
+    "subtitle": "From Zero to 905 Followers and 330K Organic Views",
+    "subtitle_ar": "من الصفر إلى 905 متابع و330 ألف مشاهدة عضوية",
     "industry": "Food & Bakery",
     "industry_ar": "مخبوزات وأغذية",
     "duration": "2026 — Present",
@@ -1860,57 +1848,75 @@
     "heroImage": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/baner.jpg",
     "logo": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/logo.png?updatedAt=1795631470114",
     "color": "#C8873B",
-    "tags": ["Social Media Management","Brand Identity","Graphic Design","Page Building"],
-    "tags_ar": ["إدارة وسائل التواصل","هوية بصرية","تصميم جرافيك","بناء البيدج"],
-    "overview": "Abbad Al-Rahman Italian Bakery had zero digital presence before partnering with Saey. We built everything from scratch — logo, banner, page identity, and social media strategy. Within the first 24 hours of launching, we achieved 613 followers. We reached 130,000 views and over 100 acquired customers.",
-    "overview_ar": "مخبوزات عباد الرحمن الإيطالية لم يكن لها أي حضور على السوشيال ميديا قبل شراكتها مع سعي. بنينا كل شيء من الصفر — لوجو وبانر وهوية البيدج واستراتيجية السوشيال ميديا. في أول 24 ساعة حققنا 613 متابع، ووصلنا إلى 130 ألف مشاهدة وأكثر من 100 عميل مكتسب — والنتائج لا تزال في تقدم.",
-    "challenge": "The bakery had no logo, no banner, no social media presence, and no digital identity whatsoever.",
-    "challenge_ar": "لم يكن للمخبز أي لوجو ولا بانر ولا حضور على السوشيال ميديا ولا هوية رقمية على الإطلاق.",
-    "challengePoints": ["Zero social media presence","No logo or visual identity","No brand awareness in the market","Starting from zero audience"],
-    "challengePoints_ar": ["غياب تام عن السوشيال ميديا","لا لوجو ولا هوية بصرية","لا وعي بالعلامة في السوق","البداية من صفر جمهور"],
-    "objectives": ["Design a complete brand identity (logo + banner)","Build and launch the Facebook page","Achieve fast organic growth from day one","Attract real customers from the local area"],
-    "objectives_ar": ["تصميم هوية بصرية متكاملة (لوجو + بانر)","بناء وإطلاق صفحة فيسبوك","تحقيق نمو عضوي سريع من اليوم الأول","استقطاب عملاء حقيقيين من المنطقة المحلية"],
-    "strategy": "We started by designing a distinctive visual identity that reflects the Italian bakery character, then launched the Facebook page with a strong content opening that generated massive organic engagement within 24 hours.",
-    "strategy_ar": "بدأنا بتصميم هوية بصرية مميزة تعكس طابع المخبز الإيطالي، ثم أطلقنا الصفحة بافتتاحية محتوى قوية حققت تفاعلاً عضوياً ضخماً خلال 24 ساعة.",
-    "strategyPoints": ["Complete logo and banner design from scratch","Facebook page setup and optimization","Strong launch content strategy","Organic growth through targeted local content"],
-    "strategyPoints_ar": ["تصميم لوجو وبانر متكامل من الصفر","إعداد وتحسين صفحة فيسبوك","استراتيجية محتوى افتتاحية قوية","نمو عضوي عبر محتوى محلي موجّه"],
+    "tags": ["Social Media Management","Brand Identity","Graphic Design","Page Building","Reels"],
+    "tags_ar": ["إدارة وسائل التواصل","هوية بصرية","تصميم جرافيك","بناء البيدج","ريلز"],
+    "overview": "Abbad Al-Rahman Italian Bakery had no Facebook page and no digital identity. We built the brand from scratch: logo, banner, page identity, location, and contact details. After launch, the page grew organically to 905 followers, 329,870 views, and 17,007 interactions — with zero paid ads.",
+    "overview_ar": "مخبوزات عباد الرحمن الإيطالية لم يكن لها صفحة فيسبوك ولا هوية رقمية. بنينا العلامة من الصفر: لوجو وبانر وهوية الصفحة واللوكيشن وبيانات التواصل. بعد الإطلاق نمت الصفحة عضوياً إلى 905 متابع و329,870 مشاهدة و17,007 تفاعل — بدون أي إعلانات مدفوعة.",
+    "challenge": "The bakery had no logo, no banner, no Facebook page, no mapped location, and no digital identity.",
+    "challenge_ar": "لم يكن للمخبز لوجو ولا بانر ولا صفحة فيسبوك ولا لوكيشن ظاهر ولا هوية رقمية.",
+    "challengePoints": ["Zero social media presence","No logo or visual identity","No page location or contact setup","Starting from zero followers"],
+    "challengePoints_ar": ["غياب تام عن السوشيال ميديا","لا لوجو ولا هوية بصرية","لا لوكيشن ولا بيانات تواصل على الصفحة","البداية من صفر متابع"],
+    "objectives": ["Design a complete brand identity (logo + banner)","Build the Facebook page with identity, bio, and location","Grow followers and views organically","Keep growth independent of paid ads"],
+    "objectives_ar": ["تصميم هوية بصرية متكاملة (لوجو + بانر)","بناء صفحة فيسبوك بالهوية والبايو واللوكيشن","تنمية المتابعين والمشاهدات عضوياً","تحقيق النمو بدون إعلانات مدفوعة"],
+    "strategy": "We split the work into clear stages: first the visual identity, then page setup with location and contact details, then an organic launch that grew the audience without ads.",
+    "strategy_ar": "قسّمنا الشغل لمراحل واضحة: الهوية البصرية أولاً، ثم تجهيز الصفحة باللوكيشن وبيانات التواصل، ثم إطلاق عضوي نمّى الجمهور بدون إعلانات.",
+    "strategyPoints": ["Logo and banner designed from scratch","Facebook page built with bio, category, and contact","Location added for Idku customers","Organic growth with no paid advertising"],
+    "strategyPoints_ar": ["تصميم لوجو وبانر من الصفر","بناء صفحة فيسبوك بالبايو والتصنيف وبيانات التواصل","إضافة اللوكيشن لعملاء إدكو","نمو عضوي بدون أي إعلانات مدفوعة"],
     "services": [
-      {"icon": "Palette","title": "Brand Identity Design","title_ar": "تصميم الهوية البصرية","desc": "Complete logo and banner design that reflects the Italian bakery's premium quality.","desc_ar": "تصميم لوجو وبانر متكامل يعكس جودة المخبز الإيطالي الراقية."},
-      {"icon": "LayoutGrid","title": "Social Media Management","title_ar": "إدارة وسائل التواصل","desc": "Full page setup, content strategy, and daily management.","desc_ar": "إعداد الصفحة كامل، استراتيجية محتوى، وإدارة يومية."},
-      {"icon": "TrendingUp","title": "Organic Growth Strategy","title_ar": "استراتيجية النمو العضوي","desc": "Content designed to drive organic engagement and attract real local customers.","desc_ar": "محتوى مصمم لتحقيق تفاعل عضوي واستقطاب عملاء حقيقيين محليين."}
+      {"icon": "Palette","title": "Brand Identity Design","title_ar": "تصميم الهوية البصرية","desc": "Logo and banner designed from scratch to reflect the Italian bakery character.","desc_ar": "تصميم لوجو وبانر من الصفر يعكسان طابع المخبز الإيطالي."},
+      {"icon": "LayoutGrid","title": "Facebook Page Setup","title_ar": "تجهيز صفحة فيسبوك","desc": "Page identity, bio, category, and contact details built from zero.","desc_ar": "بناء هوية الصفحة والبايو والتصنيف وبيانات التواصل من الصفر."},
+      {"icon": "MapPin","title": "Location Setup","title_ar": "إضافة اللوكيشن","desc": "Mapped the bakery location in Idku so local customers can find it.","desc_ar": "إضافة لوكيشن المخبز في إدكو حتى يصل إليه العملاء المحليون."},
+      {"icon": "TrendingUp","title": "Organic Growth","title_ar": "النمو العضوي","desc": "Grew followers, views, and interactions with no paid ads.","desc_ar": "تنمية المتابعين والمشاهدات والتفاعل بدون إعلانات مدفوعة."},
+      {"icon": "Video","title": "Content & Reels","title_ar": "المحتوى والريلز","desc": "Product photography, social designs, and a Facebook reel for the bakery page.","desc_ar": "تصوير المنتجات وتصاميم السوشيال وريل فيسبوك لصفحة المخبز."}
     ],
     "results": {
-      "reach": "613",       "reachLabel": "Followers in 24h",     "reachLabel_ar": "متابع في 24 ساعة",
-      "impressions": "130K","impressionsLabel": "Total Views",     "impressionsLabel_ar": "إجمالي المشاهدات",
-      "engagement": "+100", "engagementLabel": "Customers Gained", "engagementLabel_ar": "عميل مكتسب",
-      "followers": "0",     "followersLabel": "Starting Followers","followersLabel_ar": "متابعون عند البداية",
-      "clicks": "24h",      "clicksLabel": "To 613 Followers",    "clicksLabel_ar": "للوصول لـ 613 متابع",
-      "ctr": "✓",           "ctrLabel": "Logo & Banner Done",     "ctrLabel_ar": "لوجو وبانر منجزان",
-      "roas": "🔄",         "roasLabel": "In Progress",           "roasLabel_ar": "قيد التقدم",
-      "campaigns": "2026",  "campaignsLabel": "Partnership Since", "campaignsLabel_ar": "الشراكة منذ"
+      "reach": "330K",      "reachLabel": "Total Views",          "reachLabel_ar": "إجمالي المشاهدات",
+      "impressions": "17K", "impressionsLabel": "Interactions",   "impressionsLabel_ar": "التفاعلات",
+      "engagement": "905",  "engagementLabel": "Followers",       "engagementLabel_ar": "المتابعون",
+      "followers": "905",   "followersLabel": "Page Followers",   "followersLabel_ar": "متابعو الصفحة",
+      "clicks": "879",      "clicksLabel": "Follows in 30 Days",  "clicksLabel_ar": "متابعات خلال 30 يوماً",
+      "ctr": "100%",        "ctrLabel": "Organic Growth",         "ctrLabel_ar": "نمو عضوي",
+      "roas": "0",          "roasLabel": "Paid Ads",              "roasLabel_ar": "إعلانات مدفوعة",
+      "campaigns": "2026",  "campaignsLabel": "Partnership Since","campaignsLabel_ar": "الشراكة منذ"
     },
     "beforeAfter": [
-      {"metric": "Social Presence","metric_ar": "الحضور الرقمي","before": "صفر","after": "صفحة فيسبوك نشطة","improvement": "من العدم"},
-      {"metric": "Followers","metric_ar": "المتابعون","before": "0","after": "613+","improvement": "+613 في 24 ساعة"},
-      {"metric": "Total Views","metric_ar": "إجمالي المشاهدات","before": "0","after": "130,000","improvement": "+130K"},
-      {"metric": "Customers","metric_ar": "العملاء المكتسبون","before": "0","after": "+100 🔄","improvement": "قيد التقدم"}
+      {"metric": "Social Presence","metric_ar": "الحضور الرقمي","before": "لا صفحة","after": "صفحة فيسبوك مكتملة","improvement": "من الصفر"},
+      {"metric": "Followers","metric_ar": "المتابعون","before": "0","after": "905","improvement": "+905"},
+      {"metric": "Total Views","metric_ar": "إجمالي المشاهدات","before": "0","after": "329,870","improvement": "+330K"},
+      {"metric": "Interactions","metric_ar": "التفاعلات","before": "0","after": "17,007","improvement": "+17K"}
     ],
     "achievements": [
-      {"icon": "Zap","title": "613 Followers in 24 Hours","title_ar": "613 متابع في 24 ساعة","desc": "From zero to 613 followers in just 24 hours — purely organic, no paid ads.","desc_ar": "من صفر متابعين إلى 613 في 24 ساعة فقط — عضوي 100% بدون إعلانات مدفوعة."},
-      {"icon": "TrendingUp","title": "130,000 Views","title_ar": "130 ألف مشاهدة","desc": "Reached 130,000 total views — real organic reach with no advertising budget.","desc_ar": "وصلنا إلى 130 ألف مشاهدة — وصول عضوي حقيقي بدون أي ميزانية إعلانية."},
-      {"icon": "Users","title": "+100 Acquired Customers","title_ar": "+100 عميل مكتسب","desc": "Over 100 real customers acquired — results still growing and in progress.","desc_ar": "أكثر من 100 عميل مكتسب — والنتائج لا تزال في تقدم ونمو مستمر."},
-      {"icon": "Palette","title": "Complete Identity from Scratch","title_ar": "هوية متكاملة من الصفر","desc": "Designed a full brand identity — logo, banner, and page — where nothing existed before.","desc_ar": "صممنا هوية بصرية متكاملة — لوجو وبانر وصفحة — من العدم التام."}
+      {"icon": "Users","title": "905 Followers from Zero","title_ar": "905 متابع من الصفر","desc": "The page grew from 0 to 905 followers in the launch period, fully organic.","desc_ar": "نمت الصفحة من صفر إلى 905 متابع في فترة الإطلاق، بشكل عضوي بالكامل."},
+      {"icon": "TrendingUp","title": "329,870 Organic Views","title_ar": "329,870 مشاهدة عضوية","desc": "Insights recorded 329,870 views in 30 days with no advertising budget.","desc_ar": "سجلت الإحصائيات 329,870 مشاهدة خلال 30 يوماً بدون أي ميزانية إعلانية."},
+      {"icon": "Zap","title": "17,007 Interactions","title_ar": "17,007 تفاعل","desc": "Organic content generated 17,007 interactions in the same 30-day window.","desc_ar": "حقق المحتوى العضوي 17,007 تفاعل خلال نفس فترة الثلاثين يوماً."},
+      {"icon": "Palette","title": "Identity, Page, and Location","title_ar": "هوية وصفحة ولوكيشن","desc": "Logo, banner, page identity, and Idku location were built before growth started.","desc_ar": "تم بناء اللوجو والبانر وهوية الصفحة ولوكيشن إدكو قبل بدء النمو."}
     ],
     "timeline": [
-      {"phase": "Brand Design","phase_ar": "تصميم الهوية","desc": "Designed logo and banner from scratch.","desc_ar": "تصميم لوجو وبانر من الصفر."},
-      {"phase": "Page Launch","phase_ar": "إطلاق الصفحة","desc": "Built and launched the Facebook page with optimized profile and cover.","desc_ar": "بناء وإطلاق صفحة فيسبوك بملف شخصي وغلاف محسّنَين."},
-      {"phase": "Content Launch","phase_ar": "إطلاق المحتوى","desc": "613 followers and 130 views in 24 hours from launch content.","desc_ar": "613 متابع و130 مشاهدة في 24 ساعة من محتوى الإطلاق."},
-      {"phase": "Growth","phase_ar": "النمو","desc": "Continuing to grow and attract more customers through consistent content.","desc_ar": "الاستمرار في تنمية الصفحة واستقطاب المزيد من العملاء."}
+      {"phase": "Brand Design","phase_ar": "تصميم الهوية","desc": "Designed the logo and banner from scratch.","desc_ar": "تصميم اللوجو والبانر من الصفر."},
+      {"phase": "Page Setup","phase_ar": "تجهيز الصفحة","desc": "Built the Facebook page with bio, category, and contact details, starting at 0 followers.","desc_ar": "بناء صفحة فيسبوك بالبايو والتصنيف وبيانات التواصل، والبداية من صفر متابع."},
+      {"phase": "Location","phase_ar": "إضافة اللوكيشن","desc": "Added the Idku location so nearby customers can find the bakery.","desc_ar": "إضافة لوكيشن إدكو حتى يصل العملاء القريبون إلى المخبز."},
+      {"phase": "Organic Launch","phase_ar": "الإطلاق العضوي","desc": "Grew to 905 followers, 329,870 views, and 17,007 interactions with no paid ads.","desc_ar": "الوصول إلى 905 متابع و329,870 مشاهدة و17,007 تفاعل بدون إعلانات مدفوعة."}
     ],
     "tools": ["Photoshop","Illustrator","Canva","Meta Business Suite","Facebook Pages"],
     "gallery": [
       {"id": 1,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/baner.jpg","category": "Branding","category_ar": "هوية بصرية","alt": "مخبوزات عباد الرحمن — البانر"},
-      {"id": 2,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/logo.png","category": "Branding","category_ar": "هوية بصرية","alt": "مخبوزات عباد الرحمن — اللوجو"}
+      {"id": 2,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/logo.png","category": "Branding","category_ar": "هوية بصرية","alt": "مخبوزات عباد الرحمن — اللوجو"},
+      {"id": 3,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D9%87%20/sa.jpeg","category": "Launch","category_ar": "البداية","alt": "مخبوزات عباد الرحمن — الصفحة عند الإطلاق بصفر متابع"},
+      {"id": 4,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D9%87%20/aaassasas.jpeg","category": "Launch","category_ar": "البداية","alt": "مخبوزات عباد الرحمن — إحصائيات 329,870 مشاهدة و17,007 تفاعل"},
+      {"id": 5,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D9%87%20/assas.jpeg","category": "Launch","category_ar": "البداية","alt": "مخبوزات عباد الرحمن — الصفحة بعد الوصول إلى 905 متابع"},
+      {"id": 6,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%B4%D8%BA%D9%84%D9%86%D8%A7/FWEFW.jpg","category": "Photography","category_ar": "تصوير","alt": "مخبوزات عباد الرحمن — تصوير واجهة التورت والحلويات"},
+      {"id": 7,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%B4%D8%BA%D9%84%D9%86%D8%A7/VWEV.jpg","category": "Photography","category_ar": "تصوير","alt": "مخبوزات عباد الرحمن — تصوير واجهة المحل وصواني الحلويات"},
+      {"id": 8,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%B4%D8%BA%D9%84%D9%86%D8%A7/WEFF.jpg","category": "Designs","category_ar": "تصاميم","alt": "مخبوزات عباد الرحمن — تصميم كولاج تورت بالهوية"},
+      {"id": 9,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%B4%D8%BA%D9%84%D9%86%D8%A7/EWE.jpg","category": "Designs","category_ar": "تصاميم","alt": "مخبوزات عباد الرحمن — تصميم قوتنا بتحب زي واحدة"},
+      {"id": 10,"src": "https://ik.imagekit.io/salem/%D9%85%D8%AE%D8%A8%D9%88%D8%B2%D8%A7%D8%AA%20%D8%B9%D8%A8%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20/%D8%B4%D8%BA%D9%84%D9%86%D8%A7/FEF.jpg","category": "Designs","category_ar": "تصاميم","alt": "مخبوزات عباد الرحمن — تصميم تورتة لوتس وتورتة شوكولاتة"}
+    ],
+    "videos": [
+      {
+        "title": "Abbad Al-Rahman Bakery Reel",
+        "title_ar": "ريل مخبوزات عباد الرحمن",
+        "embedUrl": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3055014958192847%2F&show_text=false&width=267&t=0",
+        "href": "https://www.facebook.com/reel/3055014958192847/"
+      }
     ],
     "relatedProjects": ["waseem", "vako", "dice"]
   }

@@ -39,7 +39,30 @@ const nextConfig: NextConfig = {
         port: "",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "i.ytimg.com",
+        port: "",
+        pathname: "/**",
+      },
     ],
+  },
+
+  async redirects() {
+    return [
+      {
+        source: '/',
+        has: [{ type: 'host', value: 'www.salemrizk.online' }],
+        destination: 'https://salemrizk.online/',
+        permanent: true,
+      },
+      {
+        source: '/:path+',
+        has: [{ type: 'host', value: 'www.salemrizk.online' }],
+        destination: 'https://salemrizk.online/:path+',
+        permanent: true,
+      },
+    ];
   },
 
   // Headers for caching and security
@@ -68,11 +91,11 @@ const nextConfig: NextConfig = {
               // Styles: self + inline (Tailwind CSS-in-JS)
               "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
               // Images: self + ImageKit CDN + GA pixel + data URIs
-              "img-src 'self' data: https://ik.imagekit.io https://www.google-analytics.com https://www.googletagmanager.com",
+              "img-src 'self' data: https://ik.imagekit.io https://i.ytimg.com https://www.google-analytics.com https://www.googletagmanager.com",
               // Fonts: self + Google Fonts
               "font-src 'self' https://fonts.gstatic.com",
-              // Frames: Facebook embeds only
-              "frame-src 'self' https://*.facebook.com https://*.fbcdn.net https://facebook.com",
+              // Frames: Facebook and YouTube embeds
+              "frame-src 'self' https://*.facebook.com https://*.fbcdn.net https://facebook.com https://www.youtube.com https://www.youtube-nocookie.com https://*.youtube.com",
               // XHR/fetch: self + Resend API + GA
               "connect-src 'self' https://api.resend.com https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://ik.imagekit.io",
               // Media: self + ImageKit
@@ -99,6 +122,16 @@ const nextConfig: NextConfig = {
           {
             key: "Cache-Control",
             value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        // Favicon and app icons must stay replaceable after a logo update
+        source: "/:file(favicon.ico|apple-touch-icon.png|icon-48.png|icon-192.png|icon-512.png)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=86400, must-revalidate",
           },
         ],
       },

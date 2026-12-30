@@ -1,5 +1,46 @@
 [
   {
+    "id": 11,
+    "title": "ESCO ERP — Complete Company System",
+    "title_ar": "ESCO ERP — سيستم كامل لشركة إسكو",
+    "description": "A complete ERP system built for ESCO Mineral Oils. It runs daily operations from one dashboard: sales, purchases, warehouses, inventory movements, customers, suppliers, collections, expenses, and reports — on desktop and mobile.",
+    "description_ar": "سيستم ERP متكامل لشركة إسكو للزيوت المعدنية يدير التشغيل اليومي من لوحة واحدة: المبيعات والمشتريات والمخازن وحركات المخزون والعملاء والموردين والتحصيلات والمصروفات والتقارير — على الكمبيوتر والموبايل.",
+    "image": "https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D8%B3%D9%83%D9%88/ee.png",
+    "images": [
+      "https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D8%B3%D9%83%D9%88/ee.png",
+      "https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D8%B3%D9%83%D9%88/nhn.png",
+      "https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D8%B3%D9%83%D9%88/nnnn.jpeg",
+      "https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D8%B3%D9%83%D9%88/nn.jpeg",
+      "https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/%D8%B3%D9%8A%D8%B3%D8%AA%D9%85%20%D9%83%D8%A7%D9%85%D9%84%20%D9%84%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D8%B3%D9%83%D9%88/nnnnn.jpeg"
+    ],
+    "imageFit": "contain",
+    "color": "#1d4ed8",
+    "tags": ["ERP", "Dashboard", "Inventory", "Sales", "Responsive"],
+    "category": "fullstack",
+    "category_ar": "فول ستاك",
+    "year": "2026",
+    "status": "Production",
+    "status_ar": "جاهز للإنتاج",
+    "features": [
+      "Full ERP for sales, inventory, and finance",
+      "Live dashboard: sales, profit, collections, and debts",
+      "Warehouses, transfers, and stock movements",
+      "Customers, suppliers, representatives, and invoices",
+      "Collections, expenses, returns, and bank accounts",
+      "Date filters and operational reports",
+      "Arabic interface for desktop and mobile"
+    ],
+    "features_ar": [
+      "سيستم ERP متكامل للمبيعات والمخزون والمالية",
+      "لوحة تحكم مباشرة: المبيعات والأرباح والتحصيلات والمديونيات",
+      "المخازن والتحويلات وحركات المخزون",
+      "العملاء والموردون والمناديب والفواتير",
+      "التحصيلات والمصروفات والمرتجعات والحسابات البنكية",
+      "فلاتر زمنية وتقارير تشغيلية",
+      "واجهة عربية للكمبيوتر والموبايل"
+    ]
+  },
+  {
     "id": 10,
     "title": "Dice Damanhour — Offline POS & Social Media",
     "title_ar": "دايس دمنهور — سيستم كاشير + إدارة السوشيال ميديا",

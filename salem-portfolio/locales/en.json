@@ -12,35 +12,33 @@
     "results": "Results",
     "skills": "Expertise",
     "contact": "Contact Us",
-    "cta": "Get a Quote"
+    "cta": "Get a Quote",
+    "backToTop": "Back to top",
+    "individual": "Individual",
+    "plans": "Plans"
   },
   "hero": {
-    "line1": "We Don't Just",
-    "line2": "Manage Pages...",
-    "line3": "We Build",
-    "words": [
-      "Brands.",
-      "Results.",
-      "Growth.",
-      "Impact."
-    ],
-    "sub": "Saey Digital Marketing Agency — a specialized team that builds you a real digital presence that converts followers into customers. Everything under one professional management.",
+    "aria": "Homepage",
+    "kicker": "Digital marketing agency from Edko",
+    "title": "A presence people see.",
+    "highlight": "Results you can measure.",
+    "sub": "Saey runs social media, content, Meta Ads, and websites as one team. We start with a clear plan, then review the results with you in numbers.",
     "stats": [
       {
         "value": "3.2M+",
-        "label": "Total Reach"
+        "label": "Client reach"
       },
       {
         "value": "48+",
-        "label": "Ad Campaigns"
+        "label": "Campaigns launched"
       },
       {
-        "value": "20+",
-        "label": "Happy Clients"
+        "value": "6+",
+        "label": "Brands we serve"
       }
     ],
-    "cta_primary": "View Our Work",
-    "cta_secondary": "Get a Quote",
+    "cta_primary": "See case studies",
+    "cta_secondary": "Request a quote",
     "scroll": "SCROLL"
   },
   "about": {
@@ -232,22 +230,22 @@
       {
         "id": "waseem",
         "title": "Al-Waseem Store",
-        "subtitle": "From Zero to 1,680 Followers in 15 Days — Ongoing Partnership",
+        "subtitle": "Social Media Management & Brand Identity — In Progress",
         "industry": "Fashion & Clothing",
-        "tags": ["Social Media Management","Video Production","Meta Ads","Brand Identity"],
-        "metric1": {"value": "1,680","label": "Followers in 15 Days"},
-        "metric2": {"value": "+80","label": "Customers Acquired"},
-        "metric3": {"value": "🔄","label": "Ongoing Partner"}
+        "tags": ["Social Media Management","Brand Identity","Graphic Design","Meta Ads"],
+        "metric1": {"value": "2026","label": "Launching"},
+        "metric2": {"value": "✓","label": "Identity Ready"},
+        "metric3": {"value": "2026","label": "Partnership Since"}
       },
       {
         "id": "abbad-alrahman",
         "title": "Abbad Al-Rahman Italian Bakery",
-        "subtitle": "From Zero to 613 Followers in 24 Hours",
+        "subtitle": "From Zero to 905 Followers and 330K Organic Views",
         "industry": "Food & Bakery",
-        "tags": ["Social Media Management","Brand Identity","Graphic Design","Page Building"],
-        "metric1": {"value": "613","label": "Followers in 24h"},
-        "metric2": {"value": "130K","label": "Total Views"},
-        "metric3": {"value": "+100 🔄","label": "Customers — In Progress"}
+        "tags": ["Social Media Management","Brand Identity","Graphic Design","Page Building","Reels"],
+        "metric1": {"value": "905","label": "Followers"},
+        "metric2": {"value": "330K","label": "Organic Views"},
+        "metric3": {"value": "0","label": "Paid Ads"}
       }
     ]
   },
@@ -324,20 +322,36 @@
     "subtitle": "A proven, structured approach that transforms your goals into measurable results — every single time.",
     "steps": [
       {
-        "title": "Understand & Plan",
-        "desc": "We deep-dive into your project, analyze the market and competitors, define the audience, and build a data-driven content and campaign strategy."
+        "title": "Research",
+        "desc": "Deep-dive into your brand, audience, competitors, and market to uncover real opportunities."
       },
       {
-        "title": "Create & Design",
-        "desc": "We produce fresh, creative content — professional designs, Reels, videos, and ad copy that stops the scroll and moves the customer."
+        "title": "Planning",
+        "desc": "Define goals, KPIs, content pillars, and a detailed campaign roadmap aligned with your budget."
       },
       {
-        "title": "Publish & Advertise",
-        "desc": "We publish at peak times and launch precision-targeted Meta campaigns — with continuous ad testing and daily performance optimization."
+        "title": "Content Creation",
+        "desc": "Write compelling copy, craft engaging scripts, and plan creative direction for all content."
       },
       {
-        "title": "Measure & Improve",
-        "desc": "Transparent periodic reports with real numbers, lessons learned, and a plan for next month — continuous growth, not just delivery."
+        "title": "Design & Editing",
+        "desc": "Create premium visuals, Reels, and ad creatives that stop the scroll and drive action."
+      },
+      {
+        "title": "Publishing",
+        "desc": "Schedule and publish content at optimal times for maximum reach and engagement."
+      },
+      {
+        "title": "Advertising",
+        "desc": "Launch targeted Meta campaigns with strategic audience segmentation and creative testing."
+      },
+      {
+        "title": "Optimization",
+        "desc": "Analyze performance data daily, scale winning campaigns, and eliminate underperformers."
+      },
+      {
+        "title": "Reports",
+        "desc": "Deliver comprehensive monthly reports with insights, learnings, and next-month recommendations."
       }
     ]
   },
@@ -387,7 +401,9 @@
       "Ads",
       "Promotional",
       "Educational"
-    ]
+    ],
+    "play": "Play video",
+    "close": "Close video"
   },
   "testimonials": {
     "badge": "Client Stories",
@@ -395,6 +411,19 @@
     "highlight": "Say",
     "subtitle": "Real feedback from real businesses who trusted Saey with their digital growth.",
     "projectLabel": "Project"
+  },
+  "clientStory": {
+    "aria": "Client story",
+    "badge": "Client story",
+    "title": "A real experience with",
+    "highlight": "Saey",
+    "subtitle": "A client speaking in his own words about the work and the result. Play the video here on the site.",
+    "quote": "From the moment he took over the page, it made a real difference. It felt like we climbed the ladder quickly.",
+    "name": "Mr. Mohamed",
+    "role": "Saey client",
+    "play": "Play client story",
+    "videoTitle": "A client describing his experience with Saey",
+    "caption": "One minute in the client's own words"
   },
   "faq": {
     "badge": "FAQ",
@@ -441,6 +470,25 @@
     "successTitle": "Request Received!",
     "successSub": "The Saey team will contact you on WhatsApp within 24 hours.",
     "privacy": "We respond within 24 hours · No spam, ever",
+    "whatsappAria": "Contact us on WhatsApp",
+    "whatsappTitle": "Quick WhatsApp chat",
+    "whatsappSub": "Fast reply from the Saey team",
+    "whatsappMessage": "Hello, I would like to ask about Saey Agency services",
+    "formHint": "Send your project details and we will contact you on WhatsApp within 24 hours.",
+    "successNote": "The Saey team will contact you on WhatsApp soon",
+    "sendAnother": "Send another request",
+    "budgetLabel": "Monthly Budget",
+    "budgetPlaceholder": "Select budget...",
+    "businessLabel": "Business Type",
+    "businessPlaceholder": "e.g. clothing store, clinic...",
+    "sending": "Sending...",
+    "errName": "Name is too short",
+    "errEmail": "Invalid email address",
+    "errPhone": "Invalid phone number",
+    "errMessage": "Details are too short",
+    "errServer": "Something went wrong while sending. Please try again.",
+    "errNetwork": "Could not connect. Check your internet and try again.",
+    "privacyNote": "We will contact you on WhatsApp within 24 hours · Your data is safe",
     "services": [
       "Social Media Management",
       "Meta Ads & Advertising",
@@ -456,7 +504,7 @@
     "tagline": "Saey Digital Marketing Agency — a specialized team building powerful digital brands and delivering measurable results.",
     "location": "Beheira Governorate, Edko City",
     "copyright": "All rights reserved.",
-    "madeIn": "Designed & Built with precision in Egypt 🇪🇬",
+    "madeIn": "Designed & Built with precision in Egypt",
     "sections": {
       "Services": "Services",
       "Projects": "Projects",
@@ -475,11 +523,14 @@
         "VAKO Damanhour",
         "TTC Educational Center",
         "Dr. Mohamed Abdelaziz Salman",
-        "Dice Damanhour"
+        "Dice Damanhour",
+        "Al-Waseem Store",
+        "Abbad Al-Rahman Bakery"
       ],
       "quick": [
         "About Us",
         "Plans & Pricing",
+        "Dev Work",
         "Our Team",
         "Campaign Results",
         "FAQ"
@@ -490,7 +541,7 @@
     "badge": "Software Development",
     "title": "Development ",
     "highlight": "Projects",
-    "subtitle": "Real-world applications — from offline POS and inventory ERP systems to e-commerce platforms. Built with modern tech stacks.",
+    "subtitle": "Real-world applications — from company ERP systems and offline POS inventory tools to e-commerce platforms. Built with modern tech stacks.",
     "filterAll": "All",
     "filters": [
       "All",
@@ -560,6 +611,12 @@
       "highlight": "Gallery",
       "subtitle": "A selection of the creative assets we produced for"
     },
+    "video": {
+      "badge": "Project Video",
+      "title": "Work",
+      "highlight": "Reel",
+      "subtitle": "A video we produced for"
+    },
     "timeline": {
       "badge": "How We Got There",
       "title": "Project",
@@ -585,5 +642,73 @@
     "bio4": "TTC Educational Center in Alexandria became the first real test of a complete digital strategy — measurable leaps in enrollment and reach. Then came ESCO Motor Oils — from zero digital presence to a recognized brand in its industry within months. Both cases became living proof that the right strategy delivers results.",
     "bio5": "The portfolio expanded to include Vaco clothing store and Dice Damanhour branch — full digital marketing and creative design for each. On another front, the first real international partnership emerged — an Egyptian doctor based in Germany reached out to collaborate on a platform publishing AI-generated content. Over 10 YouTube channels joined in support — a moment that proved great work crosses borders.",
     "bio6": "As the client roster grew and projects diversified, the natural step was clear: founding Saey Digital Marketing Agency — a professional, agency-structured operation built on real systems and clear methodology. Saey is not just a name; it's an approach. Every client gets a tailored strategy, every project is managed from brief to result with agency-level standards. Today the active portfolio includes six clients — ESCO, TTC, Dice Damanhour, Vaco, Dr. Mohamed Abdulaziz Salman, and Al-Waseem Store — all under one team, one system, real results."
+  },
+  "pages": {
+    "backHome": "Back to home",
+    "contact": {
+      "badge": "Saey Digital Marketing",
+      "title": "Let's build",
+      "highlight": "something remarkable",
+      "subtitle": "Send your project details and we will contact you on WhatsApp within 24 hours with a custom quote.",
+      "trust": ["24h response", "No contracts", "Free quote"]
+    },
+    "pricing": {
+      "badge": "Saey plans",
+      "title": "Flexible plans",
+      "highlight": "no forced contracts",
+      "subtitle": "Each plan is built for a different stage of growth. Pricing depends on your project requirements — request a free quote.",
+      "priceFrom": "Starting from",
+      "priceValue": "Based on requirements",
+      "priceHint": "Request a free quote",
+      "request": "Request a quote",
+      "customBadge": "Custom plan",
+      "customTitle": "Your project deserves a custom strategy",
+      "customText": "If your project is different or you did not find the right plan, contact us and we will design a solution that fits your goals and budget.",
+      "customCta": "Build your custom plan"
+    },
+    "projects": {
+      "badge": "Real case studies",
+      "title": "Our work",
+      "highlight": "and real results",
+      "subtitle": "Every project here is a real case study — measurable numbers, real challenges, and proven solutions.",
+      "statCases": "Case studies",
+      "statReach": "Monthly reach",
+      "statRoas": "Average ROAS",
+      "viewCase": "View case study",
+      "ctaText": "Want to work with us?",
+      "ctaBtn": "Contact us",
+      "logoAlt": "logo"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "subtitle": "The link you are looking for does not exist or has been moved. Return to the homepage.",
+      "cta": "Back to home"
+    },
+    "error": {
+      "title": "Something went wrong",
+      "subtitle": "Sorry about that. You can try again or return to the homepage.",
+      "retry": "Try again",
+      "home": "Home"
+    },
+    "offline": {
+      "title": "No internet connection",
+      "subtitle": "You appear to be offline. Check your connection and try again.",
+      "hint": "You will be redirected automatically once the connection returns.",
+      "retry": "Try again",
+      "retrying": "Trying..."
+    }
+  },
+  "promo": {
+    "facebook": "Facebook",
+    "youtube": "YouTube",
+    "facebookAction": "Follow the page",
+    "youtubeAction": "Subscribe now",
+    "facebookSub": "Content, campaigns, and behind the scenes",
+    "youtubeSub": "Marketing tips and case study breakdowns",
+    "facebookFollowers": "+12K followers",
+    "youtubeFollowers": "+12K subscribers",
+    "close": "Close",
+    "dismiss": "No thanks",
+    "aria": "Follow us on"
   }
 }

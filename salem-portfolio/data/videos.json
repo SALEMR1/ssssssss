@@ -50,25 +50,37 @@
   {
     "id": 5,
     "thumbnail": "",
-    "title": "Brand Owners Problem",
-    "title_ar": "مشكلة أصحاب البراندات اللي لسه بتبدأ",
+    "title": "Results Need Patience",
+    "title_ar": "اللي مستني نتيجة من غير صبر ومتابعة",
     "duration": "0:30",
     "category": "Educational",
     "category_ar": "تعليمية",
-    "description": "Educational reel about common problems for new brand owners.",
-    "description_ar": "ريل تعليمي عن مشاكل أصحاب البراندات اللي لسه بيبدأوا.",
-    "embedCode": "<iframe src=\"https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2122269449168968%2F&show_text=false&width=560&t=0\" width=\"560\" height=\"314\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" allowFullScreen=\"true\"></iframe>"
+    "description": "Educational reel about patience, follow-up, and consistency before expecting results.",
+    "description_ar": "ريل تعليمي عن إن النتيجة محتاجة صبر ومتابعة واستمرارية.",
+    "embedCode": "<iframe src=\"https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1147914801388350%2F&show_text=false&width=267&t=0\" width=\"267\" height=\"476\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" allowFullScreen=\"true\"></iframe>"
   },
   {
     "id": 6,
-    "thumbnail": "",
-    "title": "AI as a Tool",
-    "title_ar": "الـ AI إضافة لينا",
-    "duration": "0:30",
+    "thumbnail": "https://i.ytimg.com/vi/QetnovbV2ow/oar2.jpg",
+    "title": "Clothing Brand Value",
+    "title_ar": "تعبك في براند الملابس مش كفاية",
+    "duration": "1:35",
     "category": "Educational",
     "category_ar": "تعليمية",
-    "description": "Educational reel about how AI is an addition to our work.",
-    "description_ar": "ريل تعليمي عن إزاي الـ AI إضافة وأداة لينا مش تهديد.",
-    "embedCode": "<iframe src=\"https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1059406946495687%2F&show_text=false&width=267&t=0\" width=\"267\" height=\"476\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" allowFullScreen=\"true\"></iframe>"
+    "description": "Educational short on why a clothing brand needs consistent social media so people can see the product value.",
+    "description_ar": "ريل تعليمي عن أهمية السوشيال ميديا والاستمرارية عشان الناس تشوف قيمة منتجك.",
+    "youtubeId": "QetnovbV2ow"
+  },
+  {
+    "id": 7,
+    "thumbnail": "",
+    "title": "Abbad Al-Rahman Bakery",
+    "title_ar": "مخبوزات عباد الرحمن",
+    "duration": "0:30",
+    "category": "Reels",
+    "category_ar": "ريلز",
+    "description": "Facebook Reel for Abbad Al-Rahman Italian Bakery.",
+    "description_ar": "ريل فيسبوك لمخبوزات عباد الرحمن الإيطالية.",
+    "embedCode": "<iframe src=\"https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F3055014958192847%2F&show_text=false&width=267&t=0\" width=\"267\" height=\"476\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\" allowFullScreen=\"true\"></iframe>"
   }
 ]

@@ -2,64 +2,71 @@
   {
     "id": 1,
     "icon": "LayoutGrid",
-    "emoji": "📱",
     "title": "Social Media Management",
+    "title_ar": "إدارة وسائل التواصل",
     "description": "Complete management of your Facebook and Instagram pages — from strategy and content creation to daily publishing and community engagement.",
+    "description_ar": "إدارة كاملة لصفحات فيسبوك وإنستجرام — من الاستراتيجية وصناعة المحتوى إلى النشر اليومي والتفاعل مع الجمهور.",
     "features": ["Content Calendar", "Daily Publishing", "Community Management", "Platform Optimization", "Monthly Analytics"],
-    "color": "violet"
+    "features_ar": ["تقويم محتوى", "نشر يومي", "إدارة المجتمع", "تحسين المنصات", "تحليلات شهرية"]
   },
   {
     "id": 2,
     "icon": "Target",
-    "emoji": "🎯",
     "title": "Meta Ads & Advertising",
+    "title_ar": "إعلانات ميتا",
     "description": "Data-driven paid advertising campaigns on Facebook and Instagram. Full-funnel strategy from awareness to conversion with continuous optimization.",
+    "description_ar": "حملات إعلانية مدفوعة على فيسبوك وإنستجرام مبنية على البيانات، من الوعي حتى التحويل مع تحسين مستمر.",
     "features": ["Campaign Strategy", "A/B Testing", "Audience Research", "Budget Optimization", "ROAS Tracking"],
-    "color": "rose"
+    "features_ar": ["استراتيجية الحملات", "اختبار A/B", "بحث الجمهور", "تحسين الميزانية", "متابعة عائد الإنفاق"]
   },
   {
     "id": 3,
     "icon": "Palette",
-    "emoji": "🎨",
     "title": "Graphic Design",
+    "title_ar": "تصميم جرافيك",
     "description": "Premium visual content including social media posts, carousels, story templates, banners, and complete brand identity systems.",
+    "description_ar": "محتوى بصري احترافي يشمل منشورات السوشيال، الكاروسيل، قوالب الستوري، البنرات، وأنظمة الهوية البصرية.",
     "features": ["Brand Identity", "Social Media Posts", "Carousels & Stories", "Ad Creatives", "Print Materials"],
-    "color": "amber"
+    "features_ar": ["هوية بصرية", "منشورات السوشيال", "كاروسيل وستوري", "تصميمات إعلانية", "مطبوعات"]
   },
   {
     "id": 4,
     "icon": "Film",
-    "emoji": "🎬",
     "title": "Video Editing & Reels",
+    "title_ar": "مونتاج فيديو وريلز",
     "description": "High-quality video production and editing for Reels, promotional videos, product demos, and advertising content that captures attention.",
+    "description_ar": "إنتاج ومونتاج فيديو عالي الجودة للريلز والفيديوهات الترويجية وعروض المنتجات والمحتوى الإعلاني.",
     "features": ["Reels Production", "Motion Graphics", "Ad Videos", "Product Demos", "Testimonial Videos"],
-    "color": "emerald"
+    "features_ar": ["إنتاج ريلز", "موشن جرافيك", "فيديوهات إعلانية", "عروض منتجات", "فيديوهات آراء العملاء"]
   },
   {
     "id": 5,
     "icon": "Calendar",
-    "emoji": "📅",
     "title": "Content Strategy & Planning",
+    "title_ar": "استراتيجية وتخطيط المحتوى",
     "description": "Strategic content planning aligned with your business goals — seasonal campaigns, content pillars, publishing schedules, and audience growth plans.",
+    "description_ar": "تخطيط محتوى استراتيجي مرتبط بأهداف نشاطك — حملات موسمية، محاور محتوى، جداول نشر، وخطط نمو الجمهور.",
     "features": ["Content Pillars", "Editorial Calendar", "Campaign Planning", "Competitor Analysis", "Trend Integration"],
-    "color": "sky"
+    "features_ar": ["محاور المحتوى", "تقويم تحريري", "تخطيط الحملات", "تحليل المنافسين", "مواكبة الترندات"]
   },
   {
     "id": 6,
     "icon": "BarChart3",
-    "emoji": "📊",
     "title": "Performance Reports",
+    "title_ar": "تقارير الأداء",
     "description": "Comprehensive monthly reports with actionable insights — reach, engagement, conversions, ROAS, and data-driven recommendations for growth.",
+    "description_ar": "تقارير شهرية شاملة برؤى قابلة للتنفيذ — الوصول، التفاعل، التحويلات، عائد الإنفاق، وتوصيات نمو مبنية على البيانات.",
     "features": ["Monthly Reports", "KPI Tracking", "ROI Analysis", "Growth Insights", "Strategy Adjustments"],
-    "color": "indigo"
+    "features_ar": ["تقارير شهرية", "متابعة مؤشرات الأداء", "تحليل العائد", "رؤى النمو", "تعديل الاستراتيجية"]
   },
   {
     "id": 7,
     "icon": "Code",
-    "emoji": "💻",
     "title": "Website Development",
+    "title_ar": "تطوير المواقع",
     "description": "Modern, fast, responsive websites and landing pages built with React, Next.js, and Tailwind CSS — optimized for SEO and conversions.",
+    "description_ar": "مواقع وصفحات هبوط حديثة وسريعة ومتجاوبة مبنية بـ React وNext.js، ومحسّنة لمحركات البحث والتحويل.",
     "features": ["Next.js Development", "Landing Pages", "SEO Optimization", "Mobile-First Design", "Performance Optimization"],
-    "color": "purple"
+    "features_ar": ["تطوير Next.js", "صفحات هبوط", "تحسين محركات البحث", "تصميم يبدأ من الموبايل", "تحسين الأداء"]
   }
 ]
