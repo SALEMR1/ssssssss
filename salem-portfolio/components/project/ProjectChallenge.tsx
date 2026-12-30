@@ -16,48 +16,46 @@ export default function ProjectChallenge({ project }: Props) {
   const objectives = lang === 'ar' ? project.objectives_ar || project.objectives : project.objectives;
 
   return (
-    <section className="py-24 bg-[#0A0805]">
+    <section className="py-20 bg-saey-gray">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-          {/* Challenge */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }}
-            className="rounded-3xl bg-gradient-to-br from-[#130e0a] to-[#0e0b07] border border-rose-500/15 p-8 space-y-6">
+            className="rounded-2xl bg-white border border-slate-200 p-8 space-y-6">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-2xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center"><XCircle size={22} className="text-rose-400" /></div>
+              <div className="w-12 h-12 rounded-lg bg-rose-50 border border-rose-100 flex items-center justify-center"><XCircle size={22} className="text-rose-500" /></div>
               <div>
-                <h3 className="text-2xl font-black text-white">{t.project.challenge.badge}</h3>
-                <p className="text-rose-400 text-sm font-medium">{t.project.challenge.badgeSub}</p>
+                <h3 className="text-2xl font-black text-saey-navy">{t.project.challenge.badge}</h3>
+                <p className="text-saey-muted text-sm font-medium">{t.project.challenge.badgeSub}</p>
               </div>
             </div>
-            <p className="text-gray-400 leading-relaxed">{challenge}</p>
+            <p className="text-saey-muted leading-relaxed">{challenge}</p>
             <ul className="space-y-3">
               {points.map((point, i) => (
                 <motion.li key={i} initial={{ opacity: 0, x: -10 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.07 }} className="flex items-start gap-3">
-                  <div className="w-5 h-5 rounded-full bg-rose-500/15 border border-rose-500/30 flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-5 h-5 rounded-full bg-rose-50 border border-rose-100 flex items-center justify-center flex-shrink-0 mt-0.5">
                     <div className="w-1.5 h-1.5 rounded-full bg-rose-400" />
                   </div>
-                  <span className="text-gray-300 text-sm leading-relaxed">{point}</span>
+                  <span className="text-saey-navy text-sm leading-relaxed">{point}</span>
                 </motion.li>
               ))}
             </ul>
           </motion.div>
-          {/* Objectives */}
           <motion.div variants={fadeIn('up', 0.1)} initial="hidden" whileInView="show" viewport={{ once: true }}
-            className="rounded-3xl bg-gradient-to-br from-[#130e0a] to-[#0e0b07] border p-8 space-y-6" style={{ borderColor: `${project.color}25` }}>
+            className="rounded-2xl bg-white border border-slate-200 p-8 space-y-6">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-2xl flex items-center justify-center" style={{ backgroundColor: `${project.color}15`, border: `1px solid ${project.color}30` }}>
-                <Target size={22} style={{ color: project.color }} />
+              <div className="w-12 h-12 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center text-saey-blue">
+                <Target size={22} />
               </div>
               <div>
-                <h3 className="text-2xl font-black text-white">{t.project.challenge.objectiveBadge}</h3>
-                <p className="text-sm font-medium" style={{ color: project.color }}>{t.project.challenge.objectiveSub}</p>
+                <h3 className="text-2xl font-black text-saey-navy">{t.project.challenge.objectiveBadge}</h3>
+                <p className="text-saey-blue text-sm font-medium">{t.project.challenge.objectiveSub}</p>
               </div>
             </div>
             <ul className="space-y-3">
               {objectives.map((obj, i) => (
                 <motion.li key={i} initial={{ opacity: 0, x: -10 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.07 }} className="flex items-start gap-3">
-                  <CheckCircle2 size={18} className="flex-shrink-0 mt-0.5" style={{ color: project.color }} />
-                  <span className="text-gray-300 text-sm leading-relaxed">{obj}</span>
+                  <CheckCircle2 size={18} className="flex-shrink-0 mt-0.5 text-saey-blue" />
+                  <span className="text-saey-navy text-sm leading-relaxed">{obj}</span>
                 </motion.li>
               ))}
             </ul>

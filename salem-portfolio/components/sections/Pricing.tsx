@@ -8,163 +8,20 @@ import SectionHeader from '@/components/ui/SectionHeader';
 import { ArrowRight, Rocket, RefreshCw, TrendingUp, Handshake, CheckCircle2, X, Send, Loader2 } from 'lucide-react';
 import { useI18n } from '@/lib/i18n/context';
 import settings from '@/data/settings.json';
+import { plans as planDefinitions, type PlanDefinition } from '@/data/plans';
 
-// ── Plan definitions ──────────────────────────────────────────────────────
-interface Plan {
-  id: string;
-  icon: React.ElementType;
-  tag: string;
-  tag_en: string;
-  name: string;
-  name_en: string;
-  message: string;
-  message_en: string;
-  for: string;
-  for_en: string;
-  values: string[];
-  values_en: string[];
-  color: string;
-  gradient: string;
-  highlight?: boolean;
-  cta: string;
-  cta_en: string;
-}
+const planIcons = { Rocket, RefreshCw, TrendingUp, Handshake };
 
-const plans: Plan[] = [
-  {
-    id: 'launch',
-    icon: Rocket,
-    tag: 'باقة التأسيس',
-    tag_en: 'Launch Plan',
-    name: 'Launch',
-    name_en: 'Launch',
-    message: 'مشروعك يستحق بداية تليق بيه. خلينا نبني حضورك الرقمي من الصفر.',
-    message_en: 'Your project deserves a strong start. Let us build your digital presence from scratch.',
-    for: 'للأنشطة التي لا تمتلك حضوراً رقمياً بعد',
-    for_en: 'For businesses with no digital presence yet',
-    values: [
-      'بناء هوية بصرية (لوجو + بانر)',
-      'إنشاء صفحات السوشيال ميديا وتحسينها',
-      'تصميم محتوى يعكس شخصية علامتك',
-      'خطة محتوى لبداية قوية',
-      'تحديد الجمهور المستهدف والاستراتيجية',
-      'الانطلاق بأسلوب احترافي من اليوم الأول',
-    ],
-    values_en: [
-      'Visual identity (logo + banner)',
-      'Social media pages setup & optimization',
-      'Content design reflecting your brand personality',
-      'Content plan for a strong launch',
-      'Target audience & strategy definition',
-      'Professional launch from day one',
-    ],
-    color: '#146CFF',
-    gradient: 'from-blue-500 to-blue-600',
-    cta: 'ابدأ رحلتك مع سعي',
-    cta_en: 'Start Your Journey with Saey',
-  },
-  {
-    id: 'restart',
-    icon: RefreshCw,
-    tag: 'باقة إعادة الانطلاق',
-    tag_en: 'Restart Plan',
-    name: 'Restart',
-    name_en: 'Restart',
-    message: 'وجودك على السوشيال ميديا مش كفاية — المهم يكون ليك حضور يلفت الانتباه ويحقق قيمة.',
-    message_en: 'Being on social media is not enough — what matters is a presence that stands out and delivers value.',
-    for: 'للأنشطة التي تمتلك صفحات لكنها غير نشطة أو لا تحقق نتائج',
-    for_en: 'For businesses with inactive pages or no real results',
-    values: [
-      'تحليل الحضور الرقمي الحالي وتشخيصه',
-      'إعادة بناء استراتيجية المحتوى',
-      'تطوير الهوية البصرية وتجديدها',
-      'إعادة تفعيل الصفحات وتحسين ملفاتها',
-      'محتوى إبداعي يستهدف جمهورك الحقيقي',
-      'خطة تعافٍ وانطلاق جديد',
-    ],
-    values_en: [
-      'Digital presence audit & diagnosis',
-      'Content strategy rebuild',
-      'Visual identity development & refresh',
-      'Pages reactivation & profile optimization',
-      'Creative content targeting your real audience',
-      'Recovery & relaunch plan',
-    ],
-    color: '#6A3DFF',
-    gradient: 'from-violet-500 to-violet-600',
-    cta: 'ابدأ من جديد مع سعي',
-    cta_en: 'Restart with Saey',
-  },
-  {
-    id: 'growth',
-    icon: TrendingUp,
-    tag: 'باقة النمو المستمر',
-    tag_en: 'Growth Plan',
-    name: 'Growth',
-    name_en: 'Growth',
-    message: 'إنت ركز في إدارة مشروعك، وإحنا نشتغل معاك على تطوير حضورك ونمو علامتك التجارية.',
-    message_en: 'You focus on running your business — we work on growing your brand and digital presence.',
-    for: 'للأنشطة التي تريد تسويقاً مستمراً وشريكاً يتولى التطوير الشهري',
-    for_en: 'For businesses that want continuous marketing and monthly development',
-    values: [
-      'إدارة كاملة للحضور الرقمي شهرياً',
-      'صناعة محتوى إبداعي متجدد باستمرار',
-      'إعلانات ميتا مموّلة وحملات موجّهة',
-      'تقارير أداء دورية وتحليل مستمر',
-      'استراتيجية نمو متطورة شهر بشهر',
-      'متابعة ومراجعة وتحسين مستمر',
-    ],
-    values_en: [
-      'Full monthly digital presence management',
-      'Continuously renewed creative content',
-      'Meta Ads & targeted campaigns',
-      'Periodic performance reports & analysis',
-      'Advanced monthly growth strategy',
-      'Ongoing monitoring, review & improvement',
-    ],
-    color: '#10b981',
-    gradient: 'from-emerald-500 to-emerald-600',
-    highlight: true,
-    cta: 'انضم لعملاء سعي',
-    cta_en: 'Join Saey Clients',
-  },
-  {
-    id: 'partnership',
-    icon: Handshake,
-    tag: 'باقة الشراكة',
-    tag_en: 'Partnership Plan',
-    name: 'Partnership',
-    name_en: 'Partnership',
-    message: 'مش مجرد مقدم خدمة — إحنا شريك في رحلتك نحو نمو أكبر.',
-    message_en: 'Not just a service provider — we are a partner in your journey toward greater growth.',
-    for: 'للشركات والأنشطة التي تبحث عن شريك تسويقي طويل الأمد',
-    for_en: 'For companies seeking a long-term marketing partner',
-    values: [
-      'شراكة استراتيجية تسويقية متكاملة',
-      'تطوير الهوية والعلامة التجارية بشكل مستمر',
-      'حلول رقمية متكاملة (تصميم + تطوير + تسويق)',
-      'بناء حضور رقمي متعدد القنوات',
-      'استشارات استراتيجية دورية',
-      'مدير حساب مخصص وأولوية مطلقة',
-    ],
-    values_en: [
-      'Integrated strategic marketing partnership',
-      'Continuous brand & identity development',
-      'Full digital solutions (design + dev + marketing)',
-      'Multi-channel digital presence building',
-      'Periodic strategic consultations',
-      'Dedicated account manager & absolute priority',
-    ],
-    color: '#f59e0b',
-    gradient: 'from-amber-500 to-amber-600',
-    cta: 'ابدأ شراكتك مع سعي',
-    cta_en: 'Start Your Partnership',
-  },
-];
+type Plan = Omit<PlanDefinition, 'icon'> & { icon: React.ElementType };
+
+const plans: Plan[] = planDefinitions.map((plan) => ({
+  ...plan,
+  icon: planIcons[plan.icon],
+}));
 
 // ── Request Modal ─────────────────────────────────────────────────────────
 function RequestModal({ plan, onClose }: { plan: Plan; onClose: () => void }) {
-  const { lang } = useI18n();
+  const { lang, isRTL } = useI18n();
   const [form, setForm] = useState({
     name: '', business: '', phone: '', social: '',
     type: '', stage: '', goals: '',
@@ -218,12 +75,12 @@ function RequestModal({ plan, onClose }: { plan: Plan; onClose: () => void }) {
         transition={{ type: 'spring', stiffness: 380, damping: 30 }}
         className="w-full max-w-lg bg-white rounded-3xl shadow-2xl overflow-hidden max-h-[90vh] overflow-y-auto"
         onClick={e => e.stopPropagation()}
-        dir="rtl"
+        dir={isRTL ? 'rtl' : 'ltr'}
       >
         {/* Header */}
         <div className="p-6 border-b border-blue-50 flex items-center justify-between sticky top-0 bg-white z-10">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: `linear-gradient(135deg, ${plan.color}, ${plan.color}80)` }}>
+            <div className="w-10 h-10 rounded-lg bg-saey-blue flex items-center justify-center">
               <plan.icon size={18} className="text-white" />
             </div>
             <div>
@@ -239,8 +96,8 @@ function RequestModal({ plan, onClose }: { plan: Plan; onClose: () => void }) {
         <div className="p-6">
           {submitted ? (
             <div className="text-center py-8">
-              <div className="w-16 h-16 rounded-full bg-emerald-50 border-2 border-emerald-200 flex items-center justify-center mx-auto mb-4">
-                <CheckCircle2 size={32} className="text-emerald-500" />
+              <div className="w-16 h-16 rounded-full bg-blue-50 border border-blue-100 flex items-center justify-center mx-auto mb-4">
+                <CheckCircle2 size={32} className="text-saey-blue" />
               </div>
               <h4 className="text-xl font-black text-saey-navy mb-2">
                 {lang === 'ar' ? 'تم استلام طلبك!' : 'Request Received!'}
@@ -249,12 +106,12 @@ function RequestModal({ plan, onClose }: { plan: Plan; onClose: () => void }) {
                 {lang === 'ar' ? 'سيتواصل معك فريق سعي على واتساب قريباً.' : 'The Saey team will contact you on WhatsApp soon.'}
               </p>
               <a
-                href={`https://wa.me/${settings.whatsapp}?text=${encodeURIComponent(`مرحباً، أرسلت طلب للحصول على ${plan.tag} من موقع سعي`)}`}
+                href={`https://wa.me/${settings.whatsapp}?text=${encodeURIComponent(lang === 'ar' ? `مرحباً، أرسلت طلب للحصول على ${plan.tag} من موقع سعي` : `Hello, I requested the ${plan.tag_en} from the Saey website`)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 mt-4 px-5 py-2.5 rounded-xl bg-green-500 text-white text-sm font-semibold hover:bg-green-600 transition-colors"
               >
-                تابع على واتساب
+                {lang === 'ar' ? 'تابع على واتساب' : 'Follow up on WhatsApp'}
               </a>
             </div>
           ) : (
@@ -321,8 +178,7 @@ function RequestModal({ plan, onClose }: { plan: Plan; onClose: () => void }) {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-2 py-4 rounded-xl font-bold text-white transition-all duration-200 hover:-translate-y-0.5 disabled:opacity-70"
-                style={{ background: `linear-gradient(135deg, ${plan.color}, ${plan.color}bb)`, boxShadow: `0 4px 20px ${plan.color}40` }}
+                className="btn-primary w-full py-4 disabled:opacity-70"
               >
                 {loading
                   ? <><Loader2 size={18} className="animate-spin" /> {lang === 'ar' ? 'جاري الإرسال...' : 'Sending...'}</>
@@ -330,7 +186,7 @@ function RequestModal({ plan, onClose }: { plan: Plan; onClose: () => void }) {
                 }
               </button>
               <p className="text-center text-xs text-saey-muted">
-                {lang === 'ar' ? '📱 سيتواصل معك فريقنا على واتساب خلال 24 ساعة' : '📱 Our team will contact you on WhatsApp within 24 hours'}
+                {lang === 'ar' ? 'سيتواصل معك فريقنا على واتساب خلال 24 ساعة' : 'Our team will contact you on WhatsApp within 24 hours'}
               </p>
             </form>
           )}
@@ -347,11 +203,7 @@ export default function Pricing() {
 
   return (
     <>
-      <section id="pricing" aria-label="باقات سعي" className="relative py-32 bg-[#FBFCFF] overflow-hidden">
-        {/* Background glows */}
-        <div className="hidden md:block absolute top-0 right-1/4 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl pointer-events-none" />
-        <div className="hidden md:block absolute bottom-0 left-1/4 w-96 h-96 bg-violet-100/30 rounded-full blur-3xl pointer-events-none" />
-
+      <section id="pricing" aria-label="باقات سعي" className="relative py-20 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <SectionHeader
             badge={lang === 'ar' ? 'اختر نوع تعاونك' : 'Choose Your Collaboration'}
@@ -378,76 +230,54 @@ export default function Pricing() {
                 <motion.div
                   key={plan.id}
                   variants={fadeIn('up', i * 0.08)}
-                  whileHover={{ y: -6 }}
-                  className={`relative rounded-3xl bg-white overflow-hidden flex flex-col border-2 transition-all duration-300 cursor-default
-                    ${plan.highlight
-                      ? 'border-emerald-400 shadow-2xl shadow-emerald-100/60 scale-[1.03]'
-                      : 'border-blue-100 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-100/40'
-                    }`}
+                  className={`relative rounded-2xl bg-white overflow-hidden flex flex-col border transition-colors cursor-default
+                    ${plan.highlight ? 'border-saey-blue' : 'border-slate-200 hover:border-blue-200'}`}
                 >
-                  {/* Highlight badge */}
                   {plan.highlight && (
-                    <div className="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-black text-white z-10"
-                      style={{ background: plan.color }}>
-                      {lang === 'ar' ? '⭐ الأكثر طلباً' : '⭐ Most Popular'}
+                    <div className="absolute top-4 end-4 px-3 py-1 rounded-md text-xs font-black text-white z-10 bg-saey-blue">
+                      {lang === 'ar' ? 'الأكثر طلباً' : 'Most Popular'}
                     </div>
                   )}
 
-                  {/* Top gradient bar */}
-                  <div className={`h-1.5 w-full bg-gradient-to-r ${plan.gradient}`} />
-
                   <div className="p-7 flex flex-col flex-1">
-                    {/* Icon + tags */}
                     <div className="flex items-start gap-3 mb-5 mt-1">
-                      <div className={`w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0 bg-gradient-to-br ${plan.gradient}`}>
-                        <Icon size={22} className="text-white" />
+                      <div className="w-12 h-12 rounded-lg bg-blue-50 border border-blue-100 flex items-center justify-center flex-shrink-0 text-saey-blue">
+                        <Icon size={22} />
                       </div>
                       <div>
-                        <p className="text-[11px] font-bold uppercase tracking-widest mb-0.5" style={{ color: plan.color }}>
+                        <p className="text-[11px] font-bold uppercase tracking-widest mb-0.5 text-saey-blue">
                           {lang === 'ar' ? plan.tag : plan.tag_en}
                         </p>
                         <h3 className="text-2xl font-black text-saey-navy leading-none">{plan.name}</h3>
                       </div>
                     </div>
 
-                    {/* For label */}
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold mb-4 self-start"
-                      style={{ backgroundColor: `${plan.color}10`, color: plan.color, border: `1px solid ${plan.color}25` }}>
+                    <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold mb-4 self-start bg-blue-50 text-saey-blue border border-blue-100">
                       {lang === 'ar' ? plan.for : plan.for_en}
                     </div>
 
-                    {/* Marketing message */}
-                    <blockquote className="text-saey-navy font-semibold text-sm leading-relaxed mb-5 italic border-r-2 pr-3"
-                      style={{ borderColor: plan.color }}>
+                    <blockquote className="text-saey-navy font-semibold text-sm leading-relaxed mb-5 italic border-r-2 pr-3 border-saey-blue">
                       «{lang === 'ar' ? plan.message : plan.message_en}»
                     </blockquote>
 
-                    {/* Values */}
                     <ul className="space-y-2.5 flex-1 mb-6">
                       {(lang === 'ar' ? plan.values : plan.values_en).map((v, vi) => (
                         <li key={vi} className="flex items-start gap-2">
-                          <CheckCircle2 size={14} className="flex-shrink-0 mt-0.5" style={{ color: plan.color }} />
+                          <CheckCircle2 size={14} className="flex-shrink-0 mt-0.5 text-saey-blue" />
                           <span className="text-saey-muted text-xs leading-relaxed">{v}</span>
                         </li>
                       ))}
                     </ul>
 
-                    {/* No price note */}
                     <p className="text-center text-xs text-saey-muted mb-3">
                       {lang === 'ar'
-                        ? '💬 التفاصيل والسعر يتحددان حسب نشاطك'
-                        : '💬 Details & pricing based on your business'}
+                        ? 'التفاصيل والسعر يتحددان حسب نشاطك'
+                        : 'Details & pricing based on your business'}
                     </p>
 
-                    {/* CTA */}
                     <button
                       onClick={() => setActivePlan(plan)}
-                      className="flex items-center justify-center gap-2 w-full py-3.5 rounded-xl font-bold text-sm transition-all duration-200 hover:-translate-y-0.5 active:scale-95"
-                      style={
-                        plan.highlight
-                          ? { background: `linear-gradient(135deg, ${plan.color}, ${plan.color}bb)`, color: '#fff', boxShadow: `0 4px 20px ${plan.color}40` }
-                          : { backgroundColor: `${plan.color}12`, color: plan.color, border: `2px solid ${plan.color}30` }
-                      }
+                      className={`flex items-center justify-center gap-2 w-full py-3.5 rounded-xl font-bold text-sm ${plan.highlight ? 'btn-primary' : 'btn-secondary'}`}
                     >
                       {lang === 'ar' ? plan.cta : plan.cta_en}
                       <ArrowRight size={14} className={isRTL ? 'rotate-180' : ''} />
@@ -467,13 +297,13 @@ export default function Pricing() {
             className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4"
           >
             {[
-              { icon: '✅', ar: 'بدون عقود إجبارية',  en: 'No forced contracts' },
-              { icon: '⚡', ar: 'رد خلال 24 ساعة',    en: '24h response' },
-              { icon: '📊', ar: 'تقارير شفافة دورية',  en: 'Transparent reports' },
-              { icon: '🤝', ar: 'شراكة حقيقية طويلة', en: 'Real long-term partnership' },
+              { icon: CheckCircle2, ar: 'بدون عقود إجبارية',  en: 'No forced contracts' },
+              { icon: Handshake, ar: 'رد خلال 24 ساعة',    en: '24h response' },
+              { icon: TrendingUp, ar: 'تقارير شفافة دورية',  en: 'Transparent reports' },
+              { icon: Handshake, ar: 'شراكة حقيقية طويلة', en: 'Real long-term partnership' },
             ].map((item) => (
-              <div key={item.ar} className="flex items-center gap-2.5 px-4 py-3 rounded-xl bg-white border border-blue-100 shadow-sm text-sm font-semibold text-saey-navy">
-                <span className="text-base">{item.icon}</span>
+              <div key={item.ar} className="flex items-center gap-2.5 px-4 py-3 rounded-xl bg-saey-gray border border-slate-200 text-sm font-semibold text-saey-navy">
+                <item.icon size={16} className="text-saey-blue flex-shrink-0" />
                 <span>{lang === 'ar' ? item.ar : item.en}</span>
               </div>
             ))}
@@ -485,7 +315,7 @@ export default function Pricing() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true }}
-            className="mt-10 rounded-3xl bg-gradient-to-r from-saey-navy to-[#0d1f3c] p-10 text-center text-white"
+            className="mt-10 rounded-2xl bg-saey-navy p-10 text-center text-white"
           >
             <p className="text-white/60 text-sm font-semibold tracking-widest uppercase mb-3">
               {lang === 'ar' ? 'مش لاقي الباقة المناسبة؟' : "Can't find the right plan?"}
@@ -500,7 +330,7 @@ export default function Pricing() {
             </p>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-saey-blue hover:bg-blue-700 text-white font-bold transition-all duration-200 hover:shadow-xl hover:shadow-blue-900/40 hover:-translate-y-0.5"
+              className="btn-primary text-base px-8 py-4"
             >
               {lang === 'ar' ? 'تحدث مع فريق سعي' : 'Talk to Saey Team'}
               <ArrowRight size={18} className={isRTL ? 'rotate-180' : ''} />

@@ -11,7 +11,7 @@ import galleryData from '@/data/gallery.json';
 import { useI18n } from '@/lib/i18n/context';
 
 export default function DesignGallery() {
-  const { t, lang } = useI18n();
+  const { t } = useI18n();
   const enCategories = ['All', 'Posts', 'Carousels', 'Ads', 'Stories', 'Branding'];
 
   // Only show categories that have at least one design item
@@ -38,8 +38,7 @@ export default function DesignGallery() {
   }));
 
   return (
-    <section id="gallery" aria-label="معرض التصاميم" className="relative py-32 bg-saey-gray overflow-hidden">
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-violet-100/30 rounded-full blur-3xl pointer-events-none" />
+    <section id="gallery" aria-label="معرض التصاميم" className="relative py-20 md:py-24 bg-saey-gray">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <SectionHeader
           badge={t.gallery.badge}
@@ -60,10 +59,10 @@ export default function DesignGallery() {
             <button
               key={cat}
               onClick={() => setActiveCategory(cat)}
-              className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold transition-all duration-300 ${
+              className={`flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-colors ${
                 activeCategory === cat
-                  ? 'bg-saey-blue text-white shadow-md shadow-blue-200'
-                  : 'bg-white border border-blue-100 text-saey-muted hover:text-saey-navy hover:border-blue-300'
+                  ? 'bg-saey-blue text-white'
+                  : 'bg-white border border-slate-200 text-saey-muted hover:text-saey-navy hover:border-blue-200'
               }`}
             >
               {i === 0 && <Filter size={14} />}
@@ -116,9 +115,7 @@ export default function DesignGallery() {
                 </div>
                 <div className="absolute bottom-3 left-3 z-10">
                   <span className="px-2 py-1 rounded-lg text-xs font-semibold bg-white/90 text-saey-navy backdrop-blur-sm border border-blue-100">
-                    {lang === 'ar'
-                      ? ({ Posts: 'منشورات', Carousels: 'كاروسيل', Ads: 'إعلانات', Stories: 'ستوري', Branding: 'هوية بصرية' } as Record<string,string>)[item.category] || item.category
-                      : item.category}
+                    {item.category}
                   </span>
                 </div>
               </motion.div>

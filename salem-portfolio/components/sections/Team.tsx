@@ -16,7 +16,6 @@ interface TeamMember {
   avatar: string;
   skills: string[];
   skills_en: string[];
-  color: string;
   initials: string;
 }
 
@@ -31,7 +30,6 @@ const members: TeamMember[] = [
     avatar: '/logo.png',
     skills: ['إعلانات ميتا', 'استراتيجية التسويق', 'تطوير المواقع', 'إدارة الحسابات'],
     skills_en: ['Meta Ads', 'Marketing Strategy', 'Web Development', 'Account Management'],
-    color: '#146CFF',
     initials: 'SR',
   },
   {
@@ -44,7 +42,6 @@ const members: TeamMember[] = [
     avatar: '',
     skills: ['تصميم بوستات', 'هوية بصرية', 'إنفوجرافيك', 'تصميم إعلانات'],
     skills_en: ['Post Design', 'Brand Identity', 'Infographics', 'Ad Creatives'],
-    color: '#6A3DFF',
     initials: 'DT',
   },
   {
@@ -57,7 +54,6 @@ const members: TeamMember[] = [
     avatar: '',
     skills: ['مونتاج ريلز', 'موشن جرافيك', 'تحرير إعلانات', 'إنتاج فيديو'],
     skills_en: ['Reels Editing', 'Motion Graphics', 'Ad Editing', 'Video Production'],
-    color: '#f59e0b',
     initials: 'VT',
   },
 ];
@@ -66,10 +62,7 @@ export default function Team() {
   const { lang } = useI18n();
 
   return (
-    <section id="team" aria-label="فريق سعي" className="relative py-32 bg-saey-gray overflow-hidden">
-      <div className="absolute top-1/4 right-0 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 left-0 w-80 h-80 bg-violet-100/30 rounded-full blur-3xl pointer-events-none" />
-
+    <section id="team" aria-label="فريق سعي" className="relative py-20 md:py-24 bg-saey-gray">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <SectionHeader
           badge={lang === 'ar' ? 'فريقنا' : 'Our Team'}
@@ -99,21 +92,10 @@ export default function Team() {
               <motion.div
                 key={member.initials}
                 variants={fadeIn('up', i * 0.1)}
-                whileHover={{ y: -6 }}
-                className="relative rounded-3xl bg-white border border-blue-100 p-8 hover:border-blue-200 hover:shadow-xl hover:shadow-blue-100/50 transition-all duration-500"
+                className="brand-surface rounded-2xl p-8"
               >
-                {/* Top accent */}
-                <div
-                  className="absolute top-0 left-8 right-8 h-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
-                  style={{ background: `linear-gradient(90deg, ${member.color}, transparent)` }}
-                />
-
-                {/* Avatar */}
                 <div className="flex items-center gap-4 mb-6">
-                  <div
-                    className="w-16 h-16 rounded-2xl overflow-hidden flex-shrink-0 shadow-md"
-                    style={{ boxShadow: `0 4px 20px ${member.color}30` }}
-                  >
+                  <div className="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0 border border-slate-200">
                     {member.avatar ? (
                       <Image
                         src={member.avatar}
@@ -123,17 +105,14 @@ export default function Team() {
                         className="w-full h-full object-cover"
                       />
                     ) : (
-                      <div
-                        className="w-full h-full flex items-center justify-center text-white font-black text-xl"
-                        style={{ background: `linear-gradient(135deg, ${member.color}, ${member.color}80)` }}
-                      >
+                      <div className="w-full h-full flex items-center justify-center text-white font-black text-xl bg-saey-blue">
                         {member.initials}
                       </div>
                     )}
                   </div>
                   <div>
                     <h3 className="text-lg font-black text-saey-navy leading-tight">{name}</h3>
-                    <p className="text-xs font-semibold mt-0.5" style={{ color: member.color }}>{role}</p>
+                    <p className="text-xs font-semibold mt-0.5 text-saey-blue">{role}</p>
                   </div>
                 </div>
 
@@ -145,12 +124,7 @@ export default function Team() {
                   {skills.map((skill) => (
                     <span
                       key={skill}
-                      className="text-xs px-3 py-1.5 rounded-lg font-semibold"
-                      style={{
-                        backgroundColor: `${member.color}10`,
-                        color: member.color,
-                        border: `1px solid ${member.color}25`,
-                      }}
+                      className="text-xs px-3 py-1.5 rounded-lg font-semibold bg-blue-50 text-saey-blue border border-blue-100"
                     >
                       {skill}
                     </span>
@@ -167,10 +141,10 @@ export default function Team() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true }}
-          className="mt-12 text-center p-8 rounded-3xl border border-blue-100 bg-white"
+          className="mt-12 text-center p-8 rounded-2xl border border-slate-200 bg-white"
         >
           <p className="text-saey-muted text-sm mb-2">
-            {lang === 'ar' ? '🤝 الفريق في توسع مستمر' : '🤝 The team is continuously expanding'}
+            {lang === 'ar' ? 'الفريق في توسع مستمر' : 'The team is continuously expanding'}
           </p>
           <p className="text-saey-navy font-bold">
             {lang === 'ar'

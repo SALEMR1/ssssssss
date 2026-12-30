@@ -27,9 +27,10 @@ export default function Navbar() {
     { label: t.nav.home,        href: '/' },
     { label: t.nav.about,       href: '/about' },
     { label: t.nav.services,    href: '/#services' },
-    { label: lang === 'ar' ? 'خدمات فردية' : 'Individual', href: '/#individual-services' },
+    { label: t.nav.individual, href: '/#individual-services' },
     { label: t.nav.projects,    href: '/projects' },
-    { label: lang === 'ar' ? 'الباقات' : 'Plans',  href: '/pricing' },
+    { label: t.nav.devProjects, href: '/dev' },
+    { label: t.nav.plans,  href: '/pricing' },
     { label: lang === 'ar' ? 'فريقنا' : 'Team',    href: '/#team' },
     { label: t.nav.contact,     href: '/contact' },
   ];
@@ -60,8 +61,8 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: 'easeOut' }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? 'bg-white/95 backdrop-blur-xl border-b border-blue-100 shadow-sm shadow-blue-900/5'
-            : 'bg-transparent'
+            ? 'bg-white/95 backdrop-blur-md border-b border-slate-200'
+            : 'bg-white border-b border-transparent'
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -69,8 +70,8 @@ export default function Navbar() {
 
             {/* Logo */}
             <Link href="/" className="group flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full overflow-hidden ring-2 ring-blue-200 group-hover:ring-saey-blue transition-all duration-300">
-                <Image src="/logo.png" alt="وكالة سعي" width={40} height={40} priority className="w-full h-full object-cover rounded-full" />
+              <div className="w-10 h-10 rounded-lg overflow-hidden border border-slate-200">
+                <Image src="/logo.png" alt="وكالة سعي" width={40} height={40} priority className="w-full h-full object-cover" />
               </div>
               <div>
                 <span className="font-bold text-saey-navy text-lg leading-none">وكالة سعي</span>
@@ -118,7 +119,7 @@ export default function Navbar() {
 
               <Link
                 href="/contact"
-                className="px-5 py-2.5 rounded-xl bg-saey-blue text-white text-sm font-semibold hover:bg-blue-700 hover:shadow-lg hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-0.5"
+                className="px-5 py-2.5 rounded-lg bg-saey-blue text-white text-sm font-semibold hover:bg-blue-700 transition-colors"
               >
                 {t.nav.cta}
               </Link>

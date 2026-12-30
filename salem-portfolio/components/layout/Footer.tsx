@@ -13,8 +13,8 @@ const socials = [
 ];
 
 const svcHrefs  = ['/#services','/#services','/#services','/#services','/#services'];
-const projHrefs = ['/projects/esco','/projects/vako','/projects/ttc','/projects/dr-salman','/projects/dice'];
-const quickHrefs= ['/about', '/pricing', '/#team', '/#results', '/#faq'];
+const projHrefs = ['/projects/esco','/projects/vako','/projects/ttc','/projects/dr-salman','/projects/dice','/projects/waseem','/projects/abbad-alrahman'];
+const quickHrefs= ['/about', '/pricing', '/dev', '/#team', '/#results', '/#faq'];
 
 interface FooterCol { title: string; links: readonly string[]; hrefs: string[]; }
 
@@ -30,16 +30,15 @@ export default function Footer() {
   return (
     <footer className="relative bg-saey-navy pt-20 pb-8 lg:pb-8 pb-24 overflow-hidden">
       {/* Subtle blue glow top */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-px bg-gradient-to-r from-transparent via-blue-500/40 to-transparent" />
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-48 bg-saey-blue/8 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-white/10" />
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <div className="py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Brand */}
           <div className="lg:col-span-2 space-y-6">
             <Link href="/" className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-full overflow-hidden ring-2 ring-blue-500/30">
-                <Image src="/logo.png" alt="وكالة سعي" width={48} height={48} className="w-full h-full object-cover rounded-full" />
+              <div className="w-12 h-12 rounded-lg overflow-hidden border border-white/15">
+                <Image src="/logo.png" alt="وكالة سعي" width={48} height={48} className="w-full h-full object-cover" />
               </div>
               <div>
                 <span className="font-bold text-white text-xl leading-none">وكالة سعي</span>

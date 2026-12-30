@@ -69,10 +69,7 @@ export default function Clients() {
   const { lang } = useI18n();
 
   return (
-    <section id="clients" aria-label="عملاؤنا" className="relative py-20 bg-white overflow-hidden">
-      {/* Subtle separator top */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-blue-100 to-transparent" />
-
+    <section id="clients" aria-label="عملاؤنا" className="relative py-16 md:py-20 bg-white border-y border-slate-200">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Header */}
         <motion.div
@@ -106,16 +103,14 @@ export default function Clients() {
               initial="hidden"
               whileInView="show"
               viewport={{ once: true }}
-              whileHover={{ y: -4, scale: 1.03 }}
-              transition={{ duration: 0.2 }}
             >
               <Link
                 href={`/projects/${client.slug}`}
-                className="group flex flex-col items-center gap-3 p-4 rounded-2xl border border-blue-50 bg-saey-gray hover:border-blue-200 hover:bg-white hover:shadow-lg hover:shadow-blue-100/50 transition-all duration-300"
+                className="group flex flex-col items-center gap-3 p-4 rounded-xl border border-slate-200 bg-saey-gray hover:border-blue-200 hover:bg-white transition-colors"
                 aria-label={lang === 'ar' ? client.name_ar : client.name}
               >
                 {/* Logo */}
-                <div className="relative w-14 h-14 rounded-xl overflow-hidden shadow-sm bg-white ring-1 ring-blue-100 group-hover:ring-saey-blue/30 transition-all">
+                <div className="relative w-14 h-14 rounded-lg overflow-hidden bg-white border border-slate-200">
                   <Image
                     src={client.logo}
                     alt={lang === 'ar' ? client.name_ar : client.name}
@@ -147,16 +142,13 @@ export default function Clients() {
           className="text-center text-saey-muted text-sm mt-10"
         >
           {lang === 'ar'
-            ? '🤝 انضم لعملائنا — '
-            : '🤝 Join our clients — '}
+            ? 'انضم لعملائنا — '
+            : 'Join our clients — '}
           <Link href="/contact" className="text-saey-blue font-semibold hover:underline">
             {lang === 'ar' ? 'اطلب عرض سعر الآن' : 'Get a quote now'}
           </Link>
         </motion.p>
       </div>
-
-      {/* Subtle separator bottom */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-blue-100 to-transparent" />
     </section>
   );
 }

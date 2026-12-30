@@ -1,8 +1,12 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Play } from 'lucide-react';
+import { X } from 'lucide-react';
+import FacebookVideoPlayer from '@/components/ui/FacebookVideoPlayer';
+import YouTubeVideoPlayer from '@/components/ui/YouTubeVideoPlayer';
+import { useI18n } from '@/lib/i18n/context';
 
 interface VideoModalProps {
   isOpen: boolean;
@@ -10,9 +14,17 @@ interface VideoModalProps {
   title: string;
   videoSrc?: string;
   embedCode?: string;
+  youtubeId?: string;
 }
 
-export default function VideoModal({ isOpen, onClose, title, videoSrc, embedCode }: VideoModalProps) {
+export default function VideoModal({ isOpen, onClose, title, videoSrc, embedCode, youtubeId }: VideoModalProps) {
+  const { t, isRTL } = useI18n();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -26,73 +38,55 @@ export default function VideoModal({ isOpen, onClose, title, videoSrc, embedCode
     return () => { document.body.style.overflow = ''; };
   }, [isOpen]);
 
-  return (
+  if (!mounted) return null;
+
+  return createPortal(
     <AnimatePresence>
       {isOpen && (
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 bg-black/90 backdrop-blur-md z-50 flex items-center justify-center p-4 sm:p-6"
+          className="fixed inset-0 z-[10000] flex h-[100dvh] w-screen items-center justify-center bg-black/90 p-4 sm:p-6"
           onClick={onClose}
+          dir={isRTL ? 'rtl' : 'ltr'}
         >
           <button
             onClick={onClose}
-            className="absolute top-6 right-6 p-2.5 rounded-full bg-white/10 hover:bg-white/20 transition-colors text-white z-10"
-            aria-label="Close video"
+            className="absolute top-5 end-5 z-10 rounded-full bg-white/10 p-2.5 text-white transition-colors hover:bg-white/20"
+            aria-label={t.videos.close}
           >
             <X size={24} />
           </button>
 
           <motion.div
-            initial={{ scale: 0.9, opacity: 0 }}
+            initial={{ scale: 0.96, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0.9, opacity: 0 }}
-            className="relative w-full max-w-2xl max-h-[92vh] bg-[#111] border border-white/10 rounded-3xl overflow-hidden shadow-2xl flex flex-col items-center justify-center p-4 sm:p-6"
+            exit={{ scale: 0.96, opacity: 0 }}
+            className="relative flex w-full max-w-3xl max-h-[92dvh] flex-col items-center"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="w-full flex items-center justify-between pb-4 border-b border-white/10 mb-4 px-2">
-              <h3 className="text-white font-bold text-base sm:text-lg truncate max-w-[80%]">{title}</h3>
-              {embedCode && (() => {
-                const match = embedCode.match(/href=([^&"]+)/);
-                const directUrl = match ? decodeURIComponent(match[1]) : null;
-                return directUrl ? (
-                  <a
-                    href={directUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition-colors"
-                  >
-                    فتح على فيسبوك ↗
-                  </a>
-                ) : null;
-              })()}
-            </div>
+            <h3 className="mb-4 w-full truncate text-center text-base font-bold text-white sm:text-lg">
+              {title}
+            </h3>
 
-            {embedCode ? (
-              <div 
-                className="w-full flex items-center justify-center overflow-auto max-h-[75vh] py-2"
-                dangerouslySetInnerHTML={{ __html: embedCode }}
-              />
+            {youtubeId ? (
+              <YouTubeVideoPlayer videoId={youtubeId} title={title} autoplay portrait />
+            ) : embedCode ? (
+              <FacebookVideoPlayer src={embedCode} title={title} autoplay />
             ) : videoSrc ? (
               <video
                 src={videoSrc}
                 controls
                 autoPlay
-                className="w-full h-full object-cover rounded-xl"
+                playsInline
+                className="max-h-[80dvh] w-full rounded-2xl bg-black"
               />
-            ) : (
-              <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-gray-100 to-gray-200">
-                <div className="w-20 h-20 rounded-full bg-white/20 flex items-center justify-center mb-4">
-                  <Play size={32} className="text-white ml-1" />
-                </div>
-                <p className="text-saey-navy font-medium text-lg">{title}</p>
-                <p className="text-saey-muted text-sm mt-2">Video placeholder — replace with your actual video</p>
-              </div>
-            )}
+            ) : null}
           </motion.div>
         </motion.div>
       )}
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body
   );
 }

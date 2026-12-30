@@ -38,33 +38,28 @@ export default function ProjectResults({ project }: Props) {
   ];
 
   return (
-    <section className="py-24 bg-[#0A0805]">
+    <section className="py-20 bg-saey-gray">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="text-center mb-16">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase mb-6 border"
-            style={{ color: project.color, borderColor: `${project.color}40`, backgroundColor: `${project.color}10` }}>
-            <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: project.color }} />
+        <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="text-center mb-12">
+          <span className="inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold tracking-wide mb-4 border border-blue-100 bg-blue-50 text-saey-blue">
             {t.project.results.badge}
           </span>
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-4">
+          <h2 className="text-3xl md:text-4xl font-black text-saey-navy mb-4">
             {t.project.results.title}{' '}
-            <span className="bg-gradient-to-r from-amber-400 to-orange-400 bg-clip-text text-transparent">{t.project.results.highlight}</span>
+            <span className="text-saey-blue">{t.project.results.highlight}</span>
           </h2>
-          <p className="text-gray-400 max-w-xl mx-auto">{t.project.results.subtitle} {title}.</p>
+          <p className="text-saey-muted max-w-xl mx-auto">{t.project.results.subtitle} {title}.</p>
         </motion.div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {metrics.map((metric, i) => {
             const { number, suffix } = parseMetric(metric.value);
             return (
               <motion.div key={metric.label} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.07 }}
-                className="rounded-2xl bg-gradient-to-br from-[#130e0a] to-[#0e0b07] border border-white/8 p-6 text-center hover:border-amber-500/25 transition-all duration-300">
-                <div className="text-3xl md:text-4xl font-black leading-none mb-2" style={{ color: project.color }}>
+                className="rounded-xl bg-white border border-slate-200 p-6 text-center">
+                <div className="text-3xl md:text-4xl font-black leading-none mb-2 text-saey-navy">
                   <AnimatedCounter target={number} suffix={suffix} decimals={!Number.isInteger(number) ? 1 : 0} />
                 </div>
-                <p className="text-gray-400 text-xs font-medium leading-tight">{metric.label}</p>
-                <div className="mt-3 h-0.5 bg-white/5 rounded-full overflow-hidden">
-                  <motion.div className="h-full rounded-full" style={{ backgroundColor: project.color }} initial={{ width: 0 }} whileInView={{ width: '75%' }} viewport={{ once: true }} transition={{ duration: 1.2, delay: 0.4 + i * 0.07, ease: 'easeOut' }} />
-                </div>
+                <p className="text-saey-muted text-xs font-medium leading-tight">{metric.label}</p>
               </motion.div>
             );
           })}

@@ -53,10 +53,10 @@ export default function Contact() {
   const touch    = (k: string) => setTouched(t => ({ ...t, [k]: true }));
 
   const errors = {
-    name:    touched.name    && form.name.trim().length < 2         ? 'الاسم قصير جداً'          : '',
-    email:   touched.email   && form.email && !isValidEmail(form.email) ? 'بريد إلكتروني غير صحيح' : '',
-    phone:   touched.phone   && !isValidPhone(form.phone)            ? 'رقم هاتف غير صحيح'        : '',
-    message: touched.message && form.message.trim().length < 10      ? 'التفاصيل قصيرة جداً'      : '',
+    name:    touched.name    && form.name.trim().length < 2         ? t.contact.errName    : '',
+    email:   touched.email   && form.email && !isValidEmail(form.email) ? t.contact.errEmail : '',
+    phone:   touched.phone   && !isValidPhone(form.phone)            ? t.contact.errPhone   : '',
+    message: touched.message && form.message.trim().length < 10      ? t.contact.errMessage : '',
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -77,20 +77,17 @@ export default function Contact() {
         setForm({ name: '', email: '', phone: '', service: '', budget: '', businessType: '', message: '' });
         setTouched({});
       } else {
-        setError('حدث خطأ أثناء الإرسال. حاول مرة أخرى.');
+        setError(t.contact.errServer);
       }
     } catch {
-      setError('تعذّر الاتصال. تحقق من الإنترنت وحاول مجدداً.');
+      setError(t.contact.errNetwork);
     } finally {
       setLoading(false);
     }
   };
 
   return (
-    <section id="contact" aria-label="تواصل معنا" className="relative py-32 bg-saey-gray overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_rgba(37,99,235,0.06)_0%,_transparent_50%)] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(91,78,232,0.04)_0%,_transparent_50%)] pointer-events-none" />
-
+    <section id="contact" aria-label="تواصل معنا" className="relative py-20 md:py-24 bg-saey-gray">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <SectionHeader badge={t.contact.badge} title={t.contact.title} highlight={t.contact.highlight} subtitle={t.contact.subtitle} />
 
@@ -108,20 +105,20 @@ export default function Contact() {
             {/* WhatsApp quick CTA */}
             <motion.a
               variants={fadeIn('up', 0.05)}
-              href={`https://wa.me/${settings.whatsapp}?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن خدمات وكالة سعي 👋')}`}
+              href={`https://wa.me/${settings.whatsapp}?text=${encodeURIComponent(t.contact.whatsappMessage)}`}
               target="_blank" rel="noopener noreferrer"
-              className="flex items-center gap-4 p-5 rounded-2xl border-2 border-green-200 bg-green-50 hover:border-green-400 hover:shadow-md transition-all duration-300 group"
+              className="flex items-center gap-4 p-5 rounded-xl border border-slate-200 bg-white hover:border-blue-200 transition-colors group"
             >
-              <div className="w-12 h-12 rounded-xl bg-green-500 flex items-center justify-center flex-shrink-0 shadow-md shadow-green-200">
+              <div className="w-12 h-12 rounded-lg bg-[#128C7E] flex items-center justify-center flex-shrink-0">
                 <svg width={22} height={22} viewBox="0 0 24 24" fill="white" aria-hidden="true">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
                 </svg>
               </div>
               <div className="flex-1">
-                <p className="text-green-800 font-bold text-sm">تواصل سريع عبر واتساب</p>
-                <p className="text-green-600 text-xs mt-0.5">رد فوري من فريق سعي</p>
+                <p className="text-saey-navy font-bold text-sm">{t.contact.whatsappTitle}</p>
+                <p className="text-saey-muted text-xs mt-0.5">{t.contact.whatsappSub}</p>
               </div>
-              <ArrowRight size={16} className="text-green-500 group-hover:text-green-700 transition-colors" />
+              <ArrowRight size={16} className="text-saey-muted group-hover:text-saey-blue transition-colors" />
             </motion.a>
 
             {/* Contact links */}
@@ -168,20 +165,20 @@ export default function Contact() {
           <motion.div variants={fadeIn('left', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="lg:col-span-3">
             <div className="rounded-3xl bg-white border border-blue-100 p-8 md:p-10 shadow-sm">
               <h3 className="text-2xl font-bold text-saey-navy mb-2">{t.contact.formTitle}</h3>
-              <p className="text-saey-muted text-sm mb-8">أرسل لنا تفاصيل مشروعك وسنتواصل معك على واتساب خلال 24 ساعة.</p>
+              <p className="text-saey-muted text-sm mb-8">{t.contact.formHint}</p>
 
               {submitted ? (
                 <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="flex flex-col items-center justify-center py-16 text-center">
-                  <div className="w-16 h-16 rounded-full bg-emerald-50 border-2 border-emerald-200 flex items-center justify-center mb-4">
-                    <CheckCircle2 size={32} className="text-emerald-500" />
+                  <div className="w-16 h-16 rounded-full bg-blue-50 border border-blue-100 flex items-center justify-center mb-4">
+                    <CheckCircle2 size={32} className="text-saey-blue" />
                   </div>
                   <h4 className="text-xl font-bold text-saey-navy mb-2">{t.contact.successTitle}</h4>
                   <p className="text-saey-muted">{t.contact.successSub}</p>
-                  <div className="mt-4 px-5 py-3 rounded-xl bg-green-50 border border-green-200 text-green-700 text-sm font-medium">
-                    📱 سيتواصل معك فريق سعي على واتساب قريباً
+                  <div className="mt-4 px-5 py-3 rounded-xl bg-saey-gray border border-slate-200 text-saey-navy text-sm font-medium">
+                    {t.contact.successNote}
                   </div>
                   <button onClick={() => setSubmitted(false)} className="mt-6 text-sm text-saey-muted hover:text-saey-navy underline transition-colors">
-                    إرسال طلب آخر
+                    {t.contact.sendAnother}
                   </button>
                 </motion.div>
               ) : (
@@ -238,21 +235,21 @@ export default function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div className="space-y-1.5">
                       <label htmlFor="contact-budget" className="text-sm font-medium text-saey-navy">
-                        {lang === 'ar' ? 'الميزانية الشهرية' : 'Monthly Budget'}
+                        {t.contact.budgetLabel}
                       </label>
                       <select id="contact-budget" value={form.budget}
                         onChange={e => setField('budget', e.target.value)}
                         className={`${INPUT_CLASS} ${INPUT_VALID} appearance-none`}>
-                        <option value="">{lang === 'ar' ? 'اختر الميزانية...' : 'Select budget...'}</option>
+                        <option value="">{t.contact.budgetPlaceholder}</option>
                         {budgets.map(b => <option key={b} value={b}>{b}</option>)}
                       </select>
                     </div>
                     <div className="space-y-1.5">
                       <label htmlFor="contact-business" className="text-sm font-medium text-saey-navy">
-                        {lang === 'ar' ? 'نوع النشاط التجاري' : 'Business Type'}
+                        {t.contact.businessLabel}
                       </label>
                       <input id="contact-business" type="text"
-                        placeholder={lang === 'ar' ? 'مثال: متجر ملابس، عيادة...' : 'e.g. clothing store, clinic...'}
+                        placeholder={t.contact.businessPlaceholder}
                         value={form.businessType}
                         onChange={e => setField('businessType', e.target.value)}
                         className={`${INPUT_CLASS} ${INPUT_VALID}`}
@@ -286,16 +283,16 @@ export default function Contact() {
                   )}
 
                   <button type="submit" disabled={loading}
-                    className="w-full flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-saey-blue text-white font-semibold text-lg hover:bg-blue-700 hover:shadow-xl hover:shadow-blue-200 transition-all duration-300 hover:-translate-y-0.5 group disabled:opacity-70 disabled:cursor-not-allowed disabled:hover:translate-y-0"
+                    className="btn-primary w-full py-4 text-lg disabled:opacity-70 disabled:cursor-not-allowed"
                   >
                     {loading
-                      ? <><Loader2 size={18} className="animate-spin" /> {lang === 'ar' ? 'جاري الإرسال...' : 'Sending...'}</>
+                      ? <><Loader2 size={18} className="animate-spin" /> {t.contact.sending}</>
                       : <>{t.contact.submitBtn} <Send size={18} className="group-hover:translate-x-1 transition-transform" /></>
                     }
                   </button>
 
                   <p className="text-center text-xs text-saey-muted mt-2">
-                    📱 سنتواصل معك على واتساب خلال 24 ساعة · بياناتك آمنة ومحمية
+                    {t.contact.privacyNote}
                   </p>
                 </form>
               )}

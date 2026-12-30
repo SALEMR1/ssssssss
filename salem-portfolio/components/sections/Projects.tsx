@@ -9,22 +9,19 @@ import { ArrowRight, TrendingUp, ExternalLink } from 'lucide-react';
 import { useI18n } from '@/lib/i18n/context';
 
 const projectMeta = [
-  { accent: 'text-saey-blue',   metricBg: 'bg-blue-50',   metricBorder: 'border-blue-100',   number: '01', dot: 'bg-saey-blue' },
-  { accent: 'text-saey-violet', metricBg: 'bg-violet-50', metricBorder: 'border-violet-100', number: '02', dot: 'bg-saey-violet' },
-  { accent: 'text-blue-600',    metricBg: 'bg-blue-50',   metricBorder: 'border-blue-100',   number: '03', dot: 'bg-blue-600' },
-  { accent: 'text-indigo-600',  metricBg: 'bg-indigo-50', metricBorder: 'border-indigo-100', number: '04', dot: 'bg-indigo-600' },
-  { accent: 'text-amber-600',   metricBg: 'bg-amber-50',  metricBorder: 'border-amber-100',  number: '05', dot: 'bg-amber-500' },
-  { accent: 'text-yellow-600',  metricBg: 'bg-yellow-50', metricBorder: 'border-yellow-100', number: '06', dot: 'bg-yellow-500' },
-  { accent: 'text-orange-600',  metricBg: 'bg-orange-50', metricBorder: 'border-orange-100', number: '07', dot: 'bg-orange-500' },
+  { number: '01' },
+  { number: '02' },
+  { number: '03' },
+  { number: '04' },
+  { number: '05' },
+  { number: '06' },
+  { number: '07' },
 ];
 
 export default function Projects() {
   const { t } = useI18n();
   return (
-    <section id="projects" aria-label="مشاريعنا" className="relative py-32 bg-white overflow-hidden">
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-blue-100/40 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-violet-100/30 rounded-full blur-3xl pointer-events-none" />
-
+    <section id="projects" aria-label="مشاريعنا" className="relative py-20 md:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <SectionHeader badge={t.projects.badge} title={t.projects.title} highlight={t.projects.highlight} subtitle={t.projects.subtitle} />
 
@@ -33,16 +30,14 @@ export default function Projects() {
             const meta = projectMeta[index] || projectMeta[0];
             return (
               <motion.div key={project.id} variants={fadeIn('up', 0)} transition={{ duration: 0.3 }}
-                className="group relative rounded-3xl overflow-hidden border border-blue-100 bg-white hover:border-blue-300 hover:shadow-2xl hover:shadow-blue-100/60 transition-all duration-500">
-                {/* Top accent line */}
-                <div className={`absolute top-0 left-0 right-0 h-1 ${meta.dot} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
+                className="group relative rounded-2xl overflow-hidden border border-slate-200 bg-white hover:border-blue-200 transition-colors">
 
                 <div className="relative p-6 sm:p-8 lg:p-12">
                   <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8 items-center">
                     {/* Left */}
                     <div className="lg:col-span-3 space-y-6">
                       <div className="flex items-start gap-4">
-                        <div className="relative w-16 h-16 rounded-2xl overflow-hidden shadow-md shadow-blue-100 ring-2 ring-blue-100 flex-shrink-0">
+                        <div className="relative w-16 h-16 rounded-xl overflow-hidden border border-slate-200 flex-shrink-0">
                           {project.id === 'esco' ? (
                             <Image src="https://ik.imagekit.io/effect/effect/ESCO/%D8%A5%D8%B3%D9%83%D9%88%20%D9%84%D9%84%D8%B2%D9%8A%D9%88%D8%AA/logo.jpeg" alt="ESCO Logo" fill sizes="64px" className="object-cover" />
                           ) : project.id === 'ttc' ? (
@@ -63,7 +58,7 @@ export default function Projects() {
                         </div>
                         <div className="flex-1">
                           <div className="flex items-center gap-3 mb-1">
-                            <span className={`text-xs font-black tracking-widest ${meta.accent}`}>{meta.number}</span>
+                            <span className="text-xs font-black tracking-widest text-saey-blue">{meta.number}</span>
                             <span className="text-xs text-saey-muted font-medium tracking-widest uppercase">{project.industry}</span>
                           </div>
                           <h3 className="text-2xl sm:text-3xl md:text-4xl font-black text-saey-navy leading-tight">{project.title}</h3>
@@ -87,14 +82,14 @@ export default function Projects() {
                     <div className="lg:col-span-2">
                       <div className="grid grid-cols-3 gap-2">
                         {[project.metric1, project.metric2, project.metric3].map((metric) => (
-                          <div key={metric.label} className={`rounded-2xl ${meta.metricBg} border ${meta.metricBorder} p-3 text-center min-w-0`} data-metric={metric.value}>
-                            <div className={`text-sm font-black ${meta.accent} leading-tight mb-1 break-words hyphens-auto`}>{metric.value}</div>
+                          <div key={metric.label} className="rounded-xl bg-saey-gray border border-slate-200 p-3 text-center min-w-0" data-metric={metric.value}>
+                            <div className="text-sm font-black text-saey-navy leading-tight mb-1 break-words hyphens-auto">{metric.value}</div>
                             <div className="text-[10px] text-saey-muted leading-tight">{metric.label}</div>
                           </div>
                         ))}
                       </div>
-                      <div className={`mt-2 rounded-2xl ${meta.metricBg} border ${meta.metricBorder} h-20 sm:h-24 flex items-center justify-center`}>
-                        <TrendingUp size={24} className={meta.accent} />
+                      <div className="mt-2 rounded-xl bg-saey-gray border border-slate-200 h-20 sm:h-24 flex items-center justify-center">
+                        <TrendingUp size={24} className="text-saey-blue" />
                       </div>
                     </div>
                   </div>
@@ -106,7 +101,7 @@ export default function Projects() {
 
         <motion.div variants={fadeIn('up', 0)} initial="hidden" whileInView="show" viewport={{ once: true }} className="text-center mt-16">
           <p className="text-saey-muted mb-6">{t.projects.cta_more}</p>
-          <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border-2 border-saey-blue text-saey-blue font-semibold transition-all duration-300 hover:bg-saey-blue hover:text-white hover:shadow-xl hover:shadow-blue-200">
+          <Link href="/contact" className="btn-secondary text-base px-7 py-3.5">
             {t.projects.cta_discuss} <ArrowRight size={20} />
           </Link>
         </motion.div>

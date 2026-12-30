@@ -17,63 +17,56 @@ export default function ProjectHero({ project }: Props) {
   const tags = lang === 'ar' ? project.tags_ar || project.tags : project.tags;
 
   return (
-    <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden bg-[#0A0805] pt-32 pb-20">
-      {/* Amber atmospheric glow — hidden on mobile for performance */}
-      <div className="hidden md:block absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] rounded-full blur-[120px] opacity-25 pointer-events-none" style={{ backgroundColor: project.color }} />
-      <div className="hidden md:block absolute top-0 right-0 w-96 h-96 bg-orange-700/10 rounded-full blur-[100px] pointer-events-none" />
-      {/* Subtle grid */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(245,158,11,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(245,158,11,0.03)_1px,transparent_1px)] bg-[size:60px_60px] pointer-events-none" />
-      <div className="absolute bottom-0 left-0 right-0 h-40 bg-gradient-to-t from-[#080808] to-transparent pointer-events-none" />
-
+    <section className="relative bg-saey-navy pt-32 pb-16">
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
-        <motion.div initial={{ opacity: 0, x: isRTL ? 20 : -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.5 }} className="mb-12">
-          <Link href="/projects" className="inline-flex items-center gap-2 text-gray-400 hover:text-amber-400 transition-colors duration-200 text-sm font-medium group">
+        <motion.div initial={{ opacity: 0, x: isRTL ? 20 : -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.4 }} className="mb-10">
+          <Link href="/projects" className="inline-flex items-center gap-2 text-white/60 hover:text-white transition-colors text-sm font-medium">
             {isRTL
-              ? <><ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />{t.project.backToProjects}</>
-              : <><ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />{t.project.backToProjects}</>
+              ? <><ArrowRight size={16} />{t.project.backToProjects}</>
+              : <><ArrowLeft size={16} />{t.project.backToProjects}</>
             }
           </Link>
         </motion.div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-end">
-          <div className="space-y-8">
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }} className="flex flex-wrap gap-2">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
+          <div className="space-y-6">
+            <div className="flex flex-wrap gap-2">
               {tags.slice(0, 3).map((tag) => (
-                <span key={tag} className="px-3 py-1.5 rounded-lg text-xs font-semibold text-amber-300 border border-amber-500/25 bg-amber-500/10 backdrop-blur-sm">{tag}</span>
+                <span key={tag} className="px-3 py-1.5 rounded-md text-xs font-semibold text-white/80 border border-white/15 bg-white/5">{tag}</span>
               ))}
-            </motion.div>
-            <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.15 }}>
-              <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.05] tracking-tight">{title}</h1>
-              <p className="text-xl md:text-2xl font-medium mt-4" style={{ color: project.color }}>{subtitle}</p>
-            </motion.div>
-            <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.25 }} className="flex flex-wrap gap-6">
+            </div>
+            <div>
+              <h1 className="text-4xl md:text-6xl font-black text-white leading-[1.1] tracking-tight">{title}</h1>
+              <p className="text-lg md:text-xl font-medium mt-4 text-blue-200">{subtitle}</p>
+            </div>
+            <div className="flex flex-wrap gap-6">
               {[
                 { icon: Building2, label: t.project.labels.industry, value: industry },
                 { icon: Clock, label: t.project.labels.duration, value: duration },
                 { icon: Calendar, label: t.project.labels.year, value: project.year },
               ].map((item) => (
                 <div key={item.label} className="flex items-center gap-2">
-                  <item.icon size={16} className="text-amber-500/70" />
+                  <item.icon size={16} className="text-saey-blue" />
                   <div>
-                    <p className="text-xs text-gray-500 leading-none">{item.label}</p>
-                    <p className="text-sm text-gray-200 font-semibold mt-0.5">{item.value}</p>
+                    <p className="text-xs text-white/45 leading-none">{item.label}</p>
+                    <p className="text-sm text-white font-semibold mt-0.5">{item.value}</p>
                   </div>
                 </div>
               ))}
-            </motion.div>
+            </div>
           </div>
-          <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.3 }} className="grid grid-cols-2 gap-4">
+          <div className="grid grid-cols-2 gap-3">
             {[
-              { value: project.results?.reach ?? '—', label: t.project.resultMetrics.reach },
-              { value: project.results?.impressions ?? '—', label: t.project.resultMetrics.impressions },
-              { value: project.results?.roas ?? '—', label: t.project.resultMetrics.roas },
-              { value: project.results?.followers ?? '—', label: t.project.resultMetrics.followers },
+              { value: project.results?.reach ?? '—', label: lang === 'ar' ? project.results?.reachLabel_ar || project.results?.reachLabel || t.project.resultMetrics.reach : project.results?.reachLabel || t.project.resultMetrics.reach },
+              { value: project.results?.impressions ?? '—', label: lang === 'ar' ? project.results?.impressionsLabel_ar || project.results?.impressionsLabel || t.project.resultMetrics.impressions : project.results?.impressionsLabel || t.project.resultMetrics.impressions },
+              { value: project.results?.roas ?? '—', label: lang === 'ar' ? project.results?.roasLabel_ar || project.results?.roasLabel || t.project.resultMetrics.roas : project.results?.roasLabel || t.project.resultMetrics.roas },
+              { value: project.results?.followers ?? '—', label: lang === 'ar' ? project.results?.followersLabel_ar || project.results?.followersLabel || t.project.resultMetrics.followers : project.results?.followersLabel || t.project.resultMetrics.followers },
             ].map((stat) => (
-              <div key={stat.label} className="rounded-2xl bg-white/5 border border-amber-500/20 p-5 text-center backdrop-blur-sm hover:border-amber-500/40 transition-colors duration-300">
-                <div className="text-3xl font-black leading-none" style={{ color: project.color }}>{stat.value}</div>
-                <div className="text-xs text-gray-400 mt-2 font-medium">{stat.label}</div>
+              <div key={stat.label} className="rounded-xl bg-white/5 border border-white/10 p-5 text-center">
+                <div className="text-3xl font-black leading-none text-white">{stat.value}</div>
+                <div className="text-xs text-white/50 mt-2 font-medium">{stat.label}</div>
               </div>
             ))}
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>
