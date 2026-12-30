@@ -5,7 +5,7 @@ const SITE_URL = 'https://salemrizk.online';
 const OG_IMAGE = 'https://ik.imagekit.io/effect/sa.jpg';
 
 export const metadata: Metadata = {
-  title: 'من نحن | وكالة سعي للتسويق الرقمي',
+  title: 'من نحن',
   description:
     'تعرّف على وكالة سعي للتسويق الرقمي — رؤيتنا وقيمنا وقصة تأسيسنا. فريق متخصص يبني نتائج رقمية حقيقية لأعمال حقيقية في مصر.',
   alternates: {

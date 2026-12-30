@@ -3,7 +3,7 @@ import projectsData from '@/data/projects.json';
 import type { Project } from '@/lib/types';
 
 const SITE_URL = 'https://salemrizk.online';
-const NOW = new Date('2026-09-29'); // last deploy date
+const NOW = new Date('2026-12-30');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const projectRoutes: MetadataRoute.Sitemap = (projectsData as Project[]).map((project) => ({
     url: `${SITE_URL}/projects/${project.slug}`,
-    lastModified: new Date(`${project.year}-09-01`),
+    lastModified: NOW,
     changeFrequency: 'monthly' as const,
     priority: 0.9,
   }));

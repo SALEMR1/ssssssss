@@ -90,10 +90,13 @@ export const metadata: Metadata = {
   formatDetection: { email: false, address: false, telephone: false },
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: 'any', type: 'image/x-icon' },
-      { url: '/logo.png',    sizes: '32x32', type: 'image/png' },
+      { url: '/favicon.ico', sizes: '48x48', type: 'image/x-icon' },
+      { url: '/icon-48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icon-512.png', sizes: '512x512', type: 'image/png' },
     ],
-    apple: [{ url: '/logo.png', sizes: '180x180', type: 'image/png' }],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+    shortcut: ['/favicon.ico'],
   },
 };
 
@@ -116,7 +119,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     email: settings.email,
     telephone: `+2${settings.whatsapp}`,
     address: { '@type': 'PostalAddress', addressLocality: 'Edko', addressRegion: 'Beheira', addressCountry: 'EG' },
-    sameAs: [settings.facebook, settings.youtube, settings.instagram, settings.threads, `https://wa.me/${settings.whatsapp}`].filter(Boolean).filter(l => l !== '#'),
+    sameAs: [settings.facebook, settings.youtube, settings.instagram, settings.threads, `https://wa.me/${settings.whatsapp}`].filter((link) => Boolean(link) && link !== '#'),
     knowsAbout: [
       'Social Media Management', 'Meta Ads', 'Facebook Advertising',
       'Instagram Marketing', 'Graphic Design', 'Video Editing',
@@ -216,7 +219,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       settings.instagram,
       settings.threads,
       `https://wa.me/${settings.whatsapp}`,
-    ].filter(l => l && l !== '#'),
+    ].filter((link) => Boolean(link) && link !== '#'),
   };
 
   const serviceSchema = {

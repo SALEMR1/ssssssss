@@ -10,6 +10,7 @@ import ProjectResults from '@/components/project/ProjectResults';
 import ProjectBeforeAfter from '@/components/project/ProjectBeforeAfter';
 import ProjectAchievements from '@/components/project/ProjectAchievements';
 import ProjectGallery from '@/components/project/ProjectGallery';
+import ProjectReel from '@/components/project/ProjectReel';
 import ProjectTestimonial from '@/components/project/ProjectTestimonial';
 import ProjectTimeline from '@/components/project/ProjectTimeline';
 import ProjectRelated from '@/components/project/ProjectRelated';
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const project = (projectsData as Project[]).find((p) => p.slug === slug);
   if (!project) return {};
 
-  const title = `${project.title_ar || project.title} — دراسة حالة | وكالة سعي للتسويق الرقمي`;
+  const title = `${project.title_ar || project.title} — دراسة حالة`;
   const description = project.overview_ar
     ? project.overview_ar.slice(0, 160)
     : project.overview.slice(0, 160);
@@ -130,7 +131,7 @@ export default async function ProjectPage({ params }: PageProps) {
   };
 
   return (
-    <div className="min-h-screen bg-[#080808]">
+    <div className="min-h-screen bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(caseStudySchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <ProjectHero project={project} />
@@ -141,6 +142,7 @@ export default async function ProjectPage({ params }: PageProps) {
       <ProjectBeforeAfter project={project} />
       <ProjectAchievements project={project} />
       <ProjectGallery project={project} />
+      <ProjectReel project={project} />
       <ProjectTestimonial project={project} />
       <ProjectTimeline project={project} />
       <ProjectTools project={project} />
@@ -159,16 +161,12 @@ export default async function ProjectPage({ params }: PageProps) {
             استراتيجية مخصصة، فريق متخصص، ونتائج قابلة للقياس — اطلب عرض سعر مجاني الآن.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="/contact"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-white transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl"
-              style={{ background: 'linear-gradient(135deg, #146CFF, #6A3DFF)', boxShadow: '0 4px 20px rgba(20,108,255,0.35)' }}
-            >
+            <a href="/contact" className="btn-primary text-base px-8 py-4">
               اطلب عرض سعر مجاني
             </a>
             <a
               href="/projects"
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl border-2 border-white/20 text-white/80 font-semibold hover:border-white/40 hover:text-white transition-all duration-200"
+              className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl border border-white/20 text-white/80 font-semibold hover:border-white/40 hover:text-white transition-colors"
             >
               استعرض باقي الأعمال
             </a>

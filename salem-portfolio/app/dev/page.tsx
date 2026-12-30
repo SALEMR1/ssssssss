@@ -5,7 +5,7 @@ const SITE_URL = 'https://salemrizk.online';
 const OG_IMAGE = `${SITE_URL}/logo.png`;
 
 export const metadata: Metadata = {
-  title: 'مشاريع برمجية | وكالة سعي — تطوير Next.js & React',
+  title: 'مشاريع برمجية',
   description:
     'معرض مشاريع تطوير الويب لفريق سعي — تطبيقات ويب حقيقية مبنية بـ Next.js وReact وTypeScript. من متاجر إلكترونية إلى أنظمة ERP.',
   alternates: {

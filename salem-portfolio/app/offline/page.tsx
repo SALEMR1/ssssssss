@@ -3,8 +3,10 @@
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { WifiOff, RefreshCw } from 'lucide-react';
+import { useI18n } from '@/lib/i18n/context';
 
 export default function OfflinePage() {
+  const { t } = useI18n();
   const [isRetrying, setIsRetrying] = useState(false);
 
   // Try to reload the homepage when back online
@@ -26,14 +28,13 @@ export default function OfflinePage() {
 
   return (
     <div
-      dir="rtl"
       className="min-h-screen bg-[#07152E] flex flex-col items-center justify-center px-6 text-white"
     >
       {/* Logo */}
       <div className="mb-8 opacity-90">
         <Image
           src="/logo.png"
-          alt="وكالة سعي للتسويق الرقمي"
+          alt={t.meta.title}
           width={80}
           height={80}
           className="rounded-xl"
@@ -48,15 +49,15 @@ export default function OfflinePage() {
 
       {/* Headline */}
       <h1 className="text-2xl sm:text-3xl font-bold text-center mb-3">
-        لا يوجد اتصال بالإنترنت
+        {t.pages.offline.title}
       </h1>
 
       {/* Subtitle */}
       <p className="text-white/60 text-base sm:text-lg text-center max-w-sm mb-2 leading-relaxed">
-        يبدو أنك غير متصل حالياً. تحقق من اتصالك وحاول مجدداً.
+        {t.pages.offline.subtitle}
       </p>
       <p className="text-white/40 text-sm text-center mb-10">
-        ستنتقل تلقائياً للموقع بمجرد عودة الاتصال.
+        {t.pages.offline.hint}
       </p>
 
       {/* Retry button */}
@@ -69,11 +70,11 @@ export default function OfflinePage() {
           className={`w-4 h-4 ${isRetrying ? 'animate-spin' : ''}`}
           strokeWidth={2.5}
         />
-        {isRetrying ? 'جاري المحاولة...' : 'حاول مجدداً'}
+        {isRetrying ? t.pages.offline.retrying : t.pages.offline.retry}
       </button>
 
       <p className="mt-16 text-white/25 text-xs">
-        وكالة سعي للتسويق الرقمي
+        {t.meta.title}
       </p>
     </div>
   );
